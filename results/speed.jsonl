@@ -1,0 +1,8 @@
+{"chunks":31749,"filings":55,"mb":284.268366,"mb_per_s":176.25019065643966,"peak_rss_mb":92.422144,"pipeline":"rust bound","seconds":1.612868417,"threads":1}
+{"chunks":31749,"filings":55,"mb":284.268366,"mb_per_s":177.0751771046155,"peak_rss_mb":92.340224,"pipeline":"rust bound","seconds":1.6053541249999999,"threads":1}
+{"chunks":31749,"filings":55,"mb":284.268366,"mb_per_s":178.88896277803542,"peak_rss_mb":98.811904,"pipeline":"rust bound","seconds":1.589077166,"threads":1}
+{"chunks":31749,"filings":55,"mb":284.268366,"mb_per_s":1101.6097083921547,"peak_rss_mb":284.655616,"pipeline":"rust bound","seconds":0.258048167,"threads":14}
+{"chunks":31749,"filings":55,"mb":284.268366,"mb_per_s":1146.090140219393,"peak_rss_mb":254.541824,"pipeline":"rust bound","seconds":0.248033166,"threads":14}
+{"chunks":31749,"filings":55,"mb":284.268366,"mb_per_s":1121.5004965174423,"peak_rss_mb":251.904,"pipeline":"rust bound","seconds":0.253471458,"threads":14}
+{"pipeline": "python bs4+langchain", "threads": 1, "filings": 55, "mb": 284.268366, "chunks": 19046, "seconds": 19.801903009414673, "mb_per_s": 14.355608441514265, "peak_rss_mb": 425.279488, "rss_note": "largest single process"}
+{"pipeline": "python bs4+langchain", "threads": 14, "filings": 55, "mb": 284.268366, "chunks": 19046, "seconds": 2.984153985977173, "mb_per_s": 95.25928197264768, "peak_rss_mb": 0.0, "rss_note": "largest single process"}

@@ -1,0 +1,196 @@
+1
+00:00:00,700 --> 00:00:03,533
+Ask an AI about a company's annual report,
+
+2
+00:00:03,533 --> 00:00:06,568
+and it can be wrong by a factor of a million.
+
+3
+00:00:06,568 --> 00:00:10,684
+Often, the mistake happens before the AI reads a single word.
+
+4
+00:00:12,100 --> 00:00:15,569
+Here is a small table, based on Apple's annual report.
+
+5
+00:00:15,569 --> 00:00:17,561
+Sales for each kind of product.
+
+6
+00:00:17,941 --> 00:00:21,121
+To understand one number, you need four other things.
+
+7
+00:00:21,121 --> 00:00:25,561
+The row name. The year at the top. The line that says dollars in millions.
+
+8
+00:00:25,561 --> 00:00:26,581
+And the footnote.
+
+9
+00:00:26,961 --> 00:00:31,316
+Together they say: services sold one hundred and nine billion dollars in
+
+10
+00:00:31,316 --> 00:00:32,465
+twenty twenty-five.
+
+11
+00:00:33,866 --> 00:00:36,504
+An AI can't read a whole report at once.
+
+12
+00:00:36,504 --> 00:00:39,471
+So the report is first cut into small pieces,
+
+13
+00:00:39,471 --> 00:00:40,394
+called chunks.
+
+14
+00:00:40,774 --> 00:00:43,296
+Most tools cut by size. They count words,
+
+15
+00:00:43,296 --> 00:00:45,510
+and cut wherever the count runs out.
+
+16
+00:00:45,890 --> 00:00:49,858
+So a table gets sliced in half. Look at what is left in the second piece.
+
+17
+00:00:51,266 --> 00:00:55,305
+No year. No unit. Is that one hundred and nine thousand dollars,
+
+18
+00:00:55,305 --> 00:00:57,325
+or one hundred and nine billion?
+
+19
+00:00:57,705 --> 00:01:00,990
+The AI has to guess. Or it says it can't find the answer.
+
+20
+00:01:01,370 --> 00:01:04,518
+We checked this on fifty-five real annual reports,
+
+21
+00:01:04,518 --> 00:01:07,603
+about a hundred and thirty-five thousand numbers.
+
+22
+00:01:07,603 --> 00:01:12,954
+With cutting by size, only 50 percent of numbers kept everything needed to read them.
+
+23
+00:01:14,366 --> 00:01:18,932
+The fix is simple to say. Never separate a number from the things that explain it.
+
+24
+00:01:19,312 --> 00:01:23,568
+When a big table must be split, every piece carries a copy of the title,
+
+25
+00:01:23,568 --> 00:01:27,056
+the unit, the column years, and the footnotes its rows use.
+
+26
+00:01:27,436 --> 00:01:29,687
+It's like numbering the pages of a letter.
+
+27
+00:01:29,687 --> 00:01:33,494
+Drop them on the floor, and each page still tells you where it belongs.
+
+28
+00:01:34,900 --> 00:01:39,076
+With cutting by size, 50 percent of numbers keep their context.
+
+29
+00:01:39,076 --> 00:01:42,324
+With the most popular smart splitter, 61 percent.
+
+30
+00:01:42,704 --> 00:01:46,610
+With ours, 99.9 percent. That is what it was built to do,
+
+31
+00:01:46,610 --> 00:01:50,106
+so the real question is: do the answers get better?
+
+32
+00:01:51,500 --> 00:01:55,968
+We asked a small AI model five hundred and seventy-nine questions,
+
+33
+00:01:55,968 --> 00:01:58,676
+and handed it the right piece each time.
+
+34
+00:01:58,676 --> 00:02:03,416
+With the popular splitter, 21 percent of its answers were fully right.
+
+35
+00:02:03,416 --> 00:02:04,364
+With ours, 23.
+
+36
+00:02:04,744 --> 00:02:07,967
+Hardly better. It read the digits correctly more often.
+
+37
+00:02:07,967 --> 00:02:10,546
+Then it ignored the line that said millions.
+
+38
+00:02:10,926 --> 00:02:15,255
+So we tried one more thing. We wrote the unit at the end of every row.
+
+39
+00:02:15,255 --> 00:02:17,481
+Right answers went up to 30 percent.
+
+40
+00:02:17,481 --> 00:02:21,316
+And that gain held on new questions the method had never seen.
+
+41
+00:02:22,700 --> 00:02:25,168
+Was the cutting to blame, or the small AI?
+
+42
+00:02:25,168 --> 00:02:28,225
+We gave the same new questions to a much bigger one.
+
+43
+00:02:28,605 --> 00:02:31,115
+The bigger AI did notice the heading.
+
+44
+00:02:31,115 --> 00:02:34,644
+It went from 37 percent to 50 with our pieces alone.
+
+45
+00:02:34,644 --> 00:02:38,375
+Writing the unit on every row added only a little more.
+
+46
+00:02:38,756 --> 00:02:42,064
+So a small AI needs the unit right beside the number.
+
+47
+00:02:42,064 --> 00:02:45,497
+A bigger one mostly needs it to be in the piece at all.
+
+48
+00:02:46,899 --> 00:02:50,799
+So there are two lessons. Keep a table together with its explanation.
+
+49
+00:02:50,799 --> 00:02:54,473
+And if something really matters, put it right next to the number.
+

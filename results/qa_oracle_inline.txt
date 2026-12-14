@@ -1,0 +1,1 @@
+bound+inline  right 32.6% [26.1, 39.2]  scale 26.5 period 4.5 other 17.2 abstain 19.2 | evidence 100.0 complete 100.0 | prompt tokens 514

@@ -1,0 +1,100 @@
+\documentclass[11pt]{article}
+\usepackage{style}
+\input{numbers}
+\title{\bfseries When Is Nearby Enough? Keeping Financial Tables\\Readable in Retrieval-Augmented Generation}
+\author{Abhimanyu Bhagwati}\date{\paperdate}
+\begin{document}\maketitle
+\begin{abstract}\noindent
+Retrieval systems cut documents into chunks, and the cut often separates a number in a table from the header, unit and footnotes that give it meaning. In \filings annual reports with \nTab tagged table numbers, a common splitter keeps all of that context for only \kRec of them. We build a chunker in Rust that gives every piece of a table its title, unit, header and cited notes, at \mbs\,MB per second on one core. We then test whether answers improve, using values that the companies themselves tagged as the answer key. Keeping the context nearby helps a 4-billion-parameter model read the right digits (\prdBnd against \prdRec), yet it often ignores the unit, and fully right answers barely move. Writing the unit at the end of every row does help: \pInl right against \pRec over \nBoth questions, a difference of \pdInl points. We confirmed this on a question set that was drawn after the method was fixed. A 30-billion-parameter model behaves differently: on the fresh questions it gains \dbrH points from nearby context alone, and the unit on every row adds little. When the model must also find the right chunk, the gain shrinks to \pedInl points and is not conclusive, because the evidence is missing for more than 60\% of the questions.
+\end{abstract}
+
+\section{Introduction}
+A number in a financial table means nothing alone. ``109,158'' needs a row label, a column header with a year, a caption that says \emph{in millions}, and sometimes a footnote. Retrieval-augmented generation~\cite{lewis2020rag} first cuts documents into chunks, and the cut often falls between the number and the things that explain it. A language model that receives the second half of a table sees digits without a year or a unit.
+
+Splitters that respect document structure help~\cite{yepes2024}, and later chunking work adds context from the whole document to each embedding~\cite{gunther2024late}. Neither guarantees that a given number keeps its own header, unit and notes. This paper looks at that guarantee directly and asks three questions. How often do common chunkers break it? What does it cost to enforce it? And does enforcing it make answers better?
+
+Our answer to the last question is more qualified than we expected. We contribute:
+\begin{itemize}
+\item A chunker in Rust that reads SEC filings as HTML, recovers table structure that the markup does not declare, and gives every table piece its title, unit, header rows, and the footnotes that its own rows cite.
+\item A measurement that needs no human or model labels. Companies tag the numbers in their filings in a machine-readable format (inline XBRL). Those tags supply exact values, periods and scales, and we use them both to audit the parser and to grade answers.
+\item An ablation that shows which piece of context matters. It is the unit.
+\item Evidence that a small model often ignores a unit that is present in its context while a larger one uses it, and a simple change to the chunk text that helps the small model, confirmed on fresh questions.
+\end{itemize}
+
+\section{Related work}
+FinQA~\cite{chen2021finqa} and TAT-QA~\cite{zhu2021tatqa} test numerical reasoning over tables and text that are given to the model. FinanceBench~\cite{islam2023financebench} tests open questions over filings. Jimeno Yepes et al.~\cite{yepes2024} chunk financial reports by structural elements and report better retrieval. A recent study~\cite{pdfchunk2026} compares parsers and chunkers for financial question answering from PDF files. Models also use information unevenly according to its position in the context~\cite{liu2023lost}. We differ in measuring, per number, whether the context needed to read it survived, and in grading scale errors separately from reading errors.
+
+\section{Method}
+\subsection{Reading the filing}
+SEC filings in HTML carry no table-header tags, no superscript tags, and no link between a footnote mark and its note. Structure exists only as visual style. The parser is a single pass over the HTML that produces one text buffer and a list of byte spans. It classifies each row as a header, a section label or data, from the position of the first numeric row and from dates. It looks for a unit phrase in the header rows and in the short paragraphs above the table. It finds footnote marks as small raised text or bracketed marks, and matches them to the notes that follow the table. Tables that directly follow another table without a caption inherit its unit.
+
+\subsection{Binding}
+The chunker packs rows until the token budget is full. Each piece starts with the section path, the table title, the unit caption and the header rows that apply to its first data row. If a split lands inside a labeled section of the table, the section label is repeated. Each piece ends with the notes cited by its rows, and the budget accounts for them before a row is added. Because chunks are lists of spans over one buffer, repeated context costs no extra parsing.
+
+\subsection{What ``kept'' means}\label{sec:kept}
+For each tagged number in a table, the parser gives the spans of its row label, its column header, its unit and its notes. A number is \emph{kept} if one chunk contains the number and all of those spans. This definition uses the same parser that the bound chunker uses. A near-perfect score for that chunker is therefore expected by construction, and checks only that the packing is correct. The informative figures are the scores of the other chunkers, and the answer accuracy in \cref{sec:answers}.
+
+\subsection{Baselines}
+\emph{Fixed size} takes a sliding window of tokens with 12.5\% overlap. \emph{Recursive} splits on paragraphs, then lines, sentences and words, with the same overlap, as popular libraries do. \emph{Whole rows} never cuts a row and carries no context. All chunkers receive the same text, with table cells separated by bars, so differences come only from boundaries and repetition.
+
+\section{Experimental setup}
+\paragraph{Filings.} \filings annual reports of large US companies (\mb\,MB of HTML), from a public mirror of SEC filings. One further filing was excluded because it places text by absolute coordinates and contains no tables, so the parser cannot read it.
+
+\paragraph{Questions.} \nq questions built from templates, such as \emph{What was Apple Inc.'s ``Assets Current'', as of 2024-09-28?} The concept name, period, segment and value come from the XBRL tags. No model writes or grades anything. We draw at most six questions per filing, one per concept. Of these, \nqSeg ask about a segment, \nqPrior about an earlier period, and only \nqNote about a number with a footnote.
+
+\paragraph{Model.} Qwen3-4B-Instruct~\cite{yang2025qwen3} with 4-bit weights, served by vLLM~\cite{kwon2023vllm} on a laptop GPU. The model returns the printed number and the stated unit as structured output. We grade an answer \emph{right} if digits and unit both match, \emph{wrong scale} if only the digits match, and \emph{wrong period} if it matches another year of the same item. \emph{Right digits} is the sum of right and wrong scale.
+
+\paragraph{Two conditions.} In the \emph{given-chunk} condition the model receives the one chunk that contains the number, which isolates reading from retrieval. In the \emph{end-to-end} condition, chunks from the filing are ranked by fused BM25 and dense scores~\cite{xiao2023bge}, and the best ones fill a budget of 1,500 tokens.
+
+\paragraph{Statistics.} Questions from one filing are alike, so 95\% intervals resample whole filings. Comparisons are paired by question.
+
+\section{Results}
+\subsection{Parser audit}
+The parser finds a row label for \auLab of tagged table numbers, a column header for \auHead, and a unit for \auUnit. Where the header shows a year, it agrees with the tagged period in \auYr of \auYrN cases. Units are the weak point, since some filings state them once at the start of a section or not at all.
+
+\subsection{Common chunkers break tables}
+\fig[.62]{figs/kept}{fig:kept}{Share of tagged table numbers whose chunk holds everything needed to read them. The bound chunker is near 100\% by construction (\cref{sec:kept}).}
+\begin{table}[t]\centering\small\input{figs/kept}\caption{Context kept at 512 tokens, in percent of tagged table numbers.}\label{tab:kept}\end{table}
+At 512 tokens, fixed-size chunks keep \kFixed of numbers readable, the recursive splitter \kRec, and whole-row splitting \kRows (\cref{fig:kept,tab:kept}). Keeping rows whole is not enough, because the header and caption stay behind in the first piece. At 256 tokens the fixed-size figure drops to \kFixedS.
+
+Binding is not free. It produces \cBound chunks against \cRec for the recursive splitter, \cRatio times as many vectors to store and search, because it starts a new chunk at every table and heading. The total number of tokens grows by only \tExtra.
+
+\subsection{Does it improve answers?}\label{sec:answers}
+\fig{figs/oracle}{fig:oracle}{What the model answers when it is given the chunk that contains the number.}
+\begin{table}[t]\centering\small\input{figs/qa_oracle}\caption{Given-chunk condition, in percent. The last column is the paired difference from the recursive splitter in percentage points.}\label{tab:oracle}\end{table}
+\paragraph{Given the right chunk.} The bound chunker raises fully right answers from \oRec with the recursive splitter to \oBound, a paired difference of \dBR points. The interval includes zero. The gain is clearer for reading the right digits, \rdRec against \rdBound (\dBRead points), and it comes with a shorter prompt (\tokB against \tokR tokens). \Cref{fig:oracle} shows why right answers move less than right digits: with the bound chunker, \scBound of answers have the right digits and the wrong scale, although the unit is always present. The model reports the number ``as printed'' and ignores the caption.
+
+\begin{table}[t]\centering\small\input{figs/qa_e2e}\caption{End-to-end condition with a 1,500-token budget, in percent. \emph{Evidence} is how often the retrieved text contains the number at all.}\label{tab:e2e}\end{table}
+\paragraph{End to end.} Once retrieval is included, the advantage disappears on this question set (\cref{tab:e2e}). The bound chunker retrieves the evidence somewhat more often (\evBound against \evRec), yet its right answers are \eBound against \eRec, a difference of \dE points. Both beat fixed-size chunks (\eFixed). Retrieval is now the main limit: the number is missing from the context for roughly two thirds of the questions, and the model declines to answer about half the time, which in those cases is the correct behavior. Better chunks cannot repair a chunk that was never found.
+
+\subsection{Which context matters}
+Removing the unit caption lowers right answers from \oBound to \oUnit, a paired change of \dUB points, and raises wrong-scale answers to \scUnit. Not repeating the header lowers them by \dHB points. The effects of the title (\dTB) and of the footnotes (\dNB) are not distinguishable from zero here, and with only \nqNote footnoted questions the test has little power to find a footnote effect.
+
+\subsection{Writing the unit on every row}
+If the model ignores a caption, the information can be moved to where the model looks. The variant \emph{bound + unit on rows} ends each row of money amounts with its unit, for example ``in millions''. Rows with percentages or per-share amounts are left alone. Checked against the tags, the written unit is right for \uRight of the money amounts that receive one; \uCover of them do. The rule is not perfect on other facts: \uBad of \uOther non-money values, such as share counts, received a money unit that does not apply.
+
+On the first question set this raises right answers from \oBound to \oInl, \dInlR points above the recursive splitter. However, we had designed the variant after reading the errors on those same questions. We therefore drew \nFresh new questions that share no filing and concept pair with the first set, and fixed the comparison of interest before running it: this variant against the recursive splitter, given the right chunk.
+
+\begin{table}[t]\centering\small\setlength{\tabcolsep}{4.5pt}\input{figs/fresh}\caption{Percent of fully right answers on the first and the fresh question set. ``+ unit'' is the bound chunker with the unit on every row. Differences are from the recursive splitter, in points.}\label{tab:fresh}\end{table}
+
+\Cref{tab:fresh} shows that the gain holds at a smaller size (\dirF points). The first estimate was inflated, as is common when a method is chosen on the data that measures it. Given the right chunk, binding without the unit on rows shows no gain in the fresh set. End to end, the two sets disagree about which of our variants is better, and pooled over \nBoth questions neither differs reliably from the recursive splitter (\pedBnd and \pedInl points).
+
+\subsection{A larger model}\label{sec:big}
+\begin{table}[t]\centering\small\setlength{\tabcolsep}{3pt}\input{figs/big}\caption{Fully right answers of two models on the same \nFresh fresh questions, given the right chunk, in percent. Differences are from the recursive splitter, in points.}\label{tab:big}\end{table}
+Is the ignored caption a property of the chunk or of the model? We repeated the given-chunk test on the fresh questions with Qwen3-30B-A3B-Instruct, also in 4 bits (\cref{tab:big}). It is better with every chunker, and it uses the context that the small model ignored. Binding alone now raises right answers from \recH to \bndH, a difference of \dbrH points, where the small model showed no measurable gain. Right digits with the wrong scale fall from \scbF of answers to \scbH.
+
+Writing the unit on every row adds \dibH points on top of binding, which is not distinguishable from zero. Taking the unit away costs \dubH points. The unit therefore matters to both models. The small one needs it beside the number, and for the larger one it is enough that it is in the chunk. The variant with the unit on every row is the best or tied for the best with both, and costs about ten more tokens per question.
+
+\subsection{Speed and memory}
+\begin{table}[t]\centering\small\begin{tabular}{lrrrr}\toprule & \multicolumn{2}{c}{One core} & \multicolumn{2}{c}{14 cores}\\ & seconds & peak MB & seconds & peak MB\\\midrule Rust: parse, audit spans, bind & \rsOne & \rsMem & \rsN & \rsMemN\\ Python: BeautifulSoup and LangChain & \pyOne & \pyMem & \pyN & --\\\bottomrule\end{tabular}\caption{Chunking \filings filings (\mb\,MB). The Python pipeline extracts text and splits it, and does not recover table structure. Its 14-process memory was not measured reliably.}\label{tab:speed}\end{table}
+On one core the Rust chunker processes \mbs\,MB per second, about \spOne times faster than a common Python pipeline that does less work, with \rsMem\,MB of peak memory against \pyMem\,MB (\cref{tab:speed}). On 14 cores it processes the whole set in \rsN seconds. Chunking is rarely the slowest step in a pipeline that also computes embeddings. The practical benefit is that a change to the chunking rules can be tested on the whole corpus in under a second.
+
+\section{Limitations}
+The questions are templates over tagged concepts. They use accounting names that a person might phrase differently, and they ask only for single numbers. The corpus is \filings filings from large companies. Most accuracy results come from one small model. The parser is tuned to SEC HTML and will not read PDF files or text placed by coordinates. Reported parser coverage is an internal measure: we checked years against tags, but did not label tables by hand.
+
+\section{Conclusion}
+Keeping a table's context together is cheap, and it is needed to read a number correctly, but it is not sufficient. How much it helps depends on the reader. A 30-billion-parameter model uses a caption that sits above the rows. A 4-billion-parameter model often reports the number and ignores the caption, and for it the one fact that matters has to be repeated beside every value. Writing the unit on every row is the safer default, since it helps the small model and does not hurt the larger one. For questions over whole filings, the next improvement has to come from retrieval.
+
+\disclosure
+\bibliographystyle{unsrtnat}\bibliography{refs}
+\end{document}

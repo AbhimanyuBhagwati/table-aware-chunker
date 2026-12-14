@@ -1,0 +1,6 @@
+  200/288 llm calls
+recursive     right 15.6% [11.1, 20.5]  scale 4.9 period 4.2 other 24.0 abstain 51.4 | evidence 28.5 complete 25.3 | prompt tokens 1381
+  200/288 llm calls
+bound         right 22.9% [17.7, 28.1]  scale 3.8 period 3.5 other 22.6 abstain 47.2 | evidence 38.9 complete 38.9 | prompt tokens 1370
+  200/288 llm calls
+bound+inline  right 19.1% [13.9, 24.3]  scale 4.9 period 5.6 other 22.9 abstain 47.6 | evidence 37.2 complete 37.2 | prompt tokens 1368

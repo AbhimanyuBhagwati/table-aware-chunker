@@ -1,0 +1,8669 @@
+[
+  {
+    "budget": 1500,
+    "chunks": 16216,
+    "method": "recursive",
+    "n": 512,
+    "oracle": false,
+    "outcomes": [
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1560,
+        "filing": "AAPL",
+        "hit": false,
+        "id": 0,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1503,
+        "filing": "AAPL",
+        "hit": false,
+        "id": 1,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1571,
+        "filing": "AAPL",
+        "hit": false,
+        "id": 2,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "4280 millions",
+        "complete": true,
+        "ctx_tokens": 1540,
+        "filing": "AAPL",
+        "hit": true,
+        "id": 3,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": "-1333 as printed",
+        "complete": true,
+        "ctx_tokens": 1319,
+        "filing": "AAPL",
+        "hit": true,
+        "id": 4,
+        "rank": 0,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1586,
+        "filing": "AAPL",
+        "hit": false,
+        "id": 5,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1124,
+        "filing": "ABT",
+        "hit": false,
+        "id": 6,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1348,
+        "filing": "ABT",
+        "hit": false,
+        "id": 7,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "777 millions",
+        "complete": false,
+        "ctx_tokens": 1372,
+        "filing": "ABT",
+        "hit": false,
+        "id": 8,
+        "rank": null,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1416,
+        "filing": "ABT",
+        "hit": false,
+        "id": 9,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "253 millions",
+        "complete": false,
+        "ctx_tokens": 1383,
+        "filing": "ABT",
+        "hit": false,
+        "id": 10,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1374,
+        "filing": "ABT",
+        "hit": false,
+        "id": 11,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1467,
+        "filing": "AMT",
+        "hit": false,
+        "id": 12,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1233,
+        "filing": "AMT",
+        "hit": false,
+        "id": 13,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1273,
+        "filing": "AMT",
+        "hit": false,
+        "id": 14,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1263,
+        "filing": "AMT",
+        "hit": false,
+        "id": 15,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1244,
+        "filing": "AMT",
+        "hit": false,
+        "id": 16,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1199,
+        "filing": "AMT",
+        "hit": false,
+        "id": 17,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "-6547 as printed",
+        "complete": false,
+        "ctx_tokens": 1380,
+        "filing": "AXP",
+        "hit": false,
+        "id": 18,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1308,
+        "filing": "AXP",
+        "hit": false,
+        "id": 19,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1452,
+        "filing": "AXP",
+        "hit": false,
+        "id": 20,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1386,
+        "filing": "AXP",
+        "hit": false,
+        "id": 21,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "8252 millions",
+        "complete": true,
+        "ctx_tokens": 1405,
+        "filing": "AXP",
+        "hit": true,
+        "id": 22,
+        "rank": 2,
+        "verdict": "other"
+      },
+      {
+        "answer": "245 billions",
+        "complete": true,
+        "ctx_tokens": 1330,
+        "filing": "AXP",
+        "hit": true,
+        "id": 23,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "-234 as printed",
+        "complete": true,
+        "ctx_tokens": 1379,
+        "filing": "BA",
+        "hit": true,
+        "id": 24,
+        "rank": 0,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": "52,586 millions",
+        "complete": false,
+        "ctx_tokens": 1609,
+        "filing": "BA",
+        "hit": false,
+        "id": 25,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1151,
+        "filing": "BA",
+        "hit": false,
+        "id": 26,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1112,
+        "filing": "BA",
+        "hit": false,
+        "id": 27,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "13,015 as printed",
+        "complete": true,
+        "ctx_tokens": 1569,
+        "filing": "BA",
+        "hit": true,
+        "id": 28,
+        "rank": 0,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": "7,837 millions",
+        "complete": true,
+        "ctx_tokens": 1152,
+        "filing": "BA",
+        "hit": true,
+        "id": 29,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1140,
+        "filing": "BAC",
+        "hit": false,
+        "id": 30,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "182 millions",
+        "complete": false,
+        "ctx_tokens": 1433,
+        "filing": "BAC",
+        "hit": false,
+        "id": 31,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "113020 as printed",
+        "complete": false,
+        "ctx_tokens": 1241,
+        "filing": "BAC",
+        "hit": false,
+        "id": 32,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1412,
+        "filing": "BAC",
+        "hit": false,
+        "id": 33,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "2122 millions",
+        "complete": true,
+        "ctx_tokens": 1443,
+        "filing": "BAC",
+        "hit": true,
+        "id": 34,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1427,
+        "filing": "BAC",
+        "hit": false,
+        "id": 35,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "4,151 millions",
+        "complete": false,
+        "ctx_tokens": 1166,
+        "filing": "CAT",
+        "hit": false,
+        "id": 36,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "2690 millions",
+        "complete": false,
+        "ctx_tokens": 1563,
+        "filing": "CAT",
+        "hit": false,
+        "id": 37,
+        "rank": null,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "44,331 millions",
+        "complete": false,
+        "ctx_tokens": 1568,
+        "filing": "CAT",
+        "hit": false,
+        "id": 38,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "1032 millions",
+        "complete": false,
+        "ctx_tokens": 1370,
+        "filing": "CAT",
+        "hit": true,
+        "id": 39,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": "6704 millions",
+        "complete": false,
+        "ctx_tokens": 1136,
+        "filing": "CAT",
+        "hit": false,
+        "id": 40,
+        "rank": null,
+        "verdict": "right"
+      },
+      {
+        "answer": "2,180 millions",
+        "complete": false,
+        "ctx_tokens": 1186,
+        "filing": "CAT",
+        "hit": false,
+        "id": 41,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1583,
+        "filing": "CL",
+        "hit": false,
+        "id": 42,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1520,
+        "filing": "CL",
+        "hit": false,
+        "id": 43,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1422,
+        "filing": "CL",
+        "hit": false,
+        "id": 44,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "190 millions",
+        "complete": false,
+        "ctx_tokens": 1492,
+        "filing": "CL",
+        "hit": false,
+        "id": 45,
+        "rank": null,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "2682 as printed",
+        "complete": false,
+        "ctx_tokens": 1305,
+        "filing": "CL",
+        "hit": false,
+        "id": 46,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1454,
+        "filing": "CL",
+        "hit": false,
+        "id": 47,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "28 millions",
+        "complete": true,
+        "ctx_tokens": 1184,
+        "filing": "CMCSA",
+        "hit": true,
+        "id": 48,
+        "rank": 1,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1329,
+        "filing": "CMCSA",
+        "hit": false,
+        "id": 49,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "15,070 millions",
+        "complete": true,
+        "ctx_tokens": 1463,
+        "filing": "CMCSA",
+        "hit": true,
+        "id": 50,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": "8,110 millions",
+        "complete": true,
+        "ctx_tokens": 1266,
+        "filing": "CMCSA",
+        "hit": true,
+        "id": 51,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": "62548 millions",
+        "complete": false,
+        "ctx_tokens": 1516,
+        "filing": "CMCSA",
+        "hit": false,
+        "id": 52,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "14,336 millions",
+        "complete": false,
+        "ctx_tokens": 1434,
+        "filing": "CMCSA",
+        "hit": false,
+        "id": 53,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "3,006 millions",
+        "complete": true,
+        "ctx_tokens": 1452,
+        "filing": "COP",
+        "hit": true,
+        "id": 54,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "940 millions",
+        "complete": false,
+        "ctx_tokens": 1473,
+        "filing": "COP",
+        "hit": false,
+        "id": 55,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "9218 millions",
+        "complete": true,
+        "ctx_tokens": 1568,
+        "filing": "COP",
+        "hit": true,
+        "id": 56,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": "780 millions",
+        "complete": false,
+        "ctx_tokens": 1511,
+        "filing": "COP",
+        "hit": false,
+        "id": 57,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1450,
+        "filing": "COP",
+        "hit": false,
+        "id": 58,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1450,
+        "filing": "COP",
+        "hit": false,
+        "id": 59,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1353,
+        "filing": "COST",
+        "hit": false,
+        "id": 60,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "29164 millions",
+        "complete": false,
+        "ctx_tokens": 1519,
+        "filing": "COST",
+        "hit": false,
+        "id": 61,
+        "rank": null,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1314,
+        "filing": "COST",
+        "hit": false,
+        "id": 62,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "2,725 as printed",
+        "complete": true,
+        "ctx_tokens": 1411,
+        "filing": "COST",
+        "hit": true,
+        "id": 63,
+        "rank": 1,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1385,
+        "filing": "COST",
+        "hit": false,
+        "id": 64,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1377,
+        "filing": "COST",
+        "hit": false,
+        "id": 65,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1329,
+        "filing": "CSCO",
+        "hit": false,
+        "id": 66,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1489,
+        "filing": "CSCO",
+        "hit": false,
+        "id": 67,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "34,570 millions",
+        "complete": true,
+        "ctx_tokens": 1365,
+        "filing": "CSCO",
+        "hit": true,
+        "id": 68,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1224,
+        "filing": "CSCO",
+        "hit": false,
+        "id": 69,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1179,
+        "filing": "CSCO",
+        "hit": false,
+        "id": 70,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1462,
+        "filing": "CSCO",
+        "hit": true,
+        "id": 71,
+        "rank": 0,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1533,
+        "filing": "CVX",
+        "hit": false,
+        "id": 72,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "134 millions",
+        "complete": true,
+        "ctx_tokens": 1299,
+        "filing": "CVX",
+        "hit": true,
+        "id": 73,
+        "rank": 2,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1539,
+        "filing": "CVX",
+        "hit": false,
+        "id": 74,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1219,
+        "filing": "CVX",
+        "hit": false,
+        "id": 75,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1665,
+        "filing": "CVX",
+        "hit": false,
+        "id": 76,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "469 millions",
+        "complete": true,
+        "ctx_tokens": 1404,
+        "filing": "CVX",
+        "hit": true,
+        "id": 77,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": "555 as printed",
+        "complete": true,
+        "ctx_tokens": 1280,
+        "filing": "DIS",
+        "hit": true,
+        "id": 78,
+        "rank": 0,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1416,
+        "filing": "DIS",
+        "hit": false,
+        "id": 79,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1403,
+        "filing": "DIS",
+        "hit": false,
+        "id": 80,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "3181 as printed",
+        "complete": false,
+        "ctx_tokens": 1493,
+        "filing": "DIS",
+        "hit": false,
+        "id": 81,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "804 as printed",
+        "complete": true,
+        "ctx_tokens": 1370,
+        "filing": "DIS",
+        "hit": true,
+        "id": 82,
+        "rank": 2,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1366,
+        "filing": "DIS",
+        "hit": false,
+        "id": 83,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "9649 as printed",
+        "complete": false,
+        "ctx_tokens": 1467,
+        "filing": "DUK",
+        "hit": true,
+        "id": 84,
+        "rank": 1,
+        "verdict": "other"
+      },
+      {
+        "answer": "82 millions",
+        "complete": false,
+        "ctx_tokens": 1490,
+        "filing": "DUK",
+        "hit": false,
+        "id": 85,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1425,
+        "filing": "DUK",
+        "hit": false,
+        "id": 86,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1551,
+        "filing": "DUK",
+        "hit": false,
+        "id": 87,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1453,
+        "filing": "DUK",
+        "hit": false,
+        "id": 88,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "9 millions",
+        "complete": false,
+        "ctx_tokens": 1445,
+        "filing": "DUK",
+        "hit": false,
+        "id": 89,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1347,
+        "filing": "EOG",
+        "hit": false,
+        "id": 90,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "173 millions",
+        "complete": false,
+        "ctx_tokens": 1382,
+        "filing": "EOG",
+        "hit": false,
+        "id": 91,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "391 millions",
+        "complete": true,
+        "ctx_tokens": 1404,
+        "filing": "EOG",
+        "hit": true,
+        "id": 92,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1307,
+        "filing": "EOG",
+        "hit": false,
+        "id": 93,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "4,361 millions",
+        "complete": false,
+        "ctx_tokens": 1364,
+        "filing": "EOG",
+        "hit": false,
+        "id": 94,
+        "rank": null,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1262,
+        "filing": "EOG",
+        "hit": false,
+        "id": 95,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1409,
+        "filing": "F",
+        "hit": false,
+        "id": 96,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "-1413 millions",
+        "complete": true,
+        "ctx_tokens": 1119,
+        "filing": "F",
+        "hit": true,
+        "id": 97,
+        "rank": 1,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1564,
+        "filing": "F",
+        "hit": false,
+        "id": 98,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1422,
+        "filing": "F",
+        "hit": false,
+        "id": 99,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "5879 millions",
+        "complete": false,
+        "ctx_tokens": 1272,
+        "filing": "F",
+        "hit": false,
+        "id": 100,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "15309 as printed",
+        "complete": false,
+        "ctx_tokens": 1635,
+        "filing": "F",
+        "hit": false,
+        "id": 101,
+        "rank": null,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "137 millions",
+        "complete": false,
+        "ctx_tokens": 1390,
+        "filing": "GE",
+        "hit": false,
+        "id": 102,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1292,
+        "filing": "GE",
+        "hit": false,
+        "id": 103,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1098,
+        "filing": "GE",
+        "hit": false,
+        "id": 104,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "28605 millions",
+        "complete": false,
+        "ctx_tokens": 1551,
+        "filing": "GE",
+        "hit": false,
+        "id": 105,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "213 as printed",
+        "complete": true,
+        "ctx_tokens": 1208,
+        "filing": "GE",
+        "hit": true,
+        "id": 106,
+        "rank": 1,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": "4,731 millions",
+        "complete": true,
+        "ctx_tokens": 1530,
+        "filing": "GE",
+        "hit": true,
+        "id": 107,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "4.4 billions",
+        "complete": false,
+        "ctx_tokens": 1371,
+        "filing": "GM",
+        "hit": false,
+        "id": 108,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1444,
+        "filing": "GM",
+        "hit": false,
+        "id": 109,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1220,
+        "filing": "GM",
+        "hit": false,
+        "id": 110,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1223,
+        "filing": "GM",
+        "hit": false,
+        "id": 111,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1438,
+        "filing": "GM",
+        "hit": false,
+        "id": 112,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "2.941 billions",
+        "complete": false,
+        "ctx_tokens": 1330,
+        "filing": "GM",
+        "hit": false,
+        "id": 113,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "155.47 billions",
+        "complete": false,
+        "ctx_tokens": 1325,
+        "filing": "GS",
+        "hit": false,
+        "id": 114,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1141,
+        "filing": "GS",
+        "hit": false,
+        "id": 115,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1473,
+        "filing": "GS",
+        "hit": false,
+        "id": 116,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1450,
+        "filing": "GS",
+        "hit": false,
+        "id": 117,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "32487 as printed",
+        "complete": true,
+        "ctx_tokens": 1568,
+        "filing": "GS",
+        "hit": true,
+        "id": 118,
+        "rank": 1,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": "432 millions",
+        "complete": true,
+        "ctx_tokens": 1342,
+        "filing": "GS",
+        "hit": true,
+        "id": 119,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1394,
+        "filing": "HD",
+        "hit": true,
+        "id": 120,
+        "rank": 2,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1419,
+        "filing": "HD",
+        "hit": false,
+        "id": 121,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1151,
+        "filing": "HD",
+        "hit": false,
+        "id": 122,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "2.0 billions",
+        "complete": true,
+        "ctx_tokens": 1523,
+        "filing": "HD",
+        "hit": true,
+        "id": 123,
+        "rank": 1,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1209,
+        "filing": "HD",
+        "hit": false,
+        "id": 124,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "1.5 billions",
+        "complete": false,
+        "ctx_tokens": 1282,
+        "filing": "HD",
+        "hit": false,
+        "id": 125,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1480,
+        "filing": "HON",
+        "hit": false,
+        "id": 126,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1555,
+        "filing": "HON",
+        "hit": false,
+        "id": 127,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1439,
+        "filing": "HON",
+        "hit": false,
+        "id": 128,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1436,
+        "filing": "HON",
+        "hit": false,
+        "id": 129,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1458,
+        "filing": "HON",
+        "hit": false,
+        "id": 130,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1440,
+        "filing": "HON",
+        "hit": false,
+        "id": 131,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1642,
+        "filing": "INTC",
+        "hit": true,
+        "id": 132,
+        "rank": 2,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "3,047 millions",
+        "complete": true,
+        "ctx_tokens": 1438,
+        "filing": "INTC",
+        "hit": true,
+        "id": 133,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "675 as printed",
+        "complete": true,
+        "ctx_tokens": 1298,
+        "filing": "INTC",
+        "hit": true,
+        "id": 134,
+        "rank": 0,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1626,
+        "filing": "INTC",
+        "hit": false,
+        "id": 135,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "5,633 as printed",
+        "complete": false,
+        "ctx_tokens": 1421,
+        "filing": "INTC",
+        "hit": false,
+        "id": 136,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "3.1 billions",
+        "complete": false,
+        "ctx_tokens": 1441,
+        "filing": "INTC",
+        "hit": false,
+        "id": 137,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1510,
+        "filing": "JNJ",
+        "hit": false,
+        "id": 138,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "116 millions",
+        "complete": false,
+        "ctx_tokens": 1538,
+        "filing": "JNJ",
+        "hit": true,
+        "id": 139,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": "85159 millions",
+        "complete": true,
+        "ctx_tokens": 1195,
+        "filing": "JNJ",
+        "hit": true,
+        "id": 140,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": "10,311 as printed",
+        "complete": false,
+        "ctx_tokens": 1515,
+        "filing": "JNJ",
+        "hit": false,
+        "id": 141,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "335.00 as printed",
+        "complete": false,
+        "ctx_tokens": 1134,
+        "filing": "JNJ",
+        "hit": false,
+        "id": 142,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "11991 millions",
+        "complete": false,
+        "ctx_tokens": 1273,
+        "filing": "JNJ",
+        "hit": false,
+        "id": 143,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1160,
+        "filing": "JPM",
+        "hit": false,
+        "id": 144,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "344.8 billions",
+        "complete": false,
+        "ctx_tokens": 1532,
+        "filing": "JPM",
+        "hit": false,
+        "id": 145,
+        "rank": null,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1120,
+        "filing": "JPM",
+        "hit": false,
+        "id": 146,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1282,
+        "filing": "JPM",
+        "hit": false,
+        "id": 147,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1387,
+        "filing": "JPM",
+        "hit": false,
+        "id": 148,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "152 millions",
+        "complete": true,
+        "ctx_tokens": 1567,
+        "filing": "JPM",
+        "hit": true,
+        "id": 149,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": "-205 millions",
+        "complete": false,
+        "ctx_tokens": 1451,
+        "filing": "KO",
+        "hit": true,
+        "id": 150,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "3,485 millions",
+        "complete": false,
+        "ctx_tokens": 1446,
+        "filing": "KO",
+        "hit": false,
+        "id": 151,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1169,
+        "filing": "KO",
+        "hit": false,
+        "id": 152,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "-2893 millions",
+        "complete": true,
+        "ctx_tokens": 1115,
+        "filing": "KO",
+        "hit": true,
+        "id": 153,
+        "rank": 1,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1556,
+        "filing": "KO",
+        "hit": false,
+        "id": 154,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "588 millions",
+        "complete": true,
+        "ctx_tokens": 1425,
+        "filing": "KO",
+        "hit": true,
+        "id": 155,
+        "rank": 1,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1456,
+        "filing": "LIN",
+        "hit": false,
+        "id": 156,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "4,718 millions",
+        "complete": true,
+        "ctx_tokens": 1642,
+        "filing": "LIN",
+        "hit": true,
+        "id": 157,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1518,
+        "filing": "LIN",
+        "hit": false,
+        "id": 158,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "13 millions",
+        "complete": true,
+        "ctx_tokens": 1478,
+        "filing": "LIN",
+        "hit": true,
+        "id": 159,
+        "rank": 1,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1491,
+        "filing": "LIN",
+        "hit": false,
+        "id": 160,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1376,
+        "filing": "LIN",
+        "hit": false,
+        "id": 161,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "1897 millions",
+        "complete": true,
+        "ctx_tokens": 1694,
+        "filing": "LMT",
+        "hit": true,
+        "id": 162,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "-666 millions",
+        "complete": false,
+        "ctx_tokens": 1450,
+        "filing": "LMT",
+        "hit": false,
+        "id": 163,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "545 millions",
+        "complete": true,
+        "ctx_tokens": 1483,
+        "filing": "LMT",
+        "hit": true,
+        "id": 164,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1308,
+        "filing": "LMT",
+        "hit": false,
+        "id": 165,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "7,802 millions",
+        "complete": true,
+        "ctx_tokens": 1176,
+        "filing": "LMT",
+        "hit": true,
+        "id": 166,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1413,
+        "filing": "LMT",
+        "hit": false,
+        "id": 167,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1296,
+        "filing": "MMM",
+        "hit": false,
+        "id": 168,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1098,
+        "filing": "MMM",
+        "hit": false,
+        "id": 169,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1355,
+        "filing": "MMM",
+        "hit": true,
+        "id": 170,
+        "rank": 0,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1297,
+        "filing": "MMM",
+        "hit": false,
+        "id": 171,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "462 as printed",
+        "complete": false,
+        "ctx_tokens": 1323,
+        "filing": "MMM",
+        "hit": false,
+        "id": 172,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1367,
+        "filing": "MMM",
+        "hit": false,
+        "id": 173,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1566,
+        "filing": "MRK",
+        "hit": false,
+        "id": 174,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "97 millions",
+        "complete": false,
+        "ctx_tokens": 1465,
+        "filing": "MRK",
+        "hit": false,
+        "id": 175,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1418,
+        "filing": "MRK",
+        "hit": false,
+        "id": 176,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1415,
+        "filing": "MRK",
+        "hit": false,
+        "id": 177,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "451 millions",
+        "complete": true,
+        "ctx_tokens": 1291,
+        "filing": "MRK",
+        "hit": true,
+        "id": 178,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1561,
+        "filing": "MRK",
+        "hit": false,
+        "id": 179,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "352 millions",
+        "complete": false,
+        "ctx_tokens": 1560,
+        "filing": "NEE",
+        "hit": false,
+        "id": 180,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1220,
+        "filing": "NEE",
+        "hit": false,
+        "id": 181,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "5462 millions",
+        "complete": false,
+        "ctx_tokens": 1607,
+        "filing": "NEE",
+        "hit": false,
+        "id": 182,
+        "rank": null,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1525,
+        "filing": "NEE",
+        "hit": false,
+        "id": 183,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1587,
+        "filing": "NEE",
+        "hit": false,
+        "id": 184,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "3,558 millions",
+        "complete": false,
+        "ctx_tokens": 1401,
+        "filing": "NEE",
+        "hit": false,
+        "id": 185,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "3,473 millions",
+        "complete": true,
+        "ctx_tokens": 1334,
+        "filing": "NEM",
+        "hit": true,
+        "id": 186,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1246,
+        "filing": "NEM",
+        "hit": false,
+        "id": 187,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "2,855 as printed",
+        "complete": false,
+        "ctx_tokens": 1102,
+        "filing": "NEM",
+        "hit": false,
+        "id": 188,
+        "rank": null,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1351,
+        "filing": "NEM",
+        "hit": false,
+        "id": 189,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1159,
+        "filing": "NEM",
+        "hit": false,
+        "id": 190,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1257,
+        "filing": "NEM",
+        "hit": false,
+        "id": 191,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1148,
+        "filing": "NFLX",
+        "hit": false,
+        "id": 192,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1449,
+        "filing": "NFLX",
+        "hit": false,
+        "id": 193,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1225,
+        "filing": "NFLX",
+        "hit": false,
+        "id": 194,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "96,795 thousands",
+        "complete": false,
+        "ctx_tokens": 1364,
+        "filing": "NFLX",
+        "hit": false,
+        "id": 195,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "442,391 thousands",
+        "complete": true,
+        "ctx_tokens": 1318,
+        "filing": "NFLX",
+        "hit": true,
+        "id": 196,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "797415 thousands",
+        "complete": false,
+        "ctx_tokens": 1249,
+        "filing": "NFLX",
+        "hit": false,
+        "id": 197,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1377,
+        "filing": "NKE",
+        "hit": false,
+        "id": 198,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1483,
+        "filing": "NKE",
+        "hit": false,
+        "id": 199,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "5888 millions",
+        "complete": false,
+        "ctx_tokens": 1546,
+        "filing": "NKE",
+        "hit": true,
+        "id": 200,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1216,
+        "filing": "NKE",
+        "hit": false,
+        "id": 201,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1679,
+        "filing": "NKE",
+        "hit": false,
+        "id": 202,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "666 millions",
+        "complete": false,
+        "ctx_tokens": 1481,
+        "filing": "NKE",
+        "hit": false,
+        "id": 203,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "1,013 millions",
+        "complete": true,
+        "ctx_tokens": 1188,
+        "filing": "NVDA",
+        "hit": true,
+        "id": 204,
+        "rank": 1,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "unit: (In millions) millions",
+        "complete": true,
+        "ctx_tokens": 1385,
+        "filing": "NVDA",
+        "hit": true,
+        "id": 205,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1269,
+        "filing": "NVDA",
+        "hit": false,
+        "id": 206,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "8,459 millions",
+        "complete": true,
+        "ctx_tokens": 1404,
+        "filing": "NVDA",
+        "hit": true,
+        "id": 207,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": "34.0 billions",
+        "complete": false,
+        "ctx_tokens": 1361,
+        "filing": "NVDA",
+        "hit": false,
+        "id": 208,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "12,914 millions",
+        "complete": false,
+        "ctx_tokens": 1297,
+        "filing": "NVDA",
+        "hit": false,
+        "id": 209,
+        "rank": null,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "3484 millions",
+        "complete": false,
+        "ctx_tokens": 1080,
+        "filing": "PEP",
+        "hit": true,
+        "id": 210,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1678,
+        "filing": "PEP",
+        "hit": false,
+        "id": 211,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1225,
+        "filing": "PEP",
+        "hit": false,
+        "id": 212,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1038,
+        "filing": "PEP",
+        "hit": false,
+        "id": 213,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1282,
+        "filing": "PEP",
+        "hit": false,
+        "id": 214,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "10,815 millions",
+        "complete": true,
+        "ctx_tokens": 1132,
+        "filing": "PEP",
+        "hit": true,
+        "id": 215,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "-4411 millions",
+        "complete": true,
+        "ctx_tokens": 1344,
+        "filing": "PFE",
+        "hit": true,
+        "id": 216,
+        "rank": 2,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "116,725 as printed",
+        "complete": true,
+        "ctx_tokens": 1537,
+        "filing": "PFE",
+        "hit": true,
+        "id": 217,
+        "rank": 0,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1226,
+        "filing": "PFE",
+        "hit": false,
+        "id": 218,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "872 millions",
+        "complete": true,
+        "ctx_tokens": 1348,
+        "filing": "PFE",
+        "hit": true,
+        "id": 219,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "22 as printed",
+        "complete": false,
+        "ctx_tokens": 1429,
+        "filing": "PFE",
+        "hit": false,
+        "id": 220,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1266,
+        "filing": "PFE",
+        "hit": false,
+        "id": 221,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1530,
+        "filing": "PG",
+        "hit": false,
+        "id": 222,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "255 as printed",
+        "complete": true,
+        "ctx_tokens": 1273,
+        "filing": "PG",
+        "hit": true,
+        "id": 223,
+        "rank": 2,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1385,
+        "filing": "PG",
+        "hit": false,
+        "id": 224,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "22,669 millions",
+        "complete": false,
+        "ctx_tokens": 1414,
+        "filing": "PG",
+        "hit": false,
+        "id": 225,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "546 as printed",
+        "complete": false,
+        "ctx_tokens": 1502,
+        "filing": "PG",
+        "hit": false,
+        "id": 226,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "120 as printed",
+        "complete": true,
+        "ctx_tokens": 1340,
+        "filing": "PG",
+        "hit": true,
+        "id": 227,
+        "rank": 0,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": "74424 millions",
+        "complete": true,
+        "ctx_tokens": 1349,
+        "filing": "PGR",
+        "hit": true,
+        "id": 228,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": "1,961 millions",
+        "complete": false,
+        "ctx_tokens": 1461,
+        "filing": "PGR",
+        "hit": false,
+        "id": 229,
+        "rank": null,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "-2203 millions",
+        "complete": true,
+        "ctx_tokens": 1548,
+        "filing": "PGR",
+        "hit": true,
+        "id": 230,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "24,283 as printed",
+        "complete": true,
+        "ctx_tokens": 1412,
+        "filing": "PGR",
+        "hit": true,
+        "id": 231,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": "229 millions",
+        "complete": true,
+        "ctx_tokens": 1495,
+        "filing": "PGR",
+        "hit": true,
+        "id": 232,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "3,519 millions",
+        "complete": true,
+        "ctx_tokens": 1548,
+        "filing": "PGR",
+        "hit": true,
+        "id": 233,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1229,
+        "filing": "SO",
+        "hit": false,
+        "id": 234,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1487,
+        "filing": "SO",
+        "hit": false,
+        "id": 235,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "24 millions",
+        "complete": false,
+        "ctx_tokens": 1335,
+        "filing": "SO",
+        "hit": false,
+        "id": 236,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1356,
+        "filing": "SO",
+        "hit": false,
+        "id": 237,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1240,
+        "filing": "SO",
+        "hit": false,
+        "id": 238,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1436,
+        "filing": "SO",
+        "hit": true,
+        "id": 239,
+        "rank": 1,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "463 millions",
+        "complete": true,
+        "ctx_tokens": 1623,
+        "filing": "T",
+        "hit": true,
+        "id": 240,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": "10,746 as printed",
+        "complete": false,
+        "ctx_tokens": 1559,
+        "filing": "T",
+        "hit": true,
+        "id": 241,
+        "rank": 0,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": "168 as printed",
+        "complete": true,
+        "ctx_tokens": 1494,
+        "filing": "T",
+        "hit": true,
+        "id": 242,
+        "rank": 0,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": "5,776 millions",
+        "complete": true,
+        "ctx_tokens": 1151,
+        "filing": "T",
+        "hit": true,
+        "id": 243,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1374,
+        "filing": "T",
+        "hit": false,
+        "id": 244,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "22 millions",
+        "complete": false,
+        "ctx_tokens": 1409,
+        "filing": "T",
+        "hit": false,
+        "id": 245,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1131,
+        "filing": "TGT",
+        "hit": false,
+        "id": 246,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "14151 millions",
+        "complete": false,
+        "ctx_tokens": 1278,
+        "filing": "TGT",
+        "hit": false,
+        "id": 247,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1455,
+        "filing": "TGT",
+        "hit": true,
+        "id": 248,
+        "rank": 0,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "5005 millions",
+        "complete": false,
+        "ctx_tokens": 1529,
+        "filing": "TGT",
+        "hit": false,
+        "id": 249,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1126,
+        "filing": "TGT",
+        "hit": false,
+        "id": 250,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "2069 millions",
+        "complete": true,
+        "ctx_tokens": 1415,
+        "filing": "TGT",
+        "hit": true,
+        "id": 251,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1397,
+        "filing": "TSLA",
+        "hit": false,
+        "id": 252,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1151,
+        "filing": "TSLA",
+        "hit": false,
+        "id": 253,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1303,
+        "filing": "TSLA",
+        "hit": false,
+        "id": 254,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "13256 millions",
+        "complete": false,
+        "ctx_tokens": 1349,
+        "filing": "TSLA",
+        "hit": false,
+        "id": 255,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "4,603 millions",
+        "complete": true,
+        "ctx_tokens": 1530,
+        "filing": "TSLA",
+        "hit": true,
+        "id": 256,
+        "rank": 1,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1486,
+        "filing": "TSLA",
+        "hit": false,
+        "id": 257,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1556,
+        "filing": "UNH",
+        "hit": false,
+        "id": 258,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1198,
+        "filing": "UNH",
+        "hit": false,
+        "id": 259,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "654 millions",
+        "complete": false,
+        "ctx_tokens": 1135,
+        "filing": "UNH",
+        "hit": false,
+        "id": 260,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "8984 as printed",
+        "complete": true,
+        "ctx_tokens": 1423,
+        "filing": "UNH",
+        "hit": true,
+        "id": 261,
+        "rank": 2,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1603,
+        "filing": "UNH",
+        "hit": false,
+        "id": 262,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "3,620 as printed",
+        "complete": true,
+        "ctx_tokens": 1116,
+        "filing": "UNH",
+        "hit": true,
+        "id": 263,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": "1,499 millions",
+        "complete": true,
+        "ctx_tokens": 1321,
+        "filing": "UPS",
+        "hit": true,
+        "id": 264,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1295,
+        "filing": "UPS",
+        "hit": false,
+        "id": 265,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1460,
+        "filing": "UPS",
+        "hit": false,
+        "id": 266,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1051,
+        "filing": "UPS",
+        "hit": false,
+        "id": 267,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1294,
+        "filing": "UPS",
+        "hit": false,
+        "id": 268,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1373,
+        "filing": "UPS",
+        "hit": false,
+        "id": 269,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1418,
+        "filing": "VZ",
+        "hit": false,
+        "id": 270,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "13536 millions",
+        "complete": false,
+        "ctx_tokens": 1257,
+        "filing": "VZ",
+        "hit": false,
+        "id": 271,
+        "rank": null,
+        "verdict": "right"
+      },
+      {
+        "answer": "7,973 millions",
+        "complete": true,
+        "ctx_tokens": 1181,
+        "filing": "VZ",
+        "hit": true,
+        "id": 272,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1515,
+        "filing": "VZ",
+        "hit": false,
+        "id": 273,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "567 millions",
+        "complete": true,
+        "ctx_tokens": 1372,
+        "filing": "VZ",
+        "hit": true,
+        "id": 274,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "45,781 millions",
+        "complete": false,
+        "ctx_tokens": 1489,
+        "filing": "VZ",
+        "hit": false,
+        "id": 275,
+        "rank": null,
+        "verdict": "right"
+      },
+      {
+        "answer": "4,941 millions",
+        "complete": true,
+        "ctx_tokens": 1599,
+        "filing": "WMT",
+        "hit": true,
+        "id": 276,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "-17039 millions",
+        "complete": false,
+        "ctx_tokens": 1456,
+        "filing": "WMT",
+        "hit": false,
+        "id": 277,
+        "rank": null,
+        "verdict": "right"
+      },
+      {
+        "answer": "4494 millions",
+        "complete": false,
+        "ctx_tokens": 1366,
+        "filing": "WMT",
+        "hit": false,
+        "id": 278,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "3,447 millions",
+        "complete": true,
+        "ctx_tokens": 1406,
+        "filing": "WMT",
+        "hit": true,
+        "id": 279,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1477,
+        "filing": "WMT",
+        "hit": false,
+        "id": 280,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1267,
+        "filing": "WMT",
+        "hit": false,
+        "id": 281,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "274 millions",
+        "complete": true,
+        "ctx_tokens": 1350,
+        "filing": "XOM",
+        "hit": true,
+        "id": 282,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1461,
+        "filing": "XOM",
+        "hit": false,
+        "id": 283,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1638,
+        "filing": "XOM",
+        "hit": false,
+        "id": 284,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "2,042 millions",
+        "complete": true,
+        "ctx_tokens": 1364,
+        "filing": "XOM",
+        "hit": true,
+        "id": 285,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1264,
+        "filing": "XOM",
+        "hit": false,
+        "id": 286,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "13810 millions",
+        "complete": true,
+        "ctx_tokens": 1408,
+        "filing": "XOM",
+        "hit": true,
+        "id": 287,
+        "rank": 2,
+        "verdict": "other"
+      }
+    ]
+  },
+  {
+    "budget": 1500,
+    "chunks": 28222,
+    "method": "bound",
+    "n": 512,
+    "oracle": false,
+    "outcomes": [
+      {
+        "answer": "27199 millions",
+        "complete": false,
+        "ctx_tokens": 1152,
+        "filing": "AAPL",
+        "hit": false,
+        "id": 0,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1246,
+        "filing": "AAPL",
+        "hit": false,
+        "id": 1,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1549,
+        "filing": "AAPL",
+        "hit": false,
+        "id": 2,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "4,280 millions",
+        "complete": true,
+        "ctx_tokens": 1459,
+        "filing": "AAPL",
+        "hit": true,
+        "id": 3,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": "-1333 millions",
+        "complete": true,
+        "ctx_tokens": 1382,
+        "filing": "AAPL",
+        "hit": true,
+        "id": 4,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1446,
+        "filing": "AAPL",
+        "hit": false,
+        "id": 5,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1434,
+        "filing": "ABT",
+        "hit": false,
+        "id": 6,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1213,
+        "filing": "ABT",
+        "hit": false,
+        "id": 7,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "1757 millions",
+        "complete": true,
+        "ctx_tokens": 1276,
+        "filing": "ABT",
+        "hit": true,
+        "id": 8,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1243,
+        "filing": "ABT",
+        "hit": false,
+        "id": 9,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "253 millions",
+        "complete": false,
+        "ctx_tokens": 1256,
+        "filing": "ABT",
+        "hit": false,
+        "id": 10,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1133,
+        "filing": "ABT",
+        "hit": false,
+        "id": 11,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1493,
+        "filing": "AMT",
+        "hit": false,
+        "id": 12,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1331,
+        "filing": "AMT",
+        "hit": false,
+        "id": 13,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1244,
+        "filing": "AMT",
+        "hit": false,
+        "id": 14,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1417,
+        "filing": "AMT",
+        "hit": false,
+        "id": 15,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1320,
+        "filing": "AMT",
+        "hit": false,
+        "id": 16,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1189,
+        "filing": "AMT",
+        "hit": false,
+        "id": 17,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "4,436 millions",
+        "complete": true,
+        "ctx_tokens": 1359,
+        "filing": "AXP",
+        "hit": true,
+        "id": 18,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1216,
+        "filing": "AXP",
+        "hit": false,
+        "id": 19,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1147,
+        "filing": "AXP",
+        "hit": false,
+        "id": 20,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1530,
+        "filing": "AXP",
+        "hit": false,
+        "id": 21,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1149,
+        "filing": "AXP",
+        "hit": false,
+        "id": 22,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "245 billions",
+        "complete": true,
+        "ctx_tokens": 1319,
+        "filing": "AXP",
+        "hit": true,
+        "id": 23,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1486,
+        "filing": "BA",
+        "hit": true,
+        "id": 24,
+        "rank": 0,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "1278 millions",
+        "complete": false,
+        "ctx_tokens": 1183,
+        "filing": "BA",
+        "hit": false,
+        "id": 25,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1463,
+        "filing": "BA",
+        "hit": false,
+        "id": 26,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "-2512 millions",
+        "complete": true,
+        "ctx_tokens": 1310,
+        "filing": "BA",
+        "hit": true,
+        "id": 27,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": "13,015 millions",
+        "complete": true,
+        "ctx_tokens": 1594,
+        "filing": "BA",
+        "hit": true,
+        "id": 28,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": "7,837 millions",
+        "complete": true,
+        "ctx_tokens": 1239,
+        "filing": "BA",
+        "hit": true,
+        "id": 29,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": "1,212 millions",
+        "complete": false,
+        "ctx_tokens": 1571,
+        "filing": "BAC",
+        "hit": false,
+        "id": 30,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1390,
+        "filing": "BAC",
+        "hit": false,
+        "id": 31,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "469526 millions",
+        "complete": false,
+        "ctx_tokens": 1285,
+        "filing": "BAC",
+        "hit": false,
+        "id": 32,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1140,
+        "filing": "BAC",
+        "hit": false,
+        "id": 33,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "2122 millions",
+        "complete": false,
+        "ctx_tokens": 1508,
+        "filing": "BAC",
+        "hit": false,
+        "id": 34,
+        "rank": null,
+        "verdict": "right"
+      },
+      {
+        "answer": "1464 millions",
+        "complete": true,
+        "ctx_tokens": 1551,
+        "filing": "BAC",
+        "hit": true,
+        "id": 35,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "925 millions",
+        "complete": false,
+        "ctx_tokens": 1468,
+        "filing": "CAT",
+        "hit": false,
+        "id": 36,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "4.71 as printed",
+        "complete": true,
+        "ctx_tokens": 1506,
+        "filing": "CAT",
+        "hit": true,
+        "id": 37,
+        "rank": 2,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1546,
+        "filing": "CAT",
+        "hit": true,
+        "id": 38,
+        "rank": 0,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1371,
+        "filing": "CAT",
+        "hit": false,
+        "id": 39,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "6,704 millions",
+        "complete": false,
+        "ctx_tokens": 1451,
+        "filing": "CAT",
+        "hit": false,
+        "id": 40,
+        "rank": null,
+        "verdict": "right"
+      },
+      {
+        "answer": "2,180 millions",
+        "complete": false,
+        "ctx_tokens": 1446,
+        "filing": "CAT",
+        "hit": false,
+        "id": 41,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1205,
+        "filing": "CL",
+        "hit": false,
+        "id": 42,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1480,
+        "filing": "CL",
+        "hit": false,
+        "id": 43,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1170,
+        "filing": "CL",
+        "hit": false,
+        "id": 44,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "190 millions",
+        "complete": false,
+        "ctx_tokens": 1288,
+        "filing": "CL",
+        "hit": false,
+        "id": 45,
+        "rank": null,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1419,
+        "filing": "CL",
+        "hit": false,
+        "id": 46,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "1101 as printed",
+        "complete": false,
+        "ctx_tokens": 1489,
+        "filing": "CL",
+        "hit": false,
+        "id": 47,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "28 millions",
+        "complete": true,
+        "ctx_tokens": 1309,
+        "filing": "CMCSA",
+        "hit": true,
+        "id": 48,
+        "rank": 2,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1470,
+        "filing": "CMCSA",
+        "hit": false,
+        "id": 49,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "15,070 millions",
+        "complete": true,
+        "ctx_tokens": 1066,
+        "filing": "CMCSA",
+        "hit": true,
+        "id": 50,
+        "rank": 1,
+        "verdict": "other"
+      },
+      {
+        "answer": "1,591 millions",
+        "complete": true,
+        "ctx_tokens": 1570,
+        "filing": "CMCSA",
+        "hit": true,
+        "id": 51,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": "62.5 billions",
+        "complete": true,
+        "ctx_tokens": 1295,
+        "filing": "CMCSA",
+        "hit": true,
+        "id": 52,
+        "rank": 2,
+        "verdict": "other"
+      },
+      {
+        "answer": "5482 millions",
+        "complete": true,
+        "ctx_tokens": 1415,
+        "filing": "CMCSA",
+        "hit": true,
+        "id": 53,
+        "rank": 3,
+        "verdict": "right"
+      },
+      {
+        "answer": "3006 as printed",
+        "complete": false,
+        "ctx_tokens": 1556,
+        "filing": "COP",
+        "hit": false,
+        "id": 54,
+        "rank": null,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1447,
+        "filing": "COP",
+        "hit": false,
+        "id": 55,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "7.82 as printed",
+        "complete": false,
+        "ctx_tokens": 1234,
+        "filing": "COP",
+        "hit": false,
+        "id": 56,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1334,
+        "filing": "COP",
+        "hit": false,
+        "id": 57,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1310,
+        "filing": "COP",
+        "hit": false,
+        "id": 58,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1267,
+        "filing": "COP",
+        "hit": false,
+        "id": 59,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "45 as printed",
+        "complete": true,
+        "ctx_tokens": 1191,
+        "filing": "COST",
+        "hit": true,
+        "id": 60,
+        "rank": 2,
+        "verdict": "other"
+      },
+      {
+        "answer": "23,622 millions",
+        "complete": true,
+        "ctx_tokens": 1423,
+        "filing": "COST",
+        "hit": true,
+        "id": 61,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1049,
+        "filing": "COST",
+        "hit": false,
+        "id": 62,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "2,725 as printed",
+        "complete": true,
+        "ctx_tokens": 1485,
+        "filing": "COST",
+        "hit": true,
+        "id": 63,
+        "rank": 1,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1349,
+        "filing": "COST",
+        "hit": false,
+        "id": 64,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1310,
+        "filing": "COST",
+        "hit": false,
+        "id": 65,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1460,
+        "filing": "CSCO",
+        "hit": false,
+        "id": 66,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1196,
+        "filing": "CSCO",
+        "hit": false,
+        "id": 67,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "34570 millions",
+        "complete": true,
+        "ctx_tokens": 1254,
+        "filing": "CSCO",
+        "hit": true,
+        "id": 68,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1468,
+        "filing": "CSCO",
+        "hit": false,
+        "id": 69,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "9590 as printed",
+        "complete": true,
+        "ctx_tokens": 1594,
+        "filing": "CSCO",
+        "hit": true,
+        "id": 70,
+        "rank": 0,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1474,
+        "filing": "CSCO",
+        "hit": false,
+        "id": 71,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "118 as printed",
+        "complete": true,
+        "ctx_tokens": 1250,
+        "filing": "CVX",
+        "hit": true,
+        "id": 72,
+        "rank": 1,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "134 as printed",
+        "complete": true,
+        "ctx_tokens": 1460,
+        "filing": "CVX",
+        "hit": true,
+        "id": 73,
+        "rank": 0,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "200 millions",
+        "complete": true,
+        "ctx_tokens": 1485,
+        "filing": "CVX",
+        "hit": true,
+        "id": 74,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1651,
+        "filing": "CVX",
+        "hit": false,
+        "id": 75,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "200 as printed",
+        "complete": true,
+        "ctx_tokens": 1517,
+        "filing": "CVX",
+        "hit": true,
+        "id": 76,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": "432 millions",
+        "complete": false,
+        "ctx_tokens": 1490,
+        "filing": "CVX",
+        "hit": false,
+        "id": 77,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "661 as printed",
+        "complete": true,
+        "ctx_tokens": 1303,
+        "filing": "DIS",
+        "hit": true,
+        "id": 78,
+        "rank": 1,
+        "verdict": "other"
+      },
+      {
+        "answer": "3595 millions",
+        "complete": false,
+        "ctx_tokens": 1573,
+        "filing": "DIS",
+        "hit": false,
+        "id": 79,
+        "rank": null,
+        "verdict": "right"
+      },
+      {
+        "answer": "118 millions",
+        "complete": true,
+        "ctx_tokens": 1411,
+        "filing": "DIS",
+        "hit": true,
+        "id": 80,
+        "rank": 4,
+        "verdict": "other"
+      },
+      {
+        "answer": "794 as printed",
+        "complete": false,
+        "ctx_tokens": 1333,
+        "filing": "DIS",
+        "hit": false,
+        "id": 81,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "804 as printed",
+        "complete": true,
+        "ctx_tokens": 1443,
+        "filing": "DIS",
+        "hit": true,
+        "id": 82,
+        "rank": 0,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1367,
+        "filing": "DIS",
+        "hit": false,
+        "id": 83,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "24,056 millions",
+        "complete": true,
+        "ctx_tokens": 1515,
+        "filing": "DUK",
+        "hit": true,
+        "id": 84,
+        "rank": 3,
+        "verdict": "right"
+      },
+      {
+        "answer": "203 millions",
+        "complete": false,
+        "ctx_tokens": 1458,
+        "filing": "DUK",
+        "hit": false,
+        "id": 85,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1283,
+        "filing": "DUK",
+        "hit": false,
+        "id": 86,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1222,
+        "filing": "DUK",
+        "hit": false,
+        "id": 87,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1082,
+        "filing": "DUK",
+        "hit": false,
+        "id": 88,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "9 millions",
+        "complete": false,
+        "ctx_tokens": 1465,
+        "filing": "DUK",
+        "hit": false,
+        "id": 89,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1324,
+        "filing": "EOG",
+        "hit": false,
+        "id": 90,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1466,
+        "filing": "EOG",
+        "hit": false,
+        "id": 91,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "391 millions",
+        "complete": true,
+        "ctx_tokens": 1243,
+        "filing": "EOG",
+        "hit": true,
+        "id": 92,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": "1,294 millions",
+        "complete": true,
+        "ctx_tokens": 1491,
+        "filing": "EOG",
+        "hit": true,
+        "id": 93,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": "4361 millions",
+        "complete": false,
+        "ctx_tokens": 1323,
+        "filing": "EOG",
+        "hit": false,
+        "id": 94,
+        "rank": null,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1468,
+        "filing": "EOG",
+        "hit": false,
+        "id": 95,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1266,
+        "filing": "F",
+        "hit": false,
+        "id": 96,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "-1413 millions",
+        "complete": true,
+        "ctx_tokens": 1358,
+        "filing": "F",
+        "hit": true,
+        "id": 97,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": "450 millions",
+        "complete": false,
+        "ctx_tokens": 1238,
+        "filing": "F",
+        "hit": false,
+        "id": 98,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1461,
+        "filing": "F",
+        "hit": false,
+        "id": 99,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "5,282 millions",
+        "complete": true,
+        "ctx_tokens": 1254,
+        "filing": "F",
+        "hit": true,
+        "id": 100,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1458,
+        "filing": "F",
+        "hit": false,
+        "id": 101,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1355,
+        "filing": "GE",
+        "hit": false,
+        "id": 102,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "9 millions",
+        "complete": false,
+        "ctx_tokens": 1129,
+        "filing": "GE",
+        "hit": false,
+        "id": 103,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1290,
+        "filing": "GE",
+        "hit": true,
+        "id": 104,
+        "rank": 0,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "3,861 as printed",
+        "complete": false,
+        "ctx_tokens": 1518,
+        "filing": "GE",
+        "hit": false,
+        "id": 105,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "19 as printed",
+        "complete": false,
+        "ctx_tokens": 1280,
+        "filing": "GE",
+        "hit": false,
+        "id": 106,
+        "rank": null,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "4,731 as printed",
+        "complete": true,
+        "ctx_tokens": 1439,
+        "filing": "GE",
+        "hit": true,
+        "id": 107,
+        "rank": 0,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": "4.4 billions",
+        "complete": false,
+        "ctx_tokens": 1142,
+        "filing": "GM",
+        "hit": false,
+        "id": 108,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1247,
+        "filing": "GM",
+        "hit": false,
+        "id": 109,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 966,
+        "filing": "GM",
+        "hit": true,
+        "id": 110,
+        "rank": 0,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1375,
+        "filing": "GM",
+        "hit": false,
+        "id": 111,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1578,
+        "filing": "GM",
+        "hit": false,
+        "id": 112,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "2649 as printed",
+        "complete": false,
+        "ctx_tokens": 1429,
+        "filing": "GM",
+        "hit": false,
+        "id": 113,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "155.47 billions",
+        "complete": false,
+        "ctx_tokens": 1489,
+        "filing": "GS",
+        "hit": false,
+        "id": 114,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1329,
+        "filing": "GS",
+        "hit": false,
+        "id": 115,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1143,
+        "filing": "GS",
+        "hit": false,
+        "id": 116,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "-4055 millions",
+        "complete": true,
+        "ctx_tokens": 1510,
+        "filing": "GS",
+        "hit": true,
+        "id": 117,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1360,
+        "filing": "GS",
+        "hit": false,
+        "id": 118,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "432 millions",
+        "complete": true,
+        "ctx_tokens": 1548,
+        "filing": "GS",
+        "hit": true,
+        "id": 119,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1637,
+        "filing": "HD",
+        "hit": false,
+        "id": 120,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1710,
+        "filing": "HD",
+        "hit": false,
+        "id": 121,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "1300 millions",
+        "complete": true,
+        "ctx_tokens": 1566,
+        "filing": "HD",
+        "hit": true,
+        "id": 122,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": "378 as printed",
+        "complete": true,
+        "ctx_tokens": 1318,
+        "filing": "HD",
+        "hit": true,
+        "id": 123,
+        "rank": 0,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": "3760 millions",
+        "complete": true,
+        "ctx_tokens": 1684,
+        "filing": "HD",
+        "hit": true,
+        "id": 124,
+        "rank": 4,
+        "verdict": "right"
+      },
+      {
+        "answer": "4315 as printed",
+        "complete": true,
+        "ctx_tokens": 1340,
+        "filing": "HD",
+        "hit": true,
+        "id": 125,
+        "rank": 2,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1197,
+        "filing": "HON",
+        "hit": false,
+        "id": 126,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1509,
+        "filing": "HON",
+        "hit": false,
+        "id": 127,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1197,
+        "filing": "HON",
+        "hit": false,
+        "id": 128,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1240,
+        "filing": "HON",
+        "hit": false,
+        "id": 129,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "1225 millions",
+        "complete": false,
+        "ctx_tokens": 1566,
+        "filing": "HON",
+        "hit": false,
+        "id": 130,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1211,
+        "filing": "HON",
+        "hit": false,
+        "id": 131,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1195,
+        "filing": "INTC",
+        "hit": true,
+        "id": 132,
+        "rank": 0,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "3,047 millions",
+        "complete": true,
+        "ctx_tokens": 1338,
+        "filing": "INTC",
+        "hit": true,
+        "id": 133,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1562,
+        "filing": "INTC",
+        "hit": false,
+        "id": 134,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1542,
+        "filing": "INTC",
+        "hit": false,
+        "id": 135,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1317,
+        "filing": "INTC",
+        "hit": false,
+        "id": 136,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "151 millions",
+        "complete": true,
+        "ctx_tokens": 1368,
+        "filing": "INTC",
+        "hit": true,
+        "id": 137,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": "4.7 billions",
+        "complete": false,
+        "ctx_tokens": 1309,
+        "filing": "JNJ",
+        "hit": false,
+        "id": 138,
+        "rank": null,
+        "verdict": "right"
+      },
+      {
+        "answer": "1195 millions",
+        "complete": true,
+        "ctx_tokens": 1472,
+        "filing": "JNJ",
+        "hit": true,
+        "id": 139,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1398,
+        "filing": "JNJ",
+        "hit": false,
+        "id": 140,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "2,346 as printed",
+        "complete": true,
+        "ctx_tokens": 1246,
+        "filing": "JNJ",
+        "hit": true,
+        "id": 141,
+        "rank": 0,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "12.6 billions",
+        "complete": true,
+        "ctx_tokens": 1295,
+        "filing": "JNJ",
+        "hit": true,
+        "id": 142,
+        "rank": 3,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1180,
+        "filing": "JNJ",
+        "hit": true,
+        "id": 143,
+        "rank": 2,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1482,
+        "filing": "JPM",
+        "hit": true,
+        "id": 144,
+        "rank": 0,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "344,758 millions",
+        "complete": true,
+        "ctx_tokens": 1323,
+        "filing": "JPM",
+        "hit": true,
+        "id": 145,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1514,
+        "filing": "JPM",
+        "hit": false,
+        "id": 146,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "-3309 millions",
+        "complete": true,
+        "ctx_tokens": 1418,
+        "filing": "JPM",
+        "hit": true,
+        "id": 147,
+        "rank": 2,
+        "verdict": "other"
+      },
+      {
+        "answer": "10,291 millions",
+        "complete": true,
+        "ctx_tokens": 1467,
+        "filing": "JPM",
+        "hit": true,
+        "id": 148,
+        "rank": 3,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1467,
+        "filing": "JPM",
+        "hit": false,
+        "id": 149,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "-205 millions",
+        "complete": true,
+        "ctx_tokens": 1481,
+        "filing": "KO",
+        "hit": true,
+        "id": 150,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "338 millions",
+        "complete": false,
+        "ctx_tokens": 1351,
+        "filing": "KO",
+        "hit": false,
+        "id": 151,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "-1 millions",
+        "complete": false,
+        "ctx_tokens": 1139,
+        "filing": "KO",
+        "hit": false,
+        "id": 152,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "-2893 millions",
+        "complete": true,
+        "ctx_tokens": 1112,
+        "filing": "KO",
+        "hit": true,
+        "id": 153,
+        "rank": 1,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1541,
+        "filing": "KO",
+        "hit": false,
+        "id": 154,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "571 millions",
+        "complete": true,
+        "ctx_tokens": 1200,
+        "filing": "KO",
+        "hit": true,
+        "id": 155,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1199,
+        "filing": "LIN",
+        "hit": false,
+        "id": 156,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "4,718 millions",
+        "complete": true,
+        "ctx_tokens": 1338,
+        "filing": "LIN",
+        "hit": true,
+        "id": 157,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1200,
+        "filing": "LIN",
+        "hit": false,
+        "id": 158,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "107 millions",
+        "complete": true,
+        "ctx_tokens": 1277,
+        "filing": "LIN",
+        "hit": true,
+        "id": 159,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "933 millions",
+        "complete": true,
+        "ctx_tokens": 1516,
+        "filing": "LIN",
+        "hit": true,
+        "id": 160,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1263,
+        "filing": "LIN",
+        "hit": false,
+        "id": 161,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "1897 millions",
+        "complete": true,
+        "ctx_tokens": 1402,
+        "filing": "LMT",
+        "hit": true,
+        "id": 162,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "1,873 millions",
+        "complete": true,
+        "ctx_tokens": 1481,
+        "filing": "LMT",
+        "hit": true,
+        "id": 163,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": "545 millions",
+        "complete": true,
+        "ctx_tokens": 1379,
+        "filing": "LMT",
+        "hit": true,
+        "id": 164,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "887 millions",
+        "complete": true,
+        "ctx_tokens": 1399,
+        "filing": "LMT",
+        "hit": true,
+        "id": 165,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": "7,802 millions",
+        "complete": true,
+        "ctx_tokens": 1598,
+        "filing": "LMT",
+        "hit": true,
+        "id": 166,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1410,
+        "filing": "LMT",
+        "hit": false,
+        "id": 167,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1047,
+        "filing": "MMM",
+        "hit": true,
+        "id": 168,
+        "rank": 0,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "-6995 millions",
+        "complete": false,
+        "ctx_tokens": 1308,
+        "filing": "MMM",
+        "hit": false,
+        "id": 169,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "8453 millions",
+        "complete": true,
+        "ctx_tokens": 1134,
+        "filing": "MMM",
+        "hit": true,
+        "id": 170,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": "860 millions",
+        "complete": true,
+        "ctx_tokens": 1377,
+        "filing": "MMM",
+        "hit": true,
+        "id": 171,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "462 as printed",
+        "complete": true,
+        "ctx_tokens": 1448,
+        "filing": "MMM",
+        "hit": true,
+        "id": 172,
+        "rank": 1,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1084,
+        "filing": "MMM",
+        "hit": false,
+        "id": 173,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "721 millions",
+        "complete": true,
+        "ctx_tokens": 1534,
+        "filing": "MRK",
+        "hit": true,
+        "id": 174,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1340,
+        "filing": "MRK",
+        "hit": false,
+        "id": 175,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1707,
+        "filing": "MRK",
+        "hit": false,
+        "id": 176,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1197,
+        "filing": "MRK",
+        "hit": false,
+        "id": 177,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "528 millions",
+        "complete": true,
+        "ctx_tokens": 1397,
+        "filing": "MRK",
+        "hit": true,
+        "id": 178,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1298,
+        "filing": "MRK",
+        "hit": false,
+        "id": 179,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1463,
+        "filing": "NEE",
+        "hit": false,
+        "id": 180,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1242,
+        "filing": "NEE",
+        "hit": false,
+        "id": 181,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "5,462 millions",
+        "complete": true,
+        "ctx_tokens": 1104,
+        "filing": "NEE",
+        "hit": true,
+        "id": 182,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1509,
+        "filing": "NEE",
+        "hit": false,
+        "id": 183,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1227,
+        "filing": "NEE",
+        "hit": false,
+        "id": 184,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "0 millions",
+        "complete": false,
+        "ctx_tokens": 1082,
+        "filing": "NEE",
+        "hit": false,
+        "id": 185,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "3,473 as printed",
+        "complete": true,
+        "ctx_tokens": 1412,
+        "filing": "NEM",
+        "hit": true,
+        "id": 186,
+        "rank": 3,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": "462 as printed",
+        "complete": false,
+        "ctx_tokens": 1393,
+        "filing": "NEM",
+        "hit": false,
+        "id": 187,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "2,855 as printed",
+        "complete": false,
+        "ctx_tokens": 1308,
+        "filing": "NEM",
+        "hit": false,
+        "id": 188,
+        "rank": null,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1188,
+        "filing": "NEM",
+        "hit": false,
+        "id": 189,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1144,
+        "filing": "NEM",
+        "hit": false,
+        "id": 190,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1473,
+        "filing": "NEM",
+        "hit": false,
+        "id": 191,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1074,
+        "filing": "NFLX",
+        "hit": false,
+        "id": 192,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "610594 thousands",
+        "complete": false,
+        "ctx_tokens": 1284,
+        "filing": "NFLX",
+        "hit": false,
+        "id": 193,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1220,
+        "filing": "NFLX",
+        "hit": false,
+        "id": 194,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "96,795 thousands",
+        "complete": false,
+        "ctx_tokens": 1434,
+        "filing": "NFLX",
+        "hit": false,
+        "id": 195,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "442,391 thousands",
+        "complete": true,
+        "ctx_tokens": 1222,
+        "filing": "NFLX",
+        "hit": true,
+        "id": 196,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "25 millions",
+        "complete": false,
+        "ctx_tokens": 1197,
+        "filing": "NFLX",
+        "hit": false,
+        "id": 197,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1479,
+        "filing": "NKE",
+        "hit": true,
+        "id": 198,
+        "rank": 0,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "3,510 millions",
+        "complete": true,
+        "ctx_tokens": 1407,
+        "filing": "NKE",
+        "hit": true,
+        "id": 199,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "-5888 millions",
+        "complete": true,
+        "ctx_tokens": 1436,
+        "filing": "NKE",
+        "hit": true,
+        "id": 200,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1298,
+        "filing": "NKE",
+        "hit": false,
+        "id": 201,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "13409 millions",
+        "complete": true,
+        "ctx_tokens": 1587,
+        "filing": "NKE",
+        "hit": true,
+        "id": 202,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "666 millions",
+        "complete": false,
+        "ctx_tokens": 1414,
+        "filing": "NKE",
+        "hit": false,
+        "id": 203,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "1,013 millions",
+        "complete": true,
+        "ctx_tokens": 1378,
+        "filing": "NVDA",
+        "hit": true,
+        "id": 204,
+        "rank": 1,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "22 millions",
+        "complete": true,
+        "ctx_tokens": 1414,
+        "filing": "NVDA",
+        "hit": true,
+        "id": 205,
+        "rank": 1,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1288,
+        "filing": "NVDA",
+        "hit": false,
+        "id": 206,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "9709 millions",
+        "complete": true,
+        "ctx_tokens": 1518,
+        "filing": "NVDA",
+        "hit": true,
+        "id": 207,
+        "rank": 4,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1368,
+        "filing": "NVDA",
+        "hit": false,
+        "id": 208,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "1892 millions",
+        "complete": false,
+        "ctx_tokens": 1378,
+        "filing": "NVDA",
+        "hit": false,
+        "id": 209,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "4362 millions",
+        "complete": true,
+        "ctx_tokens": 1704,
+        "filing": "PEP",
+        "hit": true,
+        "id": 210,
+        "rank": 2,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1569,
+        "filing": "PEP",
+        "hit": false,
+        "id": 211,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1451,
+        "filing": "PEP",
+        "hit": false,
+        "id": 212,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1217,
+        "filing": "PEP",
+        "hit": false,
+        "id": 213,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1710,
+        "filing": "PEP",
+        "hit": false,
+        "id": 214,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "10,815 millions",
+        "complete": true,
+        "ctx_tokens": 1665,
+        "filing": "PEP",
+        "hit": true,
+        "id": 215,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "-4411 millions",
+        "complete": true,
+        "ctx_tokens": 1418,
+        "filing": "PFE",
+        "hit": true,
+        "id": 216,
+        "rank": 1,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1543,
+        "filing": "PFE",
+        "hit": true,
+        "id": 217,
+        "rank": 1,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1050,
+        "filing": "PFE",
+        "hit": false,
+        "id": 218,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "872 millions",
+        "complete": false,
+        "ctx_tokens": 1584,
+        "filing": "PFE",
+        "hit": false,
+        "id": 219,
+        "rank": null,
+        "verdict": "right"
+      },
+      {
+        "answer": "116 as printed",
+        "complete": false,
+        "ctx_tokens": 1375,
+        "filing": "PFE",
+        "hit": false,
+        "id": 220,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1108,
+        "filing": "PFE",
+        "hit": false,
+        "id": 221,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "18,353 millions",
+        "complete": false,
+        "ctx_tokens": 1616,
+        "filing": "PG",
+        "hit": false,
+        "id": 222,
+        "rank": null,
+        "verdict": "right"
+      },
+      {
+        "answer": "1.2 billions",
+        "complete": true,
+        "ctx_tokens": 1326,
+        "filing": "PG",
+        "hit": true,
+        "id": 223,
+        "rank": 2,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1365,
+        "filing": "PG",
+        "hit": false,
+        "id": 224,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "22,669 millions",
+        "complete": false,
+        "ctx_tokens": 1566,
+        "filing": "PG",
+        "hit": false,
+        "id": 225,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "1798 as printed",
+        "complete": false,
+        "ctx_tokens": 1529,
+        "filing": "PG",
+        "hit": false,
+        "id": 226,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1515,
+        "filing": "PG",
+        "hit": false,
+        "id": 227,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "74,424 millions",
+        "complete": true,
+        "ctx_tokens": 1382,
+        "filing": "PGR",
+        "hit": true,
+        "id": 228,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": "48,765 millions",
+        "complete": false,
+        "ctx_tokens": 1256,
+        "filing": "PGR",
+        "hit": false,
+        "id": 229,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "-2203 millions",
+        "complete": true,
+        "ctx_tokens": 1678,
+        "filing": "PGR",
+        "hit": true,
+        "id": 230,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": "585 as printed",
+        "complete": true,
+        "ctx_tokens": 1180,
+        "filing": "PGR",
+        "hit": true,
+        "id": 231,
+        "rank": 3,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": "229 millions",
+        "complete": true,
+        "ctx_tokens": 1672,
+        "filing": "PGR",
+        "hit": true,
+        "id": 232,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "3,519 millions",
+        "complete": true,
+        "ctx_tokens": 1678,
+        "filing": "PGR",
+        "hit": true,
+        "id": 233,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1453,
+        "filing": "SO",
+        "hit": false,
+        "id": 234,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "329 millions",
+        "complete": false,
+        "ctx_tokens": 1115,
+        "filing": "SO",
+        "hit": false,
+        "id": 235,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "6 millions",
+        "complete": false,
+        "ctx_tokens": 1392,
+        "filing": "SO",
+        "hit": false,
+        "id": 236,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1326,
+        "filing": "SO",
+        "hit": false,
+        "id": 237,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1264,
+        "filing": "SO",
+        "hit": false,
+        "id": 238,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1402,
+        "filing": "SO",
+        "hit": false,
+        "id": 239,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "463 millions",
+        "complete": true,
+        "ctx_tokens": 1393,
+        "filing": "T",
+        "hit": true,
+        "id": 240,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": "10,746 millions",
+        "complete": true,
+        "ctx_tokens": 1343,
+        "filing": "T",
+        "hit": true,
+        "id": 241,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "168 as printed",
+        "complete": true,
+        "ctx_tokens": 1564,
+        "filing": "T",
+        "hit": true,
+        "id": 242,
+        "rank": 1,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": "4,757 millions",
+        "complete": false,
+        "ctx_tokens": 1452,
+        "filing": "T",
+        "hit": false,
+        "id": 243,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1469,
+        "filing": "T",
+        "hit": false,
+        "id": 244,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "0 as printed",
+        "complete": false,
+        "ctx_tokens": 1474,
+        "filing": "T",
+        "hit": false,
+        "id": 245,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1191,
+        "filing": "TGT",
+        "hit": false,
+        "id": 246,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1338,
+        "filing": "TGT",
+        "hit": false,
+        "id": 247,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1309,
+        "filing": "TGT",
+        "hit": false,
+        "id": 248,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1412,
+        "filing": "TGT",
+        "hit": false,
+        "id": 249,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "849 millions",
+        "complete": true,
+        "ctx_tokens": 1457,
+        "filing": "TGT",
+        "hit": true,
+        "id": 250,
+        "rank": 5,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1167,
+        "filing": "TGT",
+        "hit": false,
+        "id": 251,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1362,
+        "filing": "TSLA",
+        "hit": false,
+        "id": 252,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1412,
+        "filing": "TSLA",
+        "hit": false,
+        "id": 253,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1262,
+        "filing": "TSLA",
+        "hit": false,
+        "id": 254,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1366,
+        "filing": "TSLA",
+        "hit": false,
+        "id": 255,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1528,
+        "filing": "TSLA",
+        "hit": false,
+        "id": 256,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "3196 millions",
+        "complete": true,
+        "ctx_tokens": 1614,
+        "filing": "TSLA",
+        "hit": true,
+        "id": 257,
+        "rank": 4,
+        "verdict": "right"
+      },
+      {
+        "answer": "4,323 as printed",
+        "complete": true,
+        "ctx_tokens": 1630,
+        "filing": "UNH",
+        "hit": true,
+        "id": 258,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": "23,136 as printed",
+        "complete": true,
+        "ctx_tokens": 1315,
+        "filing": "UNH",
+        "hit": true,
+        "id": 259,
+        "rank": 3,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1635,
+        "filing": "UNH",
+        "hit": false,
+        "id": 260,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1364,
+        "filing": "UNH",
+        "hit": true,
+        "id": 261,
+        "rank": 2,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1306,
+        "filing": "UNH",
+        "hit": true,
+        "id": 262,
+        "rank": 2,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "3,620 as printed",
+        "complete": false,
+        "ctx_tokens": 1643,
+        "filing": "UNH",
+        "hit": false,
+        "id": 263,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "1,499 millions",
+        "complete": true,
+        "ctx_tokens": 1469,
+        "filing": "UPS",
+        "hit": true,
+        "id": 264,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1064,
+        "filing": "UPS",
+        "hit": false,
+        "id": 265,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1362,
+        "filing": "UPS",
+        "hit": false,
+        "id": 266,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1152,
+        "filing": "UPS",
+        "hit": false,
+        "id": 267,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1063,
+        "filing": "UPS",
+        "hit": false,
+        "id": 268,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "37 millions",
+        "complete": false,
+        "ctx_tokens": 1417,
+        "filing": "UPS",
+        "hit": false,
+        "id": 269,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1309,
+        "filing": "VZ",
+        "hit": false,
+        "id": 270,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "13,534 millions",
+        "complete": true,
+        "ctx_tokens": 1328,
+        "filing": "VZ",
+        "hit": true,
+        "id": 271,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "7,973 millions",
+        "complete": true,
+        "ctx_tokens": 1406,
+        "filing": "VZ",
+        "hit": true,
+        "id": 272,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "441 millions",
+        "complete": false,
+        "ctx_tokens": 1454,
+        "filing": "VZ",
+        "hit": false,
+        "id": 273,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1335,
+        "filing": "VZ",
+        "hit": true,
+        "id": 274,
+        "rank": 4,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "45,781 millions",
+        "complete": false,
+        "ctx_tokens": 1436,
+        "filing": "VZ",
+        "hit": false,
+        "id": 275,
+        "rank": null,
+        "verdict": "right"
+      },
+      {
+        "answer": "4,816 millions",
+        "complete": true,
+        "ctx_tokens": 1448,
+        "filing": "WMT",
+        "hit": true,
+        "id": 276,
+        "rank": 2,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "-17039 millions",
+        "complete": true,
+        "ctx_tokens": 1115,
+        "filing": "WMT",
+        "hit": true,
+        "id": 277,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1522,
+        "filing": "WMT",
+        "hit": false,
+        "id": 278,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "3,447 millions",
+        "complete": true,
+        "ctx_tokens": 1328,
+        "filing": "WMT",
+        "hit": true,
+        "id": 279,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": "1896 millions",
+        "complete": true,
+        "ctx_tokens": 1140,
+        "filing": "WMT",
+        "hit": true,
+        "id": 280,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1399,
+        "filing": "WMT",
+        "hit": false,
+        "id": 281,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "274 millions",
+        "complete": true,
+        "ctx_tokens": 1279,
+        "filing": "XOM",
+        "hit": true,
+        "id": 282,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1551,
+        "filing": "XOM",
+        "hit": false,
+        "id": 283,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1170,
+        "filing": "XOM",
+        "hit": false,
+        "id": 284,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "2,042 millions",
+        "complete": true,
+        "ctx_tokens": 1289,
+        "filing": "XOM",
+        "hit": true,
+        "id": 285,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": "1104 millions",
+        "complete": true,
+        "ctx_tokens": 1583,
+        "filing": "XOM",
+        "hit": true,
+        "id": 286,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": "13.8 billions",
+        "complete": true,
+        "ctx_tokens": 1391,
+        "filing": "XOM",
+        "hit": true,
+        "id": 287,
+        "rank": 0,
+        "verdict": "other"
+      }
+    ]
+  },
+  {
+    "budget": 1500,
+    "chunks": 28390,
+    "method": "bound+inline",
+    "n": 512,
+    "oracle": false,
+    "outcomes": [
+      {
+        "answer": "27,199 millions",
+        "complete": false,
+        "ctx_tokens": 1309,
+        "filing": "AAPL",
+        "hit": false,
+        "id": 0,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1246,
+        "filing": "AAPL",
+        "hit": false,
+        "id": 1,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1549,
+        "filing": "AAPL",
+        "hit": false,
+        "id": 2,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "4280 millions",
+        "complete": true,
+        "ctx_tokens": 1225,
+        "filing": "AAPL",
+        "hit": true,
+        "id": 3,
+        "rank": 3,
+        "verdict": "right"
+      },
+      {
+        "answer": "-1333 millions",
+        "complete": true,
+        "ctx_tokens": 1382,
+        "filing": "AAPL",
+        "hit": true,
+        "id": 4,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1446,
+        "filing": "AAPL",
+        "hit": false,
+        "id": 5,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1341,
+        "filing": "ABT",
+        "hit": false,
+        "id": 6,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1213,
+        "filing": "ABT",
+        "hit": false,
+        "id": 7,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "1757 millions",
+        "complete": true,
+        "ctx_tokens": 1345,
+        "filing": "ABT",
+        "hit": true,
+        "id": 8,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1243,
+        "filing": "ABT",
+        "hit": false,
+        "id": 9,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "253 millions",
+        "complete": false,
+        "ctx_tokens": 1265,
+        "filing": "ABT",
+        "hit": false,
+        "id": 10,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1133,
+        "filing": "ABT",
+        "hit": false,
+        "id": 11,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1493,
+        "filing": "AMT",
+        "hit": false,
+        "id": 12,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1227,
+        "filing": "AMT",
+        "hit": false,
+        "id": 13,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1244,
+        "filing": "AMT",
+        "hit": false,
+        "id": 14,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1359,
+        "filing": "AMT",
+        "hit": false,
+        "id": 15,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1506,
+        "filing": "AMT",
+        "hit": false,
+        "id": 16,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1189,
+        "filing": "AMT",
+        "hit": false,
+        "id": 17,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "4.4 billions",
+        "complete": true,
+        "ctx_tokens": 1260,
+        "filing": "AXP",
+        "hit": true,
+        "id": 18,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1230,
+        "filing": "AXP",
+        "hit": false,
+        "id": 19,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1147,
+        "filing": "AXP",
+        "hit": false,
+        "id": 20,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1491,
+        "filing": "AXP",
+        "hit": true,
+        "id": 21,
+        "rank": 2,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1064,
+        "filing": "AXP",
+        "hit": false,
+        "id": 22,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "245 billions",
+        "complete": true,
+        "ctx_tokens": 1358,
+        "filing": "AXP",
+        "hit": true,
+        "id": 23,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1321,
+        "filing": "BA",
+        "hit": true,
+        "id": 24,
+        "rank": 0,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "52,586 millions",
+        "complete": false,
+        "ctx_tokens": 1372,
+        "filing": "BA",
+        "hit": false,
+        "id": 25,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "165 as printed",
+        "complete": false,
+        "ctx_tokens": 1249,
+        "filing": "BA",
+        "hit": false,
+        "id": 26,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "-2512 millions",
+        "complete": true,
+        "ctx_tokens": 1173,
+        "filing": "BA",
+        "hit": true,
+        "id": 27,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": "13,015 millions",
+        "complete": true,
+        "ctx_tokens": 1394,
+        "filing": "BA",
+        "hit": true,
+        "id": 28,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": "7,837 millions",
+        "complete": true,
+        "ctx_tokens": 1239,
+        "filing": "BA",
+        "hit": true,
+        "id": 29,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1368,
+        "filing": "BAC",
+        "hit": false,
+        "id": 30,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1393,
+        "filing": "BAC",
+        "hit": false,
+        "id": 31,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "469526 millions",
+        "complete": false,
+        "ctx_tokens": 1306,
+        "filing": "BAC",
+        "hit": false,
+        "id": 32,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1535,
+        "filing": "BAC",
+        "hit": false,
+        "id": 33,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "2296 millions",
+        "complete": false,
+        "ctx_tokens": 1211,
+        "filing": "BAC",
+        "hit": false,
+        "id": 34,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "1,464 millions",
+        "complete": true,
+        "ctx_tokens": 1599,
+        "filing": "BAC",
+        "hit": true,
+        "id": 35,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": "925 millions",
+        "complete": false,
+        "ctx_tokens": 1494,
+        "filing": "CAT",
+        "hit": false,
+        "id": 36,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "2.65 billions",
+        "complete": true,
+        "ctx_tokens": 1512,
+        "filing": "CAT",
+        "hit": true,
+        "id": 37,
+        "rank": 2,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1552,
+        "filing": "CAT",
+        "hit": false,
+        "id": 38,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1371,
+        "filing": "CAT",
+        "hit": false,
+        "id": 39,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "6704 millions",
+        "complete": true,
+        "ctx_tokens": 1462,
+        "filing": "CAT",
+        "hit": true,
+        "id": 40,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": "2,180 millions",
+        "complete": false,
+        "ctx_tokens": 1519,
+        "filing": "CAT",
+        "hit": false,
+        "id": 41,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1216,
+        "filing": "CL",
+        "hit": false,
+        "id": 42,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1298,
+        "filing": "CL",
+        "hit": false,
+        "id": 43,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1418,
+        "filing": "CL",
+        "hit": false,
+        "id": 44,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "190 thousands",
+        "complete": true,
+        "ctx_tokens": 1643,
+        "filing": "CL",
+        "hit": true,
+        "id": 45,
+        "rank": 2,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1504,
+        "filing": "CL",
+        "hit": false,
+        "id": 46,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "1101 as printed",
+        "complete": false,
+        "ctx_tokens": 1489,
+        "filing": "CL",
+        "hit": false,
+        "id": 47,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "28 millions",
+        "complete": true,
+        "ctx_tokens": 1322,
+        "filing": "CMCSA",
+        "hit": true,
+        "id": 48,
+        "rank": 3,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1260,
+        "filing": "CMCSA",
+        "hit": false,
+        "id": 49,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "15,070 millions",
+        "complete": true,
+        "ctx_tokens": 1431,
+        "filing": "CMCSA",
+        "hit": true,
+        "id": 50,
+        "rank": 3,
+        "verdict": "other"
+      },
+      {
+        "answer": "1,591 millions",
+        "complete": true,
+        "ctx_tokens": 1380,
+        "filing": "CMCSA",
+        "hit": true,
+        "id": 51,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": "122.1 billions",
+        "complete": true,
+        "ctx_tokens": 1305,
+        "filing": "CMCSA",
+        "hit": true,
+        "id": 52,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": "2.3 billions",
+        "complete": false,
+        "ctx_tokens": 1287,
+        "filing": "CMCSA",
+        "hit": false,
+        "id": 53,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "3,006 millions",
+        "complete": true,
+        "ctx_tokens": 1618,
+        "filing": "COP",
+        "hit": true,
+        "id": 54,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1447,
+        "filing": "COP",
+        "hit": false,
+        "id": 55,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "9,245 millions",
+        "complete": false,
+        "ctx_tokens": 1303,
+        "filing": "COP",
+        "hit": false,
+        "id": 56,
+        "rank": null,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1334,
+        "filing": "COP",
+        "hit": false,
+        "id": 57,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1267,
+        "filing": "COP",
+        "hit": false,
+        "id": 58,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1267,
+        "filing": "COP",
+        "hit": false,
+        "id": 59,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "173 as printed",
+        "complete": true,
+        "ctx_tokens": 1191,
+        "filing": "COST",
+        "hit": true,
+        "id": 60,
+        "rank": 2,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": "25,058 millions",
+        "complete": false,
+        "ctx_tokens": 1512,
+        "filing": "COST",
+        "hit": false,
+        "id": 61,
+        "rank": null,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1049,
+        "filing": "COST",
+        "hit": false,
+        "id": 62,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "2,725 as printed",
+        "complete": true,
+        "ctx_tokens": 1485,
+        "filing": "COST",
+        "hit": true,
+        "id": 63,
+        "rank": 1,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1349,
+        "filing": "COST",
+        "hit": false,
+        "id": 64,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1310,
+        "filing": "COST",
+        "hit": false,
+        "id": 65,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1460,
+        "filing": "CSCO",
+        "hit": false,
+        "id": 66,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1196,
+        "filing": "CSCO",
+        "hit": false,
+        "id": 67,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "34570 millions",
+        "complete": true,
+        "ctx_tokens": 1290,
+        "filing": "CSCO",
+        "hit": true,
+        "id": 68,
+        "rank": 3,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1468,
+        "filing": "CSCO",
+        "hit": false,
+        "id": 69,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "9590 as printed",
+        "complete": true,
+        "ctx_tokens": 1594,
+        "filing": "CSCO",
+        "hit": true,
+        "id": 70,
+        "rank": 0,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1474,
+        "filing": "CSCO",
+        "hit": false,
+        "id": 71,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "118 as printed",
+        "complete": true,
+        "ctx_tokens": 1232,
+        "filing": "CVX",
+        "hit": true,
+        "id": 72,
+        "rank": 2,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "134 as printed",
+        "complete": true,
+        "ctx_tokens": 1460,
+        "filing": "CVX",
+        "hit": true,
+        "id": 73,
+        "rank": 0,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "152318 millions",
+        "complete": true,
+        "ctx_tokens": 1673,
+        "filing": "CVX",
+        "hit": true,
+        "id": 74,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1666,
+        "filing": "CVX",
+        "hit": false,
+        "id": 75,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "200 as printed",
+        "complete": true,
+        "ctx_tokens": 1517,
+        "filing": "CVX",
+        "hit": true,
+        "id": 76,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": "432 millions",
+        "complete": false,
+        "ctx_tokens": 1538,
+        "filing": "CVX",
+        "hit": false,
+        "id": 77,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "661 as printed",
+        "complete": true,
+        "ctx_tokens": 1303,
+        "filing": "DIS",
+        "hit": true,
+        "id": 78,
+        "rank": 1,
+        "verdict": "other"
+      },
+      {
+        "answer": "3595 millions",
+        "complete": false,
+        "ctx_tokens": 1597,
+        "filing": "DIS",
+        "hit": false,
+        "id": 79,
+        "rank": null,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1414,
+        "filing": "DIS",
+        "hit": true,
+        "id": 80,
+        "rank": 4,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "794 millions",
+        "complete": false,
+        "ctx_tokens": 1438,
+        "filing": "DIS",
+        "hit": false,
+        "id": 81,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "804 as printed",
+        "complete": true,
+        "ctx_tokens": 1443,
+        "filing": "DIS",
+        "hit": true,
+        "id": 82,
+        "rank": 0,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1367,
+        "filing": "DIS",
+        "hit": false,
+        "id": 83,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "13,122 as printed",
+        "complete": false,
+        "ctx_tokens": 1308,
+        "filing": "DUK",
+        "hit": false,
+        "id": 84,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "203 millions",
+        "complete": false,
+        "ctx_tokens": 1458,
+        "filing": "DUK",
+        "hit": false,
+        "id": 85,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1164,
+        "filing": "DUK",
+        "hit": false,
+        "id": 86,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1240,
+        "filing": "DUK",
+        "hit": false,
+        "id": 87,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1097,
+        "filing": "DUK",
+        "hit": false,
+        "id": 88,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "9 millions",
+        "complete": false,
+        "ctx_tokens": 1498,
+        "filing": "DUK",
+        "hit": false,
+        "id": 89,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1324,
+        "filing": "EOG",
+        "hit": false,
+        "id": 90,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1478,
+        "filing": "EOG",
+        "hit": false,
+        "id": 91,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "391 millions",
+        "complete": true,
+        "ctx_tokens": 1261,
+        "filing": "EOG",
+        "hit": true,
+        "id": 92,
+        "rank": 3,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1177,
+        "filing": "EOG",
+        "hit": true,
+        "id": 93,
+        "rank": 1,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "4361 millions",
+        "complete": false,
+        "ctx_tokens": 1323,
+        "filing": "EOG",
+        "hit": false,
+        "id": 94,
+        "rank": null,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1468,
+        "filing": "EOG",
+        "hit": false,
+        "id": 95,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1364,
+        "filing": "F",
+        "hit": false,
+        "id": 96,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "-1413 millions",
+        "complete": true,
+        "ctx_tokens": 1481,
+        "filing": "F",
+        "hit": true,
+        "id": 97,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": "450 millions",
+        "complete": false,
+        "ctx_tokens": 1258,
+        "filing": "F",
+        "hit": false,
+        "id": 98,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1486,
+        "filing": "F",
+        "hit": false,
+        "id": 99,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "5879 millions",
+        "complete": false,
+        "ctx_tokens": 1619,
+        "filing": "F",
+        "hit": false,
+        "id": 100,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1499,
+        "filing": "F",
+        "hit": false,
+        "id": 101,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1355,
+        "filing": "GE",
+        "hit": false,
+        "id": 102,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "9 millions",
+        "complete": false,
+        "ctx_tokens": 1129,
+        "filing": "GE",
+        "hit": false,
+        "id": 103,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1290,
+        "filing": "GE",
+        "hit": true,
+        "id": 104,
+        "rank": 0,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "2,151 millions",
+        "complete": false,
+        "ctx_tokens": 1519,
+        "filing": "GE",
+        "hit": false,
+        "id": 105,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "19 as printed",
+        "complete": false,
+        "ctx_tokens": 1280,
+        "filing": "GE",
+        "hit": false,
+        "id": 106,
+        "rank": null,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "4,731 as printed",
+        "complete": true,
+        "ctx_tokens": 1439,
+        "filing": "GE",
+        "hit": true,
+        "id": 107,
+        "rank": 0,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": "4.4 billions",
+        "complete": false,
+        "ctx_tokens": 1188,
+        "filing": "GM",
+        "hit": false,
+        "id": 108,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1247,
+        "filing": "GM",
+        "hit": false,
+        "id": 109,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 966,
+        "filing": "GM",
+        "hit": true,
+        "id": 110,
+        "rank": 0,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1236,
+        "filing": "GM",
+        "hit": false,
+        "id": 111,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1242,
+        "filing": "GM",
+        "hit": false,
+        "id": 112,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "2649 as printed",
+        "complete": false,
+        "ctx_tokens": 1422,
+        "filing": "GM",
+        "hit": false,
+        "id": 113,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "155.47 billions",
+        "complete": false,
+        "ctx_tokens": 1179,
+        "filing": "GS",
+        "hit": false,
+        "id": 114,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1329,
+        "filing": "GS",
+        "hit": false,
+        "id": 115,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1143,
+        "filing": "GS",
+        "hit": false,
+        "id": 116,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "-4055 millions",
+        "complete": true,
+        "ctx_tokens": 1528,
+        "filing": "GS",
+        "hit": true,
+        "id": 117,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1381,
+        "filing": "GS",
+        "hit": false,
+        "id": 118,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "432 millions",
+        "complete": true,
+        "ctx_tokens": 1578,
+        "filing": "GS",
+        "hit": true,
+        "id": 119,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1517,
+        "filing": "HD",
+        "hit": true,
+        "id": 120,
+        "rank": 1,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1307,
+        "filing": "HD",
+        "hit": false,
+        "id": 121,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "1300 as printed",
+        "complete": true,
+        "ctx_tokens": 1566,
+        "filing": "HD",
+        "hit": true,
+        "id": 122,
+        "rank": 1,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": "378 as printed",
+        "complete": true,
+        "ctx_tokens": 1223,
+        "filing": "HD",
+        "hit": true,
+        "id": 123,
+        "rank": 2,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": "3760 millions",
+        "complete": false,
+        "ctx_tokens": 1359,
+        "filing": "HD",
+        "hit": false,
+        "id": 124,
+        "rank": null,
+        "verdict": "right"
+      },
+      {
+        "answer": "48,485 as printed",
+        "complete": false,
+        "ctx_tokens": 1613,
+        "filing": "HD",
+        "hit": false,
+        "id": 125,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1424,
+        "filing": "HON",
+        "hit": false,
+        "id": 126,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1512,
+        "filing": "HON",
+        "hit": false,
+        "id": 127,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1197,
+        "filing": "HON",
+        "hit": false,
+        "id": 128,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1240,
+        "filing": "HON",
+        "hit": false,
+        "id": 129,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "1225 millions",
+        "complete": false,
+        "ctx_tokens": 1566,
+        "filing": "HON",
+        "hit": false,
+        "id": 130,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1211,
+        "filing": "HON",
+        "hit": false,
+        "id": 131,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1204,
+        "filing": "INTC",
+        "hit": true,
+        "id": 132,
+        "rank": 0,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "3,047 millions",
+        "complete": true,
+        "ctx_tokens": 1333,
+        "filing": "INTC",
+        "hit": true,
+        "id": 133,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1299,
+        "filing": "INTC",
+        "hit": false,
+        "id": 134,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1545,
+        "filing": "INTC",
+        "hit": false,
+        "id": 135,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1333,
+        "filing": "INTC",
+        "hit": false,
+        "id": 136,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1221,
+        "filing": "INTC",
+        "hit": false,
+        "id": 137,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "0.8 billions",
+        "complete": false,
+        "ctx_tokens": 1336,
+        "filing": "JNJ",
+        "hit": false,
+        "id": 138,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "136 millions",
+        "complete": true,
+        "ctx_tokens": 1338,
+        "filing": "JNJ",
+        "hit": true,
+        "id": 139,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1407,
+        "filing": "JNJ",
+        "hit": false,
+        "id": 140,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "2,346 millions",
+        "complete": true,
+        "ctx_tokens": 1673,
+        "filing": "JNJ",
+        "hit": true,
+        "id": 141,
+        "rank": 1,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "335.00 as printed",
+        "complete": false,
+        "ctx_tokens": 993,
+        "filing": "JNJ",
+        "hit": false,
+        "id": 142,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "4,741 millions",
+        "complete": false,
+        "ctx_tokens": 1447,
+        "filing": "JNJ",
+        "hit": false,
+        "id": 143,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1514,
+        "filing": "JPM",
+        "hit": true,
+        "id": 144,
+        "rank": 0,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "344.8 billions",
+        "complete": true,
+        "ctx_tokens": 1316,
+        "filing": "JPM",
+        "hit": true,
+        "id": 145,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1284,
+        "filing": "JPM",
+        "hit": false,
+        "id": 146,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "-3309 millions",
+        "complete": true,
+        "ctx_tokens": 1165,
+        "filing": "JPM",
+        "hit": true,
+        "id": 147,
+        "rank": 2,
+        "verdict": "other"
+      },
+      {
+        "answer": "14,783 millions",
+        "complete": true,
+        "ctx_tokens": 1268,
+        "filing": "JPM",
+        "hit": true,
+        "id": 148,
+        "rank": 2,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1380,
+        "filing": "JPM",
+        "hit": false,
+        "id": 149,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "-205 as printed",
+        "complete": true,
+        "ctx_tokens": 1486,
+        "filing": "KO",
+        "hit": true,
+        "id": 150,
+        "rank": 0,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": "338 millions",
+        "complete": false,
+        "ctx_tokens": 1417,
+        "filing": "KO",
+        "hit": false,
+        "id": 151,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "-1 millions",
+        "complete": false,
+        "ctx_tokens": 1523,
+        "filing": "KO",
+        "hit": false,
+        "id": 152,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "-14275 millions",
+        "complete": true,
+        "ctx_tokens": 1177,
+        "filing": "KO",
+        "hit": true,
+        "id": 153,
+        "rank": 1,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1587,
+        "filing": "KO",
+        "hit": false,
+        "id": 154,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "588 millions",
+        "complete": true,
+        "ctx_tokens": 1195,
+        "filing": "KO",
+        "hit": true,
+        "id": 155,
+        "rank": 2,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1223,
+        "filing": "LIN",
+        "hit": false,
+        "id": 156,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1180,
+        "filing": "LIN",
+        "hit": false,
+        "id": 157,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1200,
+        "filing": "LIN",
+        "hit": false,
+        "id": 158,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "-107 millions",
+        "complete": true,
+        "ctx_tokens": 1434,
+        "filing": "LIN",
+        "hit": true,
+        "id": 159,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": "277 millions",
+        "complete": true,
+        "ctx_tokens": 1544,
+        "filing": "LIN",
+        "hit": true,
+        "id": 160,
+        "rank": 1,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1263,
+        "filing": "LIN",
+        "hit": false,
+        "id": 161,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "1897 millions",
+        "complete": true,
+        "ctx_tokens": 1410,
+        "filing": "LMT",
+        "hit": true,
+        "id": 162,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "-689 millions",
+        "complete": true,
+        "ctx_tokens": 1542,
+        "filing": "LMT",
+        "hit": true,
+        "id": 163,
+        "rank": 1,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "545 millions",
+        "complete": true,
+        "ctx_tokens": 1578,
+        "filing": "LMT",
+        "hit": true,
+        "id": 164,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "887 millions",
+        "complete": true,
+        "ctx_tokens": 1407,
+        "filing": "LMT",
+        "hit": true,
+        "id": 165,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": "7,802 millions",
+        "complete": true,
+        "ctx_tokens": 1600,
+        "filing": "LMT",
+        "hit": true,
+        "id": 166,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1494,
+        "filing": "LMT",
+        "hit": false,
+        "id": 167,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1220,
+        "filing": "MMM",
+        "hit": true,
+        "id": 168,
+        "rank": 0,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "-8402 millions",
+        "complete": false,
+        "ctx_tokens": 1347,
+        "filing": "MMM",
+        "hit": false,
+        "id": 169,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "8453 millions",
+        "complete": true,
+        "ctx_tokens": 1146,
+        "filing": "MMM",
+        "hit": true,
+        "id": 170,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": "860 millions",
+        "complete": true,
+        "ctx_tokens": 1371,
+        "filing": "MMM",
+        "hit": true,
+        "id": 171,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "462 millions",
+        "complete": false,
+        "ctx_tokens": 1184,
+        "filing": "MMM",
+        "hit": false,
+        "id": 172,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "1,098 millions",
+        "complete": true,
+        "ctx_tokens": 1413,
+        "filing": "MMM",
+        "hit": true,
+        "id": 173,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": "721 millions",
+        "complete": true,
+        "ctx_tokens": 1587,
+        "filing": "MRK",
+        "hit": true,
+        "id": 174,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1361,
+        "filing": "MRK",
+        "hit": false,
+        "id": 175,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1512,
+        "filing": "MRK",
+        "hit": false,
+        "id": 176,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1197,
+        "filing": "MRK",
+        "hit": false,
+        "id": 177,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "519 millions",
+        "complete": true,
+        "ctx_tokens": 1364,
+        "filing": "MRK",
+        "hit": true,
+        "id": 178,
+        "rank": 2,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1368,
+        "filing": "MRK",
+        "hit": false,
+        "id": 179,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "unit millions",
+        "complete": false,
+        "ctx_tokens": 1452,
+        "filing": "NEE",
+        "hit": false,
+        "id": 180,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1292,
+        "filing": "NEE",
+        "hit": false,
+        "id": 181,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "5,462 millions",
+        "complete": true,
+        "ctx_tokens": 1115,
+        "filing": "NEE",
+        "hit": true,
+        "id": 182,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1509,
+        "filing": "NEE",
+        "hit": false,
+        "id": 183,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1227,
+        "filing": "NEE",
+        "hit": false,
+        "id": 184,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1258,
+        "filing": "NEE",
+        "hit": false,
+        "id": 185,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "5,018 millions",
+        "complete": true,
+        "ctx_tokens": 1421,
+        "filing": "NEM",
+        "hit": true,
+        "id": 186,
+        "rank": 3,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "462 as printed",
+        "complete": false,
+        "ctx_tokens": 1393,
+        "filing": "NEM",
+        "hit": false,
+        "id": 187,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "2,855 as printed",
+        "complete": false,
+        "ctx_tokens": 1350,
+        "filing": "NEM",
+        "hit": false,
+        "id": 188,
+        "rank": null,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1188,
+        "filing": "NEM",
+        "hit": false,
+        "id": 189,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1144,
+        "filing": "NEM",
+        "hit": false,
+        "id": 190,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1479,
+        "filing": "NEM",
+        "hit": false,
+        "id": 191,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1074,
+        "filing": "NFLX",
+        "hit": false,
+        "id": 192,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "610594 thousands",
+        "complete": false,
+        "ctx_tokens": 1318,
+        "filing": "NFLX",
+        "hit": false,
+        "id": 193,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1269,
+        "filing": "NFLX",
+        "hit": false,
+        "id": 194,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "unit thousands",
+        "complete": false,
+        "ctx_tokens": 1457,
+        "filing": "NFLX",
+        "hit": false,
+        "id": 195,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "442,391 thousands",
+        "complete": true,
+        "ctx_tokens": 1246,
+        "filing": "NFLX",
+        "hit": true,
+        "id": 196,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "797415 thousands",
+        "complete": false,
+        "ctx_tokens": 1396,
+        "filing": "NFLX",
+        "hit": false,
+        "id": 197,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1240,
+        "filing": "NKE",
+        "hit": true,
+        "id": 198,
+        "rank": 2,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "3,510 as printed",
+        "complete": true,
+        "ctx_tokens": 1434,
+        "filing": "NKE",
+        "hit": true,
+        "id": 199,
+        "rank": 0,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": "2,419 millions",
+        "complete": true,
+        "ctx_tokens": 1265,
+        "filing": "NKE",
+        "hit": true,
+        "id": 200,
+        "rank": 1,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1584,
+        "filing": "NKE",
+        "hit": false,
+        "id": 201,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "13409 millions",
+        "complete": true,
+        "ctx_tokens": 1527,
+        "filing": "NKE",
+        "hit": true,
+        "id": 202,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": "133 millions",
+        "complete": false,
+        "ctx_tokens": 1229,
+        "filing": "NKE",
+        "hit": false,
+        "id": 203,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "1238 millions",
+        "complete": true,
+        "ctx_tokens": 1395,
+        "filing": "NVDA",
+        "hit": true,
+        "id": 204,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": "12,422 millions",
+        "complete": true,
+        "ctx_tokens": 1291,
+        "filing": "NVDA",
+        "hit": true,
+        "id": 205,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1288,
+        "filing": "NVDA",
+        "hit": false,
+        "id": 206,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "8459 millions",
+        "complete": true,
+        "ctx_tokens": 1533,
+        "filing": "NVDA",
+        "hit": true,
+        "id": 207,
+        "rank": 3,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1368,
+        "filing": "NVDA",
+        "hit": false,
+        "id": 208,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "1892 millions",
+        "complete": false,
+        "ctx_tokens": 1390,
+        "filing": "NVDA",
+        "hit": false,
+        "id": 209,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "3,484 millions",
+        "complete": true,
+        "ctx_tokens": 1300,
+        "filing": "PEP",
+        "hit": true,
+        "id": 210,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1452,
+        "filing": "PEP",
+        "hit": false,
+        "id": 211,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1660,
+        "filing": "PEP",
+        "hit": false,
+        "id": 212,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1332,
+        "filing": "PEP",
+        "hit": false,
+        "id": 213,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "135 millions",
+        "complete": false,
+        "ctx_tokens": 1558,
+        "filing": "PEP",
+        "hit": false,
+        "id": 214,
+        "rank": null,
+        "verdict": "right"
+      },
+      {
+        "answer": "10,815 millions",
+        "complete": true,
+        "ctx_tokens": 1387,
+        "filing": "PEP",
+        "hit": true,
+        "id": 215,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": "-4411 millions",
+        "complete": true,
+        "ctx_tokens": 1392,
+        "filing": "PFE",
+        "hit": true,
+        "id": 216,
+        "rank": 1,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "103,394 as printed",
+        "complete": true,
+        "ctx_tokens": 1444,
+        "filing": "PFE",
+        "hit": true,
+        "id": 217,
+        "rank": 0,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1050,
+        "filing": "PFE",
+        "hit": false,
+        "id": 218,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "872 millions",
+        "complete": false,
+        "ctx_tokens": 1140,
+        "filing": "PFE",
+        "hit": false,
+        "id": 219,
+        "rank": null,
+        "verdict": "right"
+      },
+      {
+        "answer": "113 millions",
+        "complete": false,
+        "ctx_tokens": 1578,
+        "filing": "PFE",
+        "hit": false,
+        "id": 220,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1108,
+        "filing": "PFE",
+        "hit": false,
+        "id": 221,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1581,
+        "filing": "PG",
+        "hit": false,
+        "id": 222,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "1.2 billions",
+        "complete": true,
+        "ctx_tokens": 1362,
+        "filing": "PG",
+        "hit": true,
+        "id": 223,
+        "rank": 2,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1472,
+        "filing": "PG",
+        "hit": false,
+        "id": 224,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "443 as printed",
+        "complete": true,
+        "ctx_tokens": 1517,
+        "filing": "PG",
+        "hit": true,
+        "id": 225,
+        "rank": 4,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": "1798 as printed",
+        "complete": false,
+        "ctx_tokens": 1529,
+        "filing": "PG",
+        "hit": false,
+        "id": 226,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1551,
+        "filing": "PG",
+        "hit": false,
+        "id": 227,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "74,424 millions",
+        "complete": true,
+        "ctx_tokens": 1406,
+        "filing": "PGR",
+        "hit": true,
+        "id": 228,
+        "rank": 2,
+        "verdict": "right"
+      },
+      {
+        "answer": "48,765 millions",
+        "complete": false,
+        "ctx_tokens": 1274,
+        "filing": "PGR",
+        "hit": false,
+        "id": 229,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "-2203 millions",
+        "complete": true,
+        "ctx_tokens": 1324,
+        "filing": "PGR",
+        "hit": true,
+        "id": 230,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": "585 millions",
+        "complete": true,
+        "ctx_tokens": 1603,
+        "filing": "PGR",
+        "hit": true,
+        "id": 231,
+        "rank": 4,
+        "verdict": "right"
+      },
+      {
+        "answer": "276 as printed",
+        "complete": true,
+        "ctx_tokens": 1505,
+        "filing": "PGR",
+        "hit": true,
+        "id": 232,
+        "rank": 0,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "3,519 millions",
+        "complete": true,
+        "ctx_tokens": 1324,
+        "filing": "PGR",
+        "hit": true,
+        "id": 233,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1211,
+        "filing": "SO",
+        "hit": false,
+        "id": 234,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1342,
+        "filing": "SO",
+        "hit": false,
+        "id": 235,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1318,
+        "filing": "SO",
+        "hit": false,
+        "id": 236,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1354,
+        "filing": "SO",
+        "hit": false,
+        "id": 237,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "13 millions",
+        "complete": false,
+        "ctx_tokens": 1311,
+        "filing": "SO",
+        "hit": false,
+        "id": 238,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1411,
+        "filing": "SO",
+        "hit": false,
+        "id": 239,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "1342 millions",
+        "complete": true,
+        "ctx_tokens": 1586,
+        "filing": "T",
+        "hit": true,
+        "id": 240,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "10,746 millions",
+        "complete": true,
+        "ctx_tokens": 1487,
+        "filing": "T",
+        "hit": true,
+        "id": 241,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": "318 as printed",
+        "complete": true,
+        "ctx_tokens": 1343,
+        "filing": "T",
+        "hit": true,
+        "id": 242,
+        "rank": 1,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "5,776 millions",
+        "complete": true,
+        "ctx_tokens": 1488,
+        "filing": "T",
+        "hit": true,
+        "id": 243,
+        "rank": 4,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1469,
+        "filing": "T",
+        "hit": false,
+        "id": 244,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "45 millions",
+        "complete": false,
+        "ctx_tokens": 1315,
+        "filing": "T",
+        "hit": false,
+        "id": 245,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1191,
+        "filing": "TGT",
+        "hit": false,
+        "id": 246,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1338,
+        "filing": "TGT",
+        "hit": false,
+        "id": 247,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "319 millions",
+        "complete": true,
+        "ctx_tokens": 1366,
+        "filing": "TGT",
+        "hit": true,
+        "id": 248,
+        "rank": 2,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1412,
+        "filing": "TGT",
+        "hit": false,
+        "id": 249,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "737 millions",
+        "complete": true,
+        "ctx_tokens": 1473,
+        "filing": "TGT",
+        "hit": true,
+        "id": 250,
+        "rank": 6,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1167,
+        "filing": "TGT",
+        "hit": false,
+        "id": 251,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1362,
+        "filing": "TSLA",
+        "hit": false,
+        "id": 252,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1516,
+        "filing": "TSLA",
+        "hit": false,
+        "id": 253,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "729 millions",
+        "complete": true,
+        "ctx_tokens": 1394,
+        "filing": "TSLA",
+        "hit": true,
+        "id": 254,
+        "rank": 3,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1526,
+        "filing": "TSLA",
+        "hit": false,
+        "id": 255,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1643,
+        "filing": "TSLA",
+        "hit": false,
+        "id": 256,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1527,
+        "filing": "TSLA",
+        "hit": false,
+        "id": 257,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "4,323 millions",
+        "complete": true,
+        "ctx_tokens": 1358,
+        "filing": "UNH",
+        "hit": true,
+        "id": 258,
+        "rank": 2,
+        "verdict": "other"
+      },
+      {
+        "answer": "24,391 millions",
+        "complete": false,
+        "ctx_tokens": 1303,
+        "filing": "UNH",
+        "hit": false,
+        "id": 259,
+        "rank": null,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "654 millions",
+        "complete": false,
+        "ctx_tokens": 1210,
+        "filing": "UNH",
+        "hit": false,
+        "id": 260,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "8984 as printed",
+        "complete": true,
+        "ctx_tokens": 1371,
+        "filing": "UNH",
+        "hit": true,
+        "id": 261,
+        "rank": 2,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1361,
+        "filing": "UNH",
+        "hit": true,
+        "id": 262,
+        "rank": 0,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "3,620 millions",
+        "complete": false,
+        "ctx_tokens": 1700,
+        "filing": "UNH",
+        "hit": false,
+        "id": 263,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": "1,499 millions",
+        "complete": true,
+        "ctx_tokens": 1490,
+        "filing": "UPS",
+        "hit": true,
+        "id": 264,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1064,
+        "filing": "UPS",
+        "hit": false,
+        "id": 265,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1362,
+        "filing": "UPS",
+        "hit": false,
+        "id": 266,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1152,
+        "filing": "UPS",
+        "hit": false,
+        "id": 267,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1063,
+        "filing": "UPS",
+        "hit": false,
+        "id": 268,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "37 millions",
+        "complete": false,
+        "ctx_tokens": 1417,
+        "filing": "UPS",
+        "hit": false,
+        "id": 269,
+        "rank": null,
+        "verdict": "other"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1533,
+        "filing": "VZ",
+        "hit": false,
+        "id": 270,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "13,534 as printed",
+        "complete": true,
+        "ctx_tokens": 1376,
+        "filing": "VZ",
+        "hit": true,
+        "id": 271,
+        "rank": 0,
+        "verdict": "wrong-scale"
+      },
+      {
+        "answer": "7973 millions",
+        "complete": true,
+        "ctx_tokens": 1513,
+        "filing": "VZ",
+        "hit": true,
+        "id": 272,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1579,
+        "filing": "VZ",
+        "hit": false,
+        "id": 273,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1427,
+        "filing": "VZ",
+        "hit": true,
+        "id": 274,
+        "rank": 3,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "45781 millions",
+        "complete": false,
+        "ctx_tokens": 1401,
+        "filing": "VZ",
+        "hit": false,
+        "id": 275,
+        "rank": null,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": true,
+        "ctx_tokens": 1295,
+        "filing": "WMT",
+        "hit": true,
+        "id": 276,
+        "rank": 2,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "17039 millions",
+        "complete": true,
+        "ctx_tokens": 1366,
+        "filing": "WMT",
+        "hit": true,
+        "id": 277,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1268,
+        "filing": "WMT",
+        "hit": false,
+        "id": 278,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "36,132 as printed",
+        "complete": true,
+        "ctx_tokens": 1625,
+        "filing": "WMT",
+        "hit": true,
+        "id": 279,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": "1896 millions",
+        "complete": true,
+        "ctx_tokens": 1363,
+        "filing": "WMT",
+        "hit": true,
+        "id": 280,
+        "rank": 0,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1387,
+        "filing": "WMT",
+        "hit": false,
+        "id": 281,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "274 millions",
+        "complete": true,
+        "ctx_tokens": 1248,
+        "filing": "XOM",
+        "hit": true,
+        "id": 282,
+        "rank": 1,
+        "verdict": "right"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1589,
+        "filing": "XOM",
+        "hit": false,
+        "id": 283,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": " as printed",
+        "complete": false,
+        "ctx_tokens": 1339,
+        "filing": "XOM",
+        "hit": false,
+        "id": 284,
+        "rank": null,
+        "verdict": "abstain"
+      },
+      {
+        "answer": "2361 millions",
+        "complete": false,
+        "ctx_tokens": 1240,
+        "filing": "XOM",
+        "hit": false,
+        "id": 285,
+        "rank": null,
+        "verdict": "wrong-period"
+      },
+      {
+        "answer": "356 millions",
+        "complete": true,
+        "ctx_tokens": 1489,
+        "filing": "XOM",
+        "hit": true,
+        "id": 286,
+        "rank": 0,
+        "verdict": "other"
+      },
+      {
+        "answer": "13.8 billions",
+        "complete": true,
+        "ctx_tokens": 1381,
+        "filing": "XOM",
+        "hit": true,
+        "id": 287,
+        "rank": 1,
+        "verdict": "other"
+      }
+    ]
+  }
+]

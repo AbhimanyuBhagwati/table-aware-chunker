@@ -1,0 +1,8 @@
+fixed         right 21.0% [16.1, 25.9]  scale 24.4 period 7.9 other 17.5 abstain 29.2 | evidence 100.0 complete 50.5 | prompt tokens 629
+recursive     right 21.6% [16.2, 27.4]  scale 28.2 period 8.6 other 18.6 abstain 23.0 | evidence 100.0 complete 66.3 | prompt tokens 590
+table-rows    right 19.2% [14.4, 24.1]  scale 31.3 period 7.6 other 17.9 abstain 24.1 | evidence 100.0 complete 63.2 | prompt tokens 565
+bound         right 26.1% [19.4, 32.7]  scale 33.3 period 4.8 other 16.8 abstain 18.9 | evidence 100.0 complete 100.0 | prompt tokens 499
+bound-title   right 23.0% [16.5, 29.6]  scale 31.6 period 5.8 other 15.8 abstain 23.7 | evidence 100.0 complete 100.0 | prompt tokens 476
+bound-unit    right 14.1% [8.5, 20.4]  scale 44.0 period 5.2 other 17.2 abstain 19.6 | evidence 100.0 complete 65.3 | prompt tokens 495
+bound-header  right 21.0% [15.0, 27.2]  scale 32.3 period 6.5 other 15.8 abstain 24.4 | evidence 100.0 complete 77.0 | prompt tokens 498
+bound-notes   right 24.1% [17.5, 30.9]  scale 35.1 period 4.5 other 17.5 abstain 18.9 | evidence 100.0 complete 95.5 | prompt tokens 500

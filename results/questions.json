@@ -1,0 +1,5187 @@
+[
+  {
+    "id": 0,
+    "filing": "AAPL",
+    "company": "Apple Inc.",
+    "question": "What was Apple Inc.'s \"Assets Current\", as of 2024-09-28?",
+    "value": 152987000000.0,
+    "scale": 6,
+    "concept": "us-gaap:AssetsCurrent",
+    "ctx": "c-21",
+    "period": "2024-09-28",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      147957000000.0
+    ]
+  },
+  {
+    "id": 1,
+    "filing": "AAPL",
+    "company": "Apple Inc.",
+    "question": "What was Apple Inc.'s \"Increase Decrease In Inventories\", for the fiscal year ended 2024-09-28?",
+    "value": 1046000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncreaseDecreaseInInventories",
+    "ctx": "c-18",
+    "period": "2024-09-28",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      -1400000000.0,
+      1618000000.0
+    ]
+  },
+  {
+    "id": 2,
+    "filing": "AAPL",
+    "company": "Apple Inc.",
+    "question": "What was Apple Inc.'s \"Marketable Securities Current\" for Fair Value Inputs Level2, as of 2025-09-27?",
+    "value": 17909000000.0,
+    "scale": 6,
+    "concept": "us-gaap:MarketableSecuritiesCurrent",
+    "ctx": "c-74",
+    "period": "2025-09-27",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      34611000000.0
+    ]
+  },
+  {
+    "id": 3,
+    "filing": "AAPL",
+    "company": "Apple Inc.",
+    "question": "What was Apple Inc.'s \"Other Comprehensive Income Loss Available For Sale Securities Adjustment Net Of Tax\", for the fiscal year ended 2024-09-28?",
+    "value": 6054000000.0,
+    "scale": 6,
+    "concept": "us-gaap:OtherComprehensiveIncomeLossAvailableForSaleSecuritiesAdjustmentNetOfTax",
+    "ctx": "c-18",
+    "period": "2024-09-28",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      1231000000.0,
+      1816000000.0
+    ]
+  },
+  {
+    "id": 4,
+    "filing": "AAPL",
+    "company": "Apple Inc.",
+    "question": "What was Apple Inc.'s \"Proceeds From Issuance Of Long Term Debt\", for the fiscal year ended 2025-09-27?",
+    "value": 4481000000.0,
+    "scale": 6,
+    "concept": "us-gaap:ProceedsFromIssuanceOfLongTermDebt",
+    "ctx": "c-1",
+    "period": "2025-09-27",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      5228000000.0
+    ]
+  },
+  {
+    "id": 5,
+    "filing": "AAPL",
+    "company": "Apple Inc.",
+    "question": "What was Apple Inc.'s \"Revenue From Contract With Customer Excluding Assessed Tax\", for the fiscal year ended 2023-09-30?",
+    "value": 383285000000.0,
+    "scale": 6,
+    "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "ctx": "c-19",
+    "period": "2023-09-30",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      416161000000.0,
+      391035000000.0,
+      416161000000.0,
+      391035000000.0,
+      416161000000.0,
+      391035000000.0,
+      416161000000.0,
+      391035000000.0
+    ]
+  },
+  {
+    "id": 6,
+    "filing": "ABT",
+    "company": "ABBOTT LABORATORIES",
+    "question": "What was ABBOTT LABORATORIES's \"Amortization Of Intangible Assets\", for the fiscal year ended 2024-12-31?",
+    "value": 1878000000.0,
+    "scale": 6,
+    "concept": "us-gaap:AmortizationOfIntangibleAssets",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      1966000000.0,
+      2013000000.0,
+      1966000000.0,
+      2013000000.0
+    ]
+  },
+  {
+    "id": 7,
+    "filing": "ABT",
+    "company": "ABBOTT LABORATORIES",
+    "question": "What was ABBOTT LABORATORIES's \"Treasury Stock Value Acquired Cost Method\" for Treasury Stock Common, for the fiscal year ended 2024-12-31?",
+    "value": 1143000000.0,
+    "scale": 6,
+    "concept": "us-gaap:TreasuryStockValueAcquiredCostMethod",
+    "ctx": "c-22",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      1049000000.0,
+      3676000000.0
+    ]
+  },
+  {
+    "id": 8,
+    "filing": "ABT",
+    "company": "ABBOTT LABORATORIES",
+    "question": "What was ABBOTT LABORATORIES's \"Income Loss From Continuing Operations Before Income Taxes Foreign\", for the fiscal year ended 2023-12-31?",
+    "value": 5472000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesForeign",
+    "ctx": "c-6",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      6066000000.0,
+      4574000000.0
+    ]
+  },
+  {
+    "id": 9,
+    "filing": "ABT",
+    "company": "ABBOTT LABORATORIES",
+    "question": "What was ABBOTT LABORATORIES's \"Income Tax Expense Benefit\", for the fiscal year ended 2024-12-31?",
+    "value": -6389000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncomeTaxExpenseBenefit",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      941000000.0,
+      1373000000.0,
+      941000000.0,
+      1373000000.0
+    ]
+  },
+  {
+    "id": 10,
+    "filing": "ABT",
+    "company": "ABBOTT LABORATORIES",
+    "question": "What was ABBOTT LABORATORIES's \"Accumulated Other Comprehensive Income Loss Foreign Currency Translation Adjustment Net Of Tax\", as of 2023-12-31?",
+    "value": -6504000000.0,
+    "scale": 6,
+    "concept": "us-gaap:AccumulatedOtherComprehensiveIncomeLossForeignCurrencyTranslationAdjustmentNetOfTax",
+    "ctx": "c-9",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      -7505000000.0,
+      -6733000000.0
+    ]
+  },
+  {
+    "id": 11,
+    "filing": "ABT",
+    "company": "ABBOTT LABORATORIES",
+    "question": "What was ABBOTT LABORATORIES's \"Current Foreign Tax Expense Benefit\", for the fiscal year ended 2023-12-31?",
+    "value": 874000000.0,
+    "scale": 6,
+    "concept": "us-gaap:CurrentForeignTaxExpenseBenefit",
+    "ctx": "c-6",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      1075000000.0,
+      723000000.0
+    ]
+  },
+  {
+    "id": 12,
+    "filing": "AMT",
+    "company": "AMERICAN TOWER CORP /MA/",
+    "question": "What was AMERICAN TOWER CORP /MA/'s \"Unrecognized Tax Benefits Decreases Resulting From Settlements With Taxing Authorities\", for the fiscal year ended 2022-12-31?",
+    "value": 18900000.0,
+    "scale": 6,
+    "concept": "us-gaap:UnrecognizedTaxBenefitsDecreasesResultingFromSettlementsWithTaxingAuthorities",
+    "ctx": "c-28",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      9200000.0,
+      5900000.0
+    ]
+  },
+  {
+    "id": 13,
+    "filing": "AMT",
+    "company": "AMERICAN TOWER CORP /MA/",
+    "question": "What was AMERICAN TOWER CORP /MA/'s \"Liabilities\", as of 2024-12-31?",
+    "value": 51428700000.0,
+    "scale": 6,
+    "concept": "us-gaap:Liabilities",
+    "ctx": "c-19",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      55162200000.0
+    ]
+  },
+  {
+    "id": 14,
+    "filing": "AMT",
+    "company": "AMERICAN TOWER CORP /MA/",
+    "question": "What was AMERICAN TOWER CORP /MA/'s \"Impairment Of Intangible Assets Finitelived\" for Tower And Network Locations, for the fiscal year ended 2022-12-31?",
+    "value": 52600000.0,
+    "scale": 6,
+    "concept": "us-gaap:ImpairmentOfIntangibleAssetsFinitelived",
+    "ctx": "c-557",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      46300000.0,
+      93700000.0
+    ]
+  },
+  {
+    "id": 15,
+    "filing": "AMT",
+    "company": "AMERICAN TOWER CORP /MA/",
+    "question": "What was AMERICAN TOWER CORP /MA/'s \"Variable Lease Payment\", for the fiscal year ended 2024-12-31?",
+    "value": 489200000.0,
+    "scale": 6,
+    "concept": "us-gaap:VariableLeasePayment",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      434500000.0,
+      375300000.0
+    ]
+  },
+  {
+    "id": 16,
+    "filing": "AMT",
+    "company": "AMERICAN TOWER CORP /MA/",
+    "question": "What was AMERICAN TOWER CORP /MA/'s \"Real Estate Gross At Carrying Value\" for Property Data Centers, as of 2024-12-31?",
+    "value": 6861400000.0,
+    "scale": 6,
+    "concept": "us-gaap:RealEstateGrossAtCarryingValue",
+    "ctx": "c-787",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": []
+  },
+  {
+    "id": 17,
+    "filing": "AMT",
+    "company": "AMERICAN TOWER CORP /MA/",
+    "question": "What was AMERICAN TOWER CORP /MA/'s \"Other Comprehensive Income Loss Foreign Currency Transaction And Translation Adjustment Net Of Tax\" for Accumulated Other Comprehensive Income, for the fiscal year ended 2024-12-31?",
+    "value": -1287400000.0,
+    "scale": 6,
+    "concept": "us-gaap:OtherComprehensiveIncomeLossForeignCurrencyTransactionAndTranslationAdjustmentNetOfTax",
+    "ctx": "c-62",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      -979400000.0,
+      -21200000.0
+    ]
+  },
+  {
+    "id": 18,
+    "filing": "AXP",
+    "company": "AMERICAN EXPRESS CO",
+    "question": "What was AMERICAN EXPRESS CO's \"Other Comprehensive Income Foreign Currency Transaction And Translation Adjustment Net Of Tax Portion Attributable To Parent\", for the fiscal year ended 2022-12-31?",
+    "value": -230000000.0,
+    "scale": 6,
+    "concept": "us-gaap:OtherComprehensiveIncomeForeignCurrencyTransactionAndTranslationAdjustmentNetOfTaxPortionAttributableToParent",
+    "ctx": "c-17",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      -353000000.0,
+      51000000.0
+    ]
+  },
+  {
+    "id": 19,
+    "filing": "AXP",
+    "company": "AMERICAN EXPRESS CO",
+    "question": "What was AMERICAN EXPRESS CO's \"Financing Receivable Modifications Subsequent Default Recorded Investment1\" for Contractual Interest Rate Reduction, for the fiscal year ended 2024-12-31?",
+    "value": 128000000.0,
+    "scale": 6,
+    "concept": "us-gaap:FinancingReceivableModificationsSubsequentDefaultRecordedInvestment1",
+    "ctx": "c-193",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      73000000.0
+    ]
+  },
+  {
+    "id": 20,
+    "filing": "AXP",
+    "company": "AMERICAN EXPRESS CO",
+    "question": "What was AMERICAN EXPRESS CO's \"Goodwill\" for US Consumer Services Segment, as of 2023-12-31?",
+    "value": 379000000.0,
+    "scale": 6,
+    "concept": "us-gaap:Goodwill",
+    "ctx": "c-334",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      379000000.0,
+      772000000.0
+    ]
+  },
+  {
+    "id": 21,
+    "filing": "AXP",
+    "company": "AMERICAN EXPRESS CO",
+    "question": "What was AMERICAN EXPRESS CO's \"Stockholders Equity\" for Accumulated Defined Benefit Plans Adjustment, as of 2024-12-31?",
+    "value": -462000000.0,
+    "scale": 6,
+    "concept": "us-gaap:StockholdersEquity",
+    "ctx": "c-535",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      -487000000.0,
+      -524000000.0,
+      -576000000.0
+    ]
+  },
+  {
+    "id": 22,
+    "filing": "AXP",
+    "company": "AMERICAN EXPRESS CO",
+    "question": "What was AMERICAN EXPRESS CO's \"Net Income Loss\" for Retained Earnings, for the fiscal year ended 2023-12-31?",
+    "value": 8374000000.0,
+    "scale": 6,
+    "concept": "us-gaap:NetIncomeLoss",
+    "ctx": "c-59",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      7514000000.0,
+      10129000000.0
+    ]
+  },
+  {
+    "id": 23,
+    "filing": "AXP",
+    "company": "AMERICAN EXPRESS CO",
+    "question": "What was AMERICAN EXPRESS CO's \"Income Tax Expense Benefit\" for Parent Company, for the fiscal year ended 2022-12-31?",
+    "value": -244000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncomeTaxExpenseBenefit",
+    "ctx": "c-621",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      -126000000.0,
+      -163000000.0
+    ]
+  },
+  {
+    "id": 24,
+    "filing": "BA",
+    "company": "BOEING CO",
+    "question": "What was BOEING CO's \"Current Income Tax Expense Benefit\", for the fiscal year ended 2023-12-31?",
+    "value": 207000000.0,
+    "scale": 6,
+    "concept": "us-gaap:CurrentIncomeTaxExpenseBenefit",
+    "ctx": "c-13",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      -79000000.0,
+      42000000.0
+    ]
+  },
+  {
+    "id": 25,
+    "filing": "BA",
+    "company": "BOEING CO",
+    "question": "What was BOEING CO's \"Increase Decrease In Accounts Receivable\", for the fiscal year ended 2023-12-31?",
+    "value": 128000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncreaseDecreaseInAccountsReceivable",
+    "ctx": "c-13",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      37000000.0,
+      -142000000.0
+    ]
+  },
+  {
+    "id": 26,
+    "filing": "BA",
+    "company": "BOEING CO",
+    "question": "What was BOEING CO's \"Revenues\" for Product, for the fiscal year ended 2024-12-31?",
+    "value": 53227000000.0,
+    "scale": 6,
+    "concept": "us-gaap:Revenues",
+    "ctx": "c-7",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      65581000000.0,
+      55893000000.0
+    ]
+  },
+  {
+    "id": 27,
+    "filing": "BA",
+    "company": "BOEING CO",
+    "question": "What was BOEING CO's \"Research And Development Expense\" for Corporate Reconciling Items And Eliminations, for the fiscal year ended 2024-12-31?",
+    "value": 377000000.0,
+    "scale": 6,
+    "concept": "us-gaap:ResearchAndDevelopmentExpense",
+    "ctx": "c-75",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      315000000.0,
+      278000000.0
+    ]
+  },
+  {
+    "id": 28,
+    "filing": "BA",
+    "company": "BOEING CO",
+    "question": "What was BOEING CO's \"Financing Receivable Originated Three Years Before Latest Fiscal Year\" for BBB Credit Rating, as of 2024-12-31?",
+    "value": 122000000.0,
+    "scale": 6,
+    "concept": "us-gaap:FinancingReceivableOriginatedThreeYearsBeforeLatestFiscalYear",
+    "ctx": "c-209",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": []
+  },
+  {
+    "id": 29,
+    "filing": "BA",
+    "company": "BOEING CO",
+    "question": "What was BOEING CO's \"Goodwill\" for Boeing Defense Space Security Segment, as of 2022-12-31?",
+    "value": 3224000000.0,
+    "scale": 6,
+    "concept": "us-gaap:Goodwill",
+    "ctx": "c-118",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      3235000000.0,
+      3218000000.0
+    ]
+  },
+  {
+    "id": 30,
+    "filing": "BAC",
+    "company": "BANK OF AMERICA CORP /DE/",
+    "question": "What was BANK OF AMERICA CORP /DE/'s \"Noninterest Expense\", for the fiscal year ended 2022-12-31?",
+    "value": 61438000000.0,
+    "scale": 6,
+    "concept": "us-gaap:NoninterestExpense",
+    "ctx": "c-24",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      66812000000.0,
+      65845000000.0,
+      66812000000.0,
+      65845000000.0
+    ]
+  },
+  {
+    "id": 31,
+    "filing": "BAC",
+    "company": "BANK OF AMERICA CORP /DE/",
+    "question": "What was BANK OF AMERICA CORP /DE/'s \"Revenues\" for Parent Company, for the fiscal year ended 2022-12-31?",
+    "value": 34469000000.0,
+    "scale": 6,
+    "concept": "us-gaap:Revenues",
+    "ctx": "c-2396",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      41666000000.0,
+      42686000000.0
+    ]
+  },
+  {
+    "id": 32,
+    "filing": "BAC",
+    "company": "BANK OF AMERICA CORP /DE/",
+    "question": "What was BANK OF AMERICA CORP /DE/'s \"Financing Receivable Excluding Accrued Interest Modified Past12Months\" for Residential Portfolio Segment, as of 2023-12-31?",
+    "value": 671000000.0,
+    "scale": 6,
+    "concept": "us-gaap:FinancingReceivableExcludingAccruedInterestModifiedPast12Months",
+    "ctx": "c-896",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      264000000.0
+    ]
+  },
+  {
+    "id": 33,
+    "filing": "BAC",
+    "company": "BANK OF AMERICA CORP /DE/",
+    "question": "What was BANK OF AMERICA CORP /DE/'s \"Other Comprehensive Income Loss Pension And Other Postretirement Benefit Plans Adjustment Before Tax\", for the fiscal year ended 2023-12-31?",
+    "value": 585000000.0,
+    "scale": 6,
+    "concept": "us-gaap:OtherComprehensiveIncomeLossPensionAndOtherPostretirementBenefitPlansAdjustmentBeforeTax",
+    "ctx": "c-23",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      -176000000.0
+    ]
+  },
+  {
+    "id": 34,
+    "filing": "BAC",
+    "company": "BANK OF AMERICA CORP /DE/",
+    "question": "What was BANK OF AMERICA CORP /DE/'s \"Derivative Liability Fair Value Gross Liability Including Not Subject To Master Netting Arrangement\" for Nondesignated, as of 2023-12-31?",
+    "value": 275600000000.0,
+    "scale": 9,
+    "concept": "us-gaap:DerivativeLiabilityFairValueGrossLiabilityIncludingNotSubjectToMasterNettingArrangement",
+    "ctx": "c-246",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      289300000000.0
+    ]
+  },
+  {
+    "id": 35,
+    "filing": "BAC",
+    "company": "BANK OF AMERICA CORP /DE/",
+    "question": "What was BANK OF AMERICA CORP /DE/'s \"Federal Funds Sold And Securities Purchased Under Agreements To Resell\", as of 2024-12-31?",
+    "value": 274709000000.0,
+    "scale": 6,
+    "concept": "us-gaap:FederalFundsSoldAndSecuritiesPurchasedUnderAgreementsToResell",
+    "ctx": "c-25",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      280624000000.0
+    ]
+  },
+  {
+    "id": 36,
+    "filing": "CAT",
+    "company": "CATERPILLAR INC",
+    "question": "What was CATERPILLAR INC's \"Payments To Acquire Marketable Securities\", for the fiscal year ended 2023-12-31?",
+    "value": 4405000000.0,
+    "scale": 6,
+    "concept": "us-gaap:PaymentsToAcquireMarketableSecurities",
+    "ctx": "c-11",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      1495000000.0,
+      3077000000.0
+    ]
+  },
+  {
+    "id": 37,
+    "filing": "CAT",
+    "company": "CATERPILLAR INC",
+    "question": "What was CATERPILLAR INC's \"Income Loss From Continuing Operations Before Income Taxes Foreign\", for the fiscal year ended 2022-12-31?",
+    "value": 5790000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesForeign",
+    "ctx": "c-12",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      7154000000.0,
+      6587000000.0
+    ]
+  },
+  {
+    "id": 38,
+    "filing": "CAT",
+    "company": "CATERPILLAR INC",
+    "question": "What was CATERPILLAR INC's \"Finite Lived Intangible Assets Accumulated Amortization\" for Customer Relationships, as of 2023-12-31?",
+    "value": 1814000000.0,
+    "scale": 6,
+    "concept": "us-gaap:FiniteLivedIntangibleAssetsAccumulatedAmortization",
+    "ctx": "c-265",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      1950000000.0
+    ]
+  },
+  {
+    "id": 39,
+    "filing": "CAT",
+    "company": "CATERPILLAR INC",
+    "question": "What was CATERPILLAR INC's \"Revenues\", for the fiscal year ended 2024-12-31?",
+    "value": 64809000000.0,
+    "scale": 6,
+    "concept": "us-gaap:Revenues",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      67060000000.0,
+      59427000000.0,
+      67060000000.0,
+      67060000000.0,
+      59427000000.0,
+      59427000000.0,
+      67060000000.0,
+      59427000000.0
+    ]
+  },
+  {
+    "id": 40,
+    "filing": "CAT",
+    "company": "CATERPILLAR INC",
+    "question": "What was CATERPILLAR INC's \"Other Nonoperating Income Expense\", for the fiscal year ended 2023-12-31?",
+    "value": 595000000.0,
+    "scale": 6,
+    "concept": "us-gaap:OtherNonoperatingIncomeExpense",
+    "ctx": "c-11",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      813000000.0,
+      1291000000.0,
+      813000000.0,
+      1291000000.0
+    ]
+  },
+  {
+    "id": 41,
+    "filing": "CAT",
+    "company": "CATERPILLAR INC",
+    "question": "What was CATERPILLAR INC's \"Operating Income Loss\", for the fiscal year ended 2024-12-31?",
+    "value": 13072000000.0,
+    "scale": 6,
+    "concept": "us-gaap:OperatingIncomeLoss",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      12966000000.0,
+      7904000000.0
+    ]
+  },
+  {
+    "id": 42,
+    "filing": "CL",
+    "company": "COLGATE PALMOLIVE CO",
+    "question": "What was COLGATE PALMOLIVE CO's \"Defined Benefit Plan Pension Plan With Projected Benefit Obligation In Excess Of Plan Assets Projected Benefit Obligation\" for Pension Plans Defined Benefit, as of 2023-12-31?",
+    "value": 2352000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DefinedBenefitPlanPensionPlanWithProjectedBenefitObligationInExcessOfPlanAssetsProjectedBenefitObligation",
+    "ctx": "c-345",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      2251000000.0
+    ]
+  },
+  {
+    "id": 43,
+    "filing": "CL",
+    "company": "COLGATE PALMOLIVE CO",
+    "question": "What was COLGATE PALMOLIVE CO's \"Employee Related Liabilities Current\", as of 2023-12-31?",
+    "value": 403000000.0,
+    "scale": 6,
+    "concept": "us-gaap:EmployeeRelatedLiabilitiesCurrent",
+    "ctx": "c-13",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      437000000.0
+    ]
+  },
+  {
+    "id": 44,
+    "filing": "CL",
+    "company": "COLGATE PALMOLIVE CO",
+    "question": "What was COLGATE PALMOLIVE CO's \"Machinery And Equipment Gross\", as of 2023-12-31?",
+    "value": 6365000000.0,
+    "scale": 6,
+    "concept": "us-gaap:MachineryAndEquipmentGross",
+    "ctx": "c-13",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      6265000000.0
+    ]
+  },
+  {
+    "id": 45,
+    "filing": "CL",
+    "company": "COLGATE PALMOLIVE CO",
+    "question": "What was COLGATE PALMOLIVE CO's \"Long Term Debt Noncurrent\", as of 2024-12-31?",
+    "value": 7289000000.0,
+    "scale": 6,
+    "concept": "us-gaap:LongTermDebtNoncurrent",
+    "ctx": "c-12",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      8219000000.0,
+      8219000000.0
+    ]
+  },
+  {
+    "id": 46,
+    "filing": "CL",
+    "company": "COLGATE PALMOLIVE CO",
+    "question": "What was COLGATE PALMOLIVE CO's \"Operating Income Loss\", for the fiscal year ended 2022-12-31?",
+    "value": 2893000000.0,
+    "scale": 6,
+    "concept": "us-gaap:OperatingIncomeLoss",
+    "ctx": "c-11",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      4268000000.0,
+      3984000000.0,
+      4268000000.0,
+      3984000000.0
+    ]
+  },
+  {
+    "id": 47,
+    "filing": "CL",
+    "company": "COLGATE PALMOLIVE CO",
+    "question": "What was COLGATE PALMOLIVE CO's \"Income Loss From Continuing Operations Before Income Taxes Foreign\", for the fiscal year ended 2024-12-31?",
+    "value": 2872000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesForeign",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      2700000000.0,
+      1491000000.0
+    ]
+  },
+  {
+    "id": 48,
+    "filing": "CMCSA",
+    "company": "COMCAST CORP",
+    "question": "What was COMCAST CORP's \"Deferred Tax Liabilities Investments\", as of 2024-12-31?",
+    "value": 934000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DeferredTaxLiabilitiesInvestments",
+    "ctx": "c-23",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      1002000000.0
+    ]
+  },
+  {
+    "id": 49,
+    "filing": "CMCSA",
+    "company": "COMCAST CORP",
+    "question": "What was COMCAST CORP's \"Deferred Income Tax Expense Benefit\", for the fiscal year ended 2022-12-31?",
+    "value": -834000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DeferredIncomeTaxExpenseBenefit",
+    "ctx": "c-19",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      -902000000.0,
+      -2739000000.0,
+      -902000000.0,
+      -2739000000.0
+    ]
+  },
+  {
+    "id": 50,
+    "filing": "CMCSA",
+    "company": "COMCAST CORP",
+    "question": "What was COMCAST CORP's \"Adjustments To Additional Paid In Capital Sharebased Compensation Requisite Service Period Recognition Value\" for Additional Paid In Capital, for the fiscal year ended 2023-12-31?",
+    "value": 1063000000.0,
+    "scale": 6,
+    "concept": "us-gaap:AdjustmentsToAdditionalPaidInCapitalSharebasedCompensationRequisiteServicePeriodRecognitionValue",
+    "ctx": "c-43",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      1169000000.0,
+      1055000000.0
+    ]
+  },
+  {
+    "id": 51,
+    "filing": "CMCSA",
+    "company": "COMCAST CORP",
+    "question": "What was COMCAST CORP's \"Stockholders Equity Including Portion Attributable To Noncontrolling Interest\" for Retained Earnings, as of 2024-12-31?",
+    "value": 56972000000.0,
+    "scale": 6,
+    "concept": "us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+    "ctx": "c-52",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      52892000000.0,
+      51609000000.0,
+      61902000000.0,
+      52892000000.0,
+      51609000000.0
+    ]
+  },
+  {
+    "id": 52,
+    "filing": "CMCSA",
+    "company": "COMCAST CORP",
+    "question": "What was COMCAST CORP's \"Income Tax Expense Benefit\", for the fiscal year ended 2023-12-31?",
+    "value": 5371000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncomeTaxExpenseBenefit",
+    "ctx": "c-18",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      2796000000.0,
+      4359000000.0,
+      2796000000.0,
+      4359000000.0,
+      2796000000.0,
+      4359000000.0
+    ]
+  },
+  {
+    "id": 53,
+    "filing": "CMCSA",
+    "company": "COMCAST CORP",
+    "question": "What was COMCAST CORP's \"Unrecognized Tax Benefits Increases Resulting From Prior Period Tax Positions\", for the fiscal year ended 2024-12-31?",
+    "value": 201000000.0,
+    "scale": 6,
+    "concept": "us-gaap:UnrecognizedTaxBenefitsIncreasesResultingFromPriorPeriodTaxPositions",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      1000000.0,
+      56000000.0
+    ]
+  },
+  {
+    "id": 54,
+    "filing": "COP",
+    "company": "CONOCOPHILLIPS",
+    "question": "What was CONOCOPHILLIPS's \"Income Tax Expense Benefit\" for Canada Operating Segment, for the fiscal year ended 2024-12-31?",
+    "value": 228000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncomeTaxExpenseBenefit",
+    "ctx": "c-821",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      26000000.0,
+      206000000.0
+    ]
+  },
+  {
+    "id": 55,
+    "filing": "COP",
+    "company": "CONOCOPHILLIPS",
+    "question": "What was CONOCOPHILLIPS's \"Business Combination Contingent Consideration Liability\" for Surmont, as of 2023-10-04?",
+    "value": 320000000.0,
+    "scale": 6,
+    "concept": "us-gaap:BusinessCombinationContingentConsiderationLiability",
+    "ctx": "c-64",
+    "period": "2023-10-04",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": []
+  },
+  {
+    "id": 56,
+    "filing": "COP",
+    "company": "CONOCOPHILLIPS",
+    "question": "What was CONOCOPHILLIPS's \"Proceeds From Issuance Of Debt\", for the fiscal year ended 2022-12-31?",
+    "value": 2897000000.0,
+    "scale": 6,
+    "concept": "us-gaap:ProceedsFromIssuanceOfDebt",
+    "ctx": "c-7",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      5591000000.0,
+      3787000000.0
+    ]
+  },
+  {
+    "id": 57,
+    "filing": "COP",
+    "company": "CONOCOPHILLIPS",
+    "question": "What was CONOCOPHILLIPS's \"Exploration Expense\", for the fiscal year ended 2024-12-31?",
+    "value": 355000000.0,
+    "scale": 6,
+    "concept": "us-gaap:ExplorationExpense",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      398000000.0,
+      564000000.0
+    ]
+  },
+  {
+    "id": 58,
+    "filing": "COP",
+    "company": "CONOCOPHILLIPS",
+    "question": "What was CONOCOPHILLIPS's \"Effect Of Exchange Rate On Cash Cash Equivalents Restricted Cash And Restricted Cash Equivalents\", for the fiscal year ended 2024-12-31?",
+    "value": -133000000.0,
+    "scale": 6,
+    "concept": "us-gaap:EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      -99000000.0,
+      -224000000.0
+    ]
+  },
+  {
+    "id": 59,
+    "filing": "COP",
+    "company": "CONOCOPHILLIPS",
+    "question": "What was CONOCOPHILLIPS's \"Profit Loss\", for the fiscal year ended 2022-12-31?",
+    "value": 18680000000.0,
+    "scale": 6,
+    "concept": "us-gaap:ProfitLoss",
+    "ctx": "c-7",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      9245000000.0,
+      10957000000.0
+    ]
+  },
+  {
+    "id": 60,
+    "filing": "COST",
+    "company": "COSTCO WHOLESALE CORP /NEW",
+    "question": "What was COSTCO WHOLESALE CORP /NEW's \"Operating Lease Cost\", for the fiscal year ended 2024-09-01?",
+    "value": 284000000.0,
+    "scale": 6,
+    "concept": "us-gaap:OperatingLeaseCost",
+    "ctx": "c-10",
+    "period": "2024-09-01",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      271000000.0,
+      309000000.0
+    ]
+  },
+  {
+    "id": 61,
+    "filing": "COST",
+    "company": "COSTCO WHOLESALE CORP /NEW",
+    "question": "What was COSTCO WHOLESALE CORP /NEW's \"Stock Repurchased And Retired During Period Value\" for Parent, for the fiscal year ended 2023-09-03?",
+    "value": 677000000.0,
+    "scale": 6,
+    "concept": "us-gaap:StockRepurchasedAndRetiredDuringPeriodValue",
+    "ctx": "c-22",
+    "period": "2023-09-03",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      698000000.0,
+      903000000.0
+    ]
+  },
+  {
+    "id": 62,
+    "filing": "COST",
+    "company": "COSTCO WHOLESALE CORP /NEW",
+    "question": "What was COSTCO WHOLESALE CORP /NEW's \"Debt Instrument Carrying Amount\" for Other Long Term Debt, as of 2025-08-31?",
+    "value": 805000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DebtInstrumentCarryingAmount",
+    "ctx": "c-119",
+    "period": "2025-08-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      919000000.0
+    ]
+  },
+  {
+    "id": 63,
+    "filing": "COST",
+    "company": "COSTCO WHOLESALE CORP /NEW",
+    "question": "What was COSTCO WHOLESALE CORP /NEW's \"Additional Paid In Capital Common Stock\", as of 2025-08-31?",
+    "value": 8282000000.0,
+    "scale": 6,
+    "concept": "us-gaap:AdditionalPaidInCapitalCommonStock",
+    "ctx": "c-12",
+    "period": "2025-08-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      7829000000.0
+    ]
+  },
+  {
+    "id": 64,
+    "filing": "COST",
+    "company": "COSTCO WHOLESALE CORP /NEW",
+    "question": "What was COSTCO WHOLESALE CORP /NEW's \"Deferred Tax Assets Tax Deferred Expense Reserves And Accruals Accrued Liabilities\", as of 2024-09-01?",
+    "value": 873000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DeferredTaxAssetsTaxDeferredExpenseReservesAndAccrualsAccruedLiabilities",
+    "ctx": "c-13",
+    "period": "2024-09-01",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      917000000.0
+    ]
+  },
+  {
+    "id": 65,
+    "filing": "COST",
+    "company": "COSTCO WHOLESALE CORP /NEW",
+    "question": "What was COSTCO WHOLESALE CORP /NEW's \"Construction In Progress Gross\", as of 2024-09-01?",
+    "value": 1389000000.0,
+    "scale": 6,
+    "concept": "us-gaap:ConstructionInProgressGross",
+    "ctx": "c-13",
+    "period": "2024-09-01",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      1882000000.0
+    ]
+  },
+  {
+    "id": 66,
+    "filing": "CSCO",
+    "company": "CISCO SYSTEMS, INC.",
+    "question": "What was CISCO SYSTEMS, INC.'s \"Deferred Tax Assets Other\", as of 2024-07-27?",
+    "value": 559000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DeferredTaxAssetsOther",
+    "ctx": "c-5",
+    "period": "2024-07-27",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      678000000.0
+    ]
+  },
+  {
+    "id": 67,
+    "filing": "CSCO",
+    "company": "CISCO SYSTEMS, INC.",
+    "question": "What was CISCO SYSTEMS, INC.'s \"Restructuring Charges\", for the fiscal year ended 2023-07-29?",
+    "value": 531000000.0,
+    "scale": 6,
+    "concept": "us-gaap:RestructuringCharges",
+    "ctx": "c-13",
+    "period": "2023-07-29",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      789000000.0,
+      744000000.0
+    ]
+  },
+  {
+    "id": 68,
+    "filing": "CSCO",
+    "company": "CISCO SYSTEMS, INC.",
+    "question": "What was CISCO SYSTEMS, INC.'s \"Debt Current\" for Commercial Paper, as of 2024-07-27?",
+    "value": 10853000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DebtCurrent",
+    "ctx": "c-334",
+    "period": "2024-07-27",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      3482000000.0
+    ]
+  },
+  {
+    "id": 69,
+    "filing": "CSCO",
+    "company": "CISCO SYSTEMS, INC.",
+    "question": "What was CISCO SYSTEMS, INC.'s \"Long Term Debt Maturities Repayments Of Principal In Year Three\", as of 2025-07-26?",
+    "value": 1000000000.0,
+    "scale": 6,
+    "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearThree",
+    "ctx": "c-4",
+    "period": "2025-07-26",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": []
+  },
+  {
+    "id": 70,
+    "filing": "CSCO",
+    "company": "CISCO SYSTEMS, INC.",
+    "question": "What was CISCO SYSTEMS, INC.'s \"Unrecognized Tax Benefits\", as of 2023-07-29?",
+    "value": 2137000000.0,
+    "scale": 6,
+    "concept": "us-gaap:UnrecognizedTaxBenefits",
+    "ctx": "c-14",
+    "period": "2023-07-29",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      2156000000.0,
+      3101000000.0,
+      2337000000.0,
+      2156000000.0
+    ]
+  },
+  {
+    "id": 71,
+    "filing": "CSCO",
+    "company": "CISCO SYSTEMS, INC.",
+    "question": "What was CISCO SYSTEMS, INC.'s \"Notes Receivable Gross\" for Financial Asset Past Due, as of 2024-07-27?",
+    "value": 109000000.0,
+    "scale": 6,
+    "concept": "us-gaap:NotesReceivableGross",
+    "ctx": "c-237",
+    "period": "2024-07-27",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      68000000.0
+    ]
+  },
+  {
+    "id": 72,
+    "filing": "CVX",
+    "company": "CHEVRON CORP",
+    "question": "What was CHEVRON CORP's \"Assets Fair Value Disclosure\" for Fair Value Measurements Nonrecurring, as of 2023-12-31?",
+    "value": 691000000.0,
+    "scale": 6,
+    "concept": "us-gaap:AssetsFairValueDisclosure",
+    "ctx": "c-137",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      976000000.0
+    ]
+  },
+  {
+    "id": 73,
+    "filing": "CVX",
+    "company": "CHEVRON CORP",
+    "question": "What was CHEVRON CORP's \"Revenue From Contract With Customer Excluding Assessed Tax\" for Intersegment Elimination, for the fiscal year ended 2024-12-31?",
+    "value": -52818000000.0,
+    "scale": 6,
+    "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "ctx": "c-187",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      -49229000000.0,
+      -51344000000.0
+    ]
+  },
+  {
+    "id": 74,
+    "filing": "CVX",
+    "company": "CHEVRON CORP",
+    "question": "What was CHEVRON CORP's \"Payments To Minority Shareholders\", for the fiscal year ended 2024-12-31?",
+    "value": 210000000.0,
+    "scale": 6,
+    "concept": "us-gaap:PaymentsToMinorityShareholders",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      54000000.0,
+      118000000.0
+    ]
+  },
+  {
+    "id": 75,
+    "filing": "CVX",
+    "company": "CHEVRON CORP",
+    "question": "What was CHEVRON CORP's \"Increase Decrease In Prepaid Deferred Expense And Other Assets\", for the fiscal year ended 2023-12-31?",
+    "value": 1202000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets",
+    "ctx": "c-8",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      16000000.0,
+      226000000.0
+    ]
+  },
+  {
+    "id": 76,
+    "filing": "CVX",
+    "company": "CHEVRON CORP",
+    "question": "What was CHEVRON CORP's \"Results Of Operations Dry Hole Costs\", for the fiscal year ended 2023-12-31?",
+    "value": 326000000.0,
+    "scale": 6,
+    "concept": "us-gaap:ResultsOfOperationsDryHoleCosts",
+    "ctx": "c-8",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      331000000.0,
+      309000000.0
+    ]
+  },
+  {
+    "id": 77,
+    "filing": "CVX",
+    "company": "CHEVRON CORP",
+    "question": "What was CHEVRON CORP's \"Income Loss From Continuing Operations Before Income Taxes Foreign\", for the fiscal year ended 2024-12-31?",
+    "value": 19450000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesForeign",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      21019000000.0,
+      28669000000.0
+    ]
+  },
+  {
+    "id": 78,
+    "filing": "DIS",
+    "company": "Walt Disney Co",
+    "question": "What was Walt Disney Co's \"Finite Lived Intangible Assets Accumulated Amortization\" for Other Intangible Assets, as of 2025-09-27?",
+    "value": 3156000000.0,
+    "scale": 6,
+    "concept": "us-gaap:FiniteLivedIntangibleAssetsAccumulatedAmortization",
+    "ctx": "c-586",
+    "period": "2025-09-27",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      2929000000.0
+    ]
+  },
+  {
+    "id": 79,
+    "filing": "DIS",
+    "company": "Walt Disney Co",
+    "question": "What was Walt Disney Co's \"Net Income Loss\", for the fiscal year ended 2025-09-27?",
+    "value": 12404000000.0,
+    "scale": 6,
+    "concept": "us-gaap:NetIncomeLoss",
+    "ctx": "c-1",
+    "period": "2025-09-27",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      4972000000.0,
+      2354000000.0
+    ]
+  },
+  {
+    "id": 80,
+    "filing": "DIS",
+    "company": "Walt Disney Co",
+    "question": "What was Walt Disney Co's \"Goodwill Impairment Loss\", for the fiscal year ended 2024-09-28?",
+    "value": 2622000000.0,
+    "scale": 6,
+    "concept": "us-gaap:GoodwillImpairmentLoss",
+    "ctx": "c-10",
+    "period": "2024-09-28",
+    "has_note": true,
+    "dims": 0,
+    "prior": true,
+    "others": []
+  },
+  {
+    "id": 81,
+    "filing": "DIS",
+    "company": "Walt Disney Co",
+    "question": "What was Walt Disney Co's \"Deferred Tax Assets Tax Deferred Expense Reserves And Accruals Accrued Liabilities\", as of 2024-09-28?",
+    "value": 1199000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DeferredTaxAssetsTaxDeferredExpenseReservesAndAccrualsAccruedLiabilities",
+    "ctx": "c-35",
+    "period": "2024-09-28",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      1011000000.0
+    ]
+  },
+  {
+    "id": 82,
+    "filing": "DIS",
+    "company": "Walt Disney Co",
+    "question": "What was Walt Disney Co's \"Contractual Obligation Due In Second Year\" for Other Programming, as of 2025-09-27?",
+    "value": 1645000000.0,
+    "scale": 6,
+    "concept": "us-gaap:ContractualObligationDueInSecondYear",
+    "ctx": "c-593",
+    "period": "2025-09-27",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": []
+  },
+  {
+    "id": 83,
+    "filing": "DIS",
+    "company": "Walt Disney Co",
+    "question": "What was Walt Disney Co's \"Film Monetized On Its Own Released Film Expected Amortization Year One\" for Monetized Individually, as of 2025-09-27?",
+    "value": 1060000000.0,
+    "scale": 6,
+    "concept": "us-gaap:FilmMonetizedOnItsOwnReleasedFilmExpectedAmortizationYearOne",
+    "ctx": "c-357",
+    "period": "2025-09-27",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": []
+  },
+  {
+    "id": 84,
+    "filing": "DUK",
+    "company": "Duke Energy CORP",
+    "question": "What was Duke Energy CORP's \"Public Utilities Inventory\" for Duke Energy Indiana, as of 2024-12-31?",
+    "value": 586000000.0,
+    "scale": 6,
+    "concept": "us-gaap:PublicUtilitiesInventory",
+    "ctx": "c-244",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      582000000.0,
+      582000000.0
+    ]
+  },
+  {
+    "id": 85,
+    "filing": "DUK",
+    "company": "Duke Energy CORP",
+    "question": "What was Duke Energy CORP's \"Proceeds From Sale Maturity And Collections Of Investments\" for Progress Energy, for the fiscal year ended 2024-12-31?",
+    "value": 2809000000.0,
+    "scale": 6,
+    "concept": "us-gaap:ProceedsFromSaleMaturityAndCollectionsOfInvestments",
+    "ctx": "c-3",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      1663000000.0,
+      1417000000.0
+    ]
+  },
+  {
+    "id": 86,
+    "filing": "DUK",
+    "company": "Duke Energy CORP",
+    "question": "What was Duke Energy CORP's \"Deferred Income Taxes And Other Tax Liabilities Noncurrent\" for Duke Energy Florida, as of 2024-12-31?",
+    "value": 3024000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DeferredIncomeTaxesAndOtherTaxLiabilitiesNoncurrent",
+    "ctx": "c-189",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      2733000000.0
+    ]
+  },
+  {
+    "id": 87,
+    "filing": "DUK",
+    "company": "Duke Energy CORP",
+    "question": "What was Duke Energy CORP's \"Asset Retirement Obligation Current\" for Progress Energy, as of 2024-12-31?",
+    "value": 231000000.0,
+    "scale": 6,
+    "concept": "us-gaap:AssetRetirementObligationCurrent",
+    "ctx": "c-121",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      245000000.0
+    ]
+  },
+  {
+    "id": 88,
+    "filing": "DUK",
+    "company": "Duke Energy CORP",
+    "question": "What was Duke Energy CORP's \"Income Loss From Continuing Operations Before Income Taxes Extraordinary Items Noncontrolling Interest\" for Duke Energy Progress, for the fiscal year ended 2022-12-31?",
+    "value": 1166000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+    "ctx": "c-171",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      1353000000.0,
+      1147000000.0
+    ]
+  },
+  {
+    "id": 89,
+    "filing": "DUK",
+    "company": "Duke Energy CORP",
+    "question": "What was Duke Energy CORP's \"Proceeds From Repayments Of Related Party Debt\" for Duke Energy Indiana, for the fiscal year ended 2024-12-31?",
+    "value": -246000000.0,
+    "scale": 6,
+    "concept": "us-gaap:ProceedsFromRepaymentsOfRelatedPartyDebt",
+    "ctx": "c-7",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      -178000000.0,
+      435000000.0
+    ]
+  },
+  {
+    "id": 90,
+    "filing": "EOG",
+    "company": "EOG RESOURCES INC",
+    "question": "What was EOG RESOURCES INC's \"Other Assets Current\", as of 2023-12-31?",
+    "value": 560000000.0,
+    "scale": 6,
+    "concept": "us-gaap:OtherAssetsCurrent",
+    "ctx": "c-26",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      503000000.0
+    ]
+  },
+  {
+    "id": 91,
+    "filing": "EOG",
+    "company": "EOG RESOURCES INC",
+    "question": "What was EOG RESOURCES INC's \"Revenue From Contract With Customer Including Assessed Tax\" for Oil And Condensate, for the fiscal year ended 2024-12-31?",
+    "value": 13921000000.0,
+    "scale": 6,
+    "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+    "ctx": "c-5",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      13748000000.0,
+      16367000000.0,
+      13748000000.0,
+      16367000000.0
+    ]
+  },
+  {
+    "id": 92,
+    "filing": "EOG",
+    "company": "EOG RESOURCES INC",
+    "question": "What was EOG RESOURCES INC's \"Deferred Federal Income Tax Expense Benefit\", for the fiscal year ended 2024-12-31?",
+    "value": 425000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DeferredFederalIncomeTaxExpenseBenefit",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      628000000.0,
+      -2000000.0
+    ]
+  },
+  {
+    "id": 93,
+    "filing": "EOG",
+    "company": "EOG RESOURCES INC",
+    "question": "What was EOG RESOURCES INC's \"Costs And Expenses\", for the fiscal year ended 2024-12-31?",
+    "value": 15616000000.0,
+    "scale": 6,
+    "concept": "us-gaap:CostsAndExpenses",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      14583000000.0,
+      15736000000.0
+    ]
+  },
+  {
+    "id": 94,
+    "filing": "EOG",
+    "company": "EOG RESOURCES INC",
+    "question": "What was EOG RESOURCES INC's \"Lessee Operating Lease Liability Payments Due After Year Five\", as of 2024-12-31?",
+    "value": 171000000.0,
+    "scale": 6,
+    "concept": "us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueAfterYearFive",
+    "ctx": "c-25",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": []
+  },
+  {
+    "id": 95,
+    "filing": "EOG",
+    "company": "EOG RESOURCES INC",
+    "question": "What was EOG RESOURCES INC's \"Operating Lease Cost\", for the fiscal year ended 2023-12-31?",
+    "value": 387000000.0,
+    "scale": 6,
+    "concept": "us-gaap:OperatingLeaseCost",
+    "ctx": "c-20",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      419000000.0,
+      282000000.0
+    ]
+  },
+  {
+    "id": 96,
+    "filing": "F",
+    "company": "FORD MOTOR CO",
+    "question": "What was FORD MOTOR CO's \"Valuation Allowances And Reserves Charged To Cost And Expense\", for the fiscal year ended 2024-12-31?",
+    "value": 201000000.0,
+    "scale": 6,
+    "concept": "us-gaap:ValuationAllowancesAndReservesChargedToCostAndExpense",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      -179000000.0,
+      531000000.0
+    ]
+  },
+  {
+    "id": 97,
+    "filing": "F",
+    "company": "FORD MOTOR CO",
+    "question": "What was FORD MOTOR CO's \"Net Income Loss\", for the fiscal year ended 2023-12-31?",
+    "value": 4347000000.0,
+    "scale": 6,
+    "concept": "us-gaap:NetIncomeLoss",
+    "ctx": "c-19",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      -1981000000.0,
+      5879000000.0
+    ]
+  },
+  {
+    "id": 98,
+    "filing": "F",
+    "company": "FORD MOTOR CO",
+    "question": "What was FORD MOTOR CO's \"Other Comprehensive Income Loss Cash Flow Hedge Gain Loss Before Reclassification And Tax\" for Parent Company, for the fiscal year ended 2024-12-31?",
+    "value": 803000000.0,
+    "scale": 6,
+    "concept": "us-gaap:OtherComprehensiveIncomeLossCashFlowHedgeGainLossBeforeReclassificationAndTax",
+    "ctx": "c-962",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      346000000.0,
+      -519000000.0
+    ]
+  },
+  {
+    "id": 99,
+    "filing": "F",
+    "company": "FORD MOTOR CO",
+    "question": "What was FORD MOTOR CO's \"Lessee Operating Lease Liability Payments Due Year Three\", as of 2024-12-31?",
+    "value": 436000000.0,
+    "scale": 6,
+    "concept": "us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueYearThree",
+    "ctx": "c-21",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": []
+  },
+  {
+    "id": 100,
+    "filing": "F",
+    "company": "FORD MOTOR CO",
+    "question": "What was FORD MOTOR CO's \"Income Loss From Continuing Operations Before Income Taxes Extraordinary Items Noncontrolling Interest\" for Equity Method Investment Nonconsolidated Investee Or Group Of Investees, for the fiscal year ended 2023-12-31?",
+    "value": 991000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+    "ctx": "c-386",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      -1806000000.0,
+      1315000000.0
+    ]
+  },
+  {
+    "id": 101,
+    "filing": "F",
+    "company": "FORD MOTOR CO",
+    "question": "What was FORD MOTOR CO's \"Operating Lease Liability Current\", as of 2024-12-31?",
+    "value": 558000000.0,
+    "scale": 6,
+    "concept": "us-gaap:OperatingLeaseLiabilityCurrent",
+    "ctx": "c-21",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      481000000.0,
+      481000000.0
+    ]
+  },
+  {
+    "id": 102,
+    "filing": "GE",
+    "company": "GENERAL ELECTRIC CO",
+    "question": "What was GENERAL ELECTRIC CO's \"Restructuring Settlement And Impairment Provisions\" for Employee Severance, for the fiscal year ended 2024-12-31?",
+    "value": 107000000.0,
+    "scale": 6,
+    "concept": "us-gaap:RestructuringSettlementAndImpairmentProvisions",
+    "ctx": "c-472",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      166000000.0,
+      162000000.0
+    ]
+  },
+  {
+    "id": 103,
+    "filing": "GE",
+    "company": "GENERAL ELECTRIC CO",
+    "question": "What was GENERAL ELECTRIC CO's \"Income Loss From Continuing Operations Before Income Taxes Domestic\", for the fiscal year ended 2022-12-31?",
+    "value": -249000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic",
+    "ctx": "c-17",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      4809000000.0,
+      7195000000.0
+    ]
+  },
+  {
+    "id": 104,
+    "filing": "GE",
+    "company": "GENERAL ELECTRIC CO",
+    "question": "What was GENERAL ELECTRIC CO's \"Supplier Finance Program Obligation Current\", as of 2023-12-31?",
+    "value": 1472000000.0,
+    "scale": 6,
+    "concept": "us-gaap:SupplierFinanceProgramObligationCurrent",
+    "ctx": "c-19",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      1259000000.0
+    ]
+  },
+  {
+    "id": 105,
+    "filing": "GE",
+    "company": "GENERAL ELECTRIC CO",
+    "question": "What was GENERAL ELECTRIC CO's \"Payments To Acquire Productive Assets\", for the fiscal year ended 2023-12-31?",
+    "value": 862000000.0,
+    "scale": 6,
+    "concept": "us-gaap:PaymentsToAcquireProductiveAssets",
+    "ctx": "c-16",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      1032000000.0,
+      662000000.0
+    ]
+  },
+  {
+    "id": 106,
+    "filing": "GE",
+    "company": "GENERAL ELECTRIC CO",
+    "question": "What was GENERAL ELECTRIC CO's \"Defined Benefit Plan Amortization Of Gains Losses\" for Principal Retiree Benefit Plans, for the fiscal year ended 2023-12-31?",
+    "value": 124000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DefinedBenefitPlanAmortizationOfGainsLosses",
+    "ctx": "c-244",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      82000000.0,
+      115000000.0
+    ]
+  },
+  {
+    "id": 107,
+    "filing": "GE",
+    "company": "GENERAL ELECTRIC CO",
+    "question": "What was GENERAL ELECTRIC CO's \"Goodwill Translation And Purchase Accounting Adjustments\", for the fiscal year ended 2024-12-31?",
+    "value": -159000000.0,
+    "scale": 6,
+    "concept": "us-gaap:GoodwillTranslationAndPurchaseAccountingAdjustments",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      113000000.0
+    ]
+  },
+  {
+    "id": 108,
+    "filing": "GM",
+    "company": "General Motors Co",
+    "question": "What was General Motors Co's \"Defined Benefit Pension Plan Liabilities Noncurrent\", as of 2023-12-31?",
+    "value": 6680000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DefinedBenefitPensionPlanLiabilitiesNoncurrent",
+    "ctx": "c-13",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      5779000000.0
+    ]
+  },
+  {
+    "id": 109,
+    "filing": "GM",
+    "company": "General Motors Co",
+    "question": "What was General Motors Co's \"Stockholders Equity Including Portion Attributable To Noncontrolling Interest\" for Noncontrolling Interest, as of 2021-12-31?",
+    "value": 6071000000.0,
+    "scale": 6,
+    "concept": "us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+    "ctx": "c-24",
+    "period": "2021-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      4135000000.0,
+      3903000000.0,
+      2518000000.0
+    ]
+  },
+  {
+    "id": 110,
+    "filing": "GM",
+    "company": "General Motors Co",
+    "question": "What was General Motors Co's \"Stock Repurchased During Period Value\" for Retained Earnings, for the fiscal year ended 2022-12-31?",
+    "value": 1347000000.0,
+    "scale": 6,
+    "concept": "us-gaap:StockRepurchasedDuringPeriodValue",
+    "ctx": "c-25",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      3426000000.0,
+      7307000000.0
+    ]
+  },
+  {
+    "id": 111,
+    "filing": "GM",
+    "company": "General Motors Co",
+    "question": "What was General Motors Co's \"Restructuring Charges\", for the fiscal year ended 2024-12-31?",
+    "value": 1790000000.0,
+    "scale": 6,
+    "concept": "us-gaap:RestructuringCharges",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      1831000000.0,
+      522000000.0
+    ]
+  },
+  {
+    "id": 112,
+    "filing": "GM",
+    "company": "General Motors Co",
+    "question": "What was General Motors Co's \"Defined Benefit Plan Contributions By Employer\" for Pension Plans Defined Benefit, for the fiscal year ended 2023-12-31?",
+    "value": 753000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DefinedBenefitPlanContributionsByEmployer",
+    "ctx": "c-410",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      1179000000.0,
+      403000000.0
+    ]
+  },
+  {
+    "id": 113,
+    "filing": "GM",
+    "company": "General Motors Co",
+    "question": "What was General Motors Co's \"Deferred Tax Liabilities Property Plant And Equipment\", as of 2024-12-31?",
+    "value": 5111000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DeferredTaxLiabilitiesPropertyPlantAndEquipment",
+    "ctx": "c-12",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      4233000000.0
+    ]
+  },
+  {
+    "id": 114,
+    "filing": "GS",
+    "company": "GOLDMAN SACHS GROUP INC",
+    "question": "What was GOLDMAN SACHS GROUP INC's \"Fair Value Measurement With Unobservable Inputs Reconciliation Recurring Basis Asset Value\" for Other Collateralized, as of 2024-12-31?",
+    "value": 135000000.0,
+    "scale": 6,
+    "concept": "us-gaap:FairValueMeasurementWithUnobservableInputsReconciliationRecurringBasisAssetValue",
+    "ctx": "c-681",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      136000000.0,
+      140000000.0,
+      136000000.0
+    ]
+  },
+  {
+    "id": 115,
+    "filing": "GS",
+    "company": "GOLDMAN SACHS GROUP INC",
+    "question": "What was GOLDMAN SACHS GROUP INC's \"Depreciation And Amortization\" for Global Banking And Markets, for the fiscal year ended 2023-12-31?",
+    "value": 1109000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DepreciationAndAmortization",
+    "ctx": "c-2051",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      1119000000.0,
+      1033000000.0
+    ]
+  },
+  {
+    "id": 116,
+    "filing": "GS",
+    "company": "GOLDMAN SACHS GROUP INC",
+    "question": "What was GOLDMAN SACHS GROUP INC's \"Deposits Fair Value Disclosure\" for Fair Value Inputs Level2, as of 2024-12-31?",
+    "value": 41810000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DepositsFairValueDisclosure",
+    "ctx": "c-72",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      26723000000.0
+    ]
+  },
+  {
+    "id": 117,
+    "filing": "GS",
+    "company": "GOLDMAN SACHS GROUP INC",
+    "question": "What was GOLDMAN SACHS GROUP INC's \"Net Income Loss\" for Americas, for the fiscal year ended 2023-12-31?",
+    "value": 4849000000.0,
+    "scale": 6,
+    "concept": "us-gaap:NetIncomeLoss",
+    "ctx": "c-2064",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      9354000000.0,
+      6067000000.0
+    ]
+  },
+  {
+    "id": 118,
+    "filing": "GS",
+    "company": "GOLDMAN SACHS GROUP INC",
+    "question": "What was GOLDMAN SACHS GROUP INC's \"Available For Sale Securities Debt Securities\" for Foreign Government Debt Securities, as of 2023-12-31?",
+    "value": 2410000000.0,
+    "scale": 6,
+    "concept": "us-gaap:AvailableForSaleSecuritiesDebtSecurities",
+    "ctx": "c-1100",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      4048000000.0
+    ]
+  },
+  {
+    "id": 119,
+    "filing": "GS",
+    "company": "GOLDMAN SACHS GROUP INC",
+    "question": "What was GOLDMAN SACHS GROUP INC's \"Assets Fair Value Disclosure\" for Fair Value Inputs Level1, as of 2023-12-31?",
+    "value": 332549000000.0,
+    "scale": 6,
+    "concept": "us-gaap:AssetsFairValueDisclosure",
+    "ctx": "c-71",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      436298000000.0
+    ]
+  },
+  {
+    "id": 120,
+    "filing": "HD",
+    "company": "HOME DEPOT, INC.",
+    "question": "What was HOME DEPOT, INC.'s \"Senior Notes\" for Senior Notes Due June152047, as of 2025-02-02?",
+    "value": 1145000000.0,
+    "scale": 6,
+    "concept": "us-gaap:SeniorNotes",
+    "ctx": "c-275",
+    "period": "2025-02-02",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      1145000000.0
+    ]
+  },
+  {
+    "id": 121,
+    "filing": "HD",
+    "company": "HOME DEPOT, INC.",
+    "question": "What was HOME DEPOT, INC.'s \"Finance Lease Liability Payments Due Year Five\", as of 2025-02-02?",
+    "value": 284000000.0,
+    "scale": 6,
+    "concept": "us-gaap:FinanceLeaseLiabilityPaymentsDueYearFive",
+    "ctx": "c-4",
+    "period": "2025-02-02",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": []
+  },
+  {
+    "id": 122,
+    "filing": "HD",
+    "company": "HOME DEPOT, INC.",
+    "question": "What was HOME DEPOT, INC.'s \"Selling General And Administrative Expense\" for Reportable Segment Aggregation Before Other Operating Segment, for the fiscal year ended 2024-01-28?",
+    "value": 26598000000.0,
+    "scale": 6,
+    "concept": "us-gaap:SellingGeneralAndAdministrativeExpense",
+    "ctx": "c-67",
+    "period": "2024-01-28",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      27822000000.0,
+      26284000000.0
+    ]
+  },
+  {
+    "id": 123,
+    "filing": "HD",
+    "company": "HOME DEPOT, INC.",
+    "question": "What was HOME DEPOT, INC.'s \"Stockholders Equity\" for Retained Earnings, as of 2022-01-30?",
+    "value": 67580000000.0,
+    "scale": 6,
+    "concept": "us-gaap:StockholdersEquity",
+    "ctx": "c-24",
+    "period": "2022-01-30",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      83656000000.0,
+      76896000000.0,
+      89533000000.0,
+      83656000000.0,
+      76896000000.0
+    ]
+  },
+  {
+    "id": 124,
+    "filing": "HD",
+    "company": "HOME DEPOT, INC.",
+    "question": "What was HOME DEPOT, INC.'s \"Increase Decrease In Accrued Income Taxes Payable\", for the fiscal year ended 2025-02-02?",
+    "value": 809000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncreaseDecreaseInAccruedIncomeTaxesPayable",
+    "ctx": "c-1",
+    "period": "2025-02-02",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      -25000000.0,
+      -107000000.0
+    ]
+  },
+  {
+    "id": 125,
+    "filing": "HD",
+    "company": "HOME DEPOT, INC.",
+    "question": "What was HOME DEPOT, INC.'s \"Income Loss From Continuing Operations Before Income Taxes Domestic\", for the fiscal year ended 2024-01-28?",
+    "value": 18681000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic",
+    "ctx": "c-6",
+    "period": "2024-01-28",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      18119000000.0,
+      20990000000.0
+    ]
+  },
+  {
+    "id": 126,
+    "filing": "HON",
+    "company": "HONEYWELL INTERNATIONAL INC",
+    "question": "What was HONEYWELL INTERNATIONAL INC's \"Investment Income Interest\" for Corporate Non Segment, for the fiscal year ended 2023-12-31?",
+    "value": 321000000.0,
+    "scale": 6,
+    "concept": "us-gaap:InvestmentIncomeInterest",
+    "ctx": "c-190",
+    "period": "2023-12-31",
+    "has_note": true,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      426000000.0,
+      138000000.0
+    ]
+  },
+  {
+    "id": 127,
+    "filing": "HON",
+    "company": "HONEYWELL INTERNATIONAL INC",
+    "question": "What was HONEYWELL INTERNATIONAL INC's \"Revenue From Contract With Customer Excluding Assessed Tax\", for the fiscal year ended 2024-12-31?",
+    "value": 38498000000.0,
+    "scale": 6,
+    "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      36662000000.0,
+      35466000000.0,
+      36662000000.0,
+      35466000000.0,
+      36662000000.0,
+      35466000000.0,
+      36662000000.0,
+      35466000000.0,
+      36662000000.0,
+      35466000000.0
+    ]
+  },
+  {
+    "id": 128,
+    "filing": "HON",
+    "company": "HONEYWELL INTERNATIONAL INC",
+    "question": "What was HONEYWELL INTERNATIONAL INC's \"Defined Benefit Plan Amounts Recognized In Balance Sheet\" for Other Postretirement Benefits, as of 2023-12-31?",
+    "value": -116000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DefinedBenefitPlanAmountsRecognizedInBalanceSheet",
+    "ctx": "c-637",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      -98000000.0
+    ]
+  },
+  {
+    "id": 129,
+    "filing": "HON",
+    "company": "HONEYWELL INTERNATIONAL INC",
+    "question": "What was HONEYWELL INTERNATIONAL INC's \"Other Noncash Income Expense\", for the fiscal year ended 2022-12-31?",
+    "value": 358000000.0,
+    "scale": 6,
+    "concept": "us-gaap:OtherNoncashIncomeExpense",
+    "ctx": "c-19",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      617000000.0,
+      837000000.0
+    ]
+  },
+  {
+    "id": 130,
+    "filing": "HON",
+    "company": "HONEYWELL INTERNATIONAL INC",
+    "question": "What was HONEYWELL INTERNATIONAL INC's \"Proceeds From Sale Maturity And Collections Of Investments\", for the fiscal year ended 2024-12-31?",
+    "value": 870000000.0,
+    "scale": 6,
+    "concept": "us-gaap:ProceedsFromSaleMaturityAndCollectionsOfInvestments",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      971000000.0,
+      1255000000.0
+    ]
+  },
+  {
+    "id": 131,
+    "filing": "HON",
+    "company": "HONEYWELL INTERNATIONAL INC",
+    "question": "What was HONEYWELL INTERNATIONAL INC's \"Noncurrent Assets\" for Other International, as of 2024-12-31?",
+    "value": 967000000.0,
+    "scale": 6,
+    "concept": "us-gaap:NoncurrentAssets",
+    "ctx": "c-923",
+    "period": "2024-12-31",
+    "has_note": true,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      998000000.0,
+      985000000.0
+    ]
+  },
+  {
+    "id": 132,
+    "filing": "IBM",
+    "company": "INTERNATIONAL BUSINESS MACHINES CORP",
+    "question": "What was INTERNATIONAL BUSINESS MACHINES CORP's \"Valuation Allowances And Reserves Balance\" for Revenue Based Provisions, as of 2023-12-31?",
+    "value": 480000000.0,
+    "scale": 6,
+    "concept": "us-gaap:ValuationAllowancesAndReservesBalance",
+    "ctx": "c-55",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      298000000.0,
+      424000000.0,
+      435000000.0,
+      424000000.0
+    ]
+  },
+  {
+    "id": 133,
+    "filing": "IBM",
+    "company": "INTERNATIONAL BUSINESS MACHINES CORP",
+    "question": "What was INTERNATIONAL BUSINESS MACHINES CORP's \"Valuation Allowances And Reserves Charged To Cost And Expense\" for Inventory Valuation Reserve, for the fiscal year ended 2024-12-31?",
+    "value": 122000000.0,
+    "scale": 6,
+    "concept": "us-gaap:ValuationAllowancesAndReservesChargedToCostAndExpense",
+    "ctx": "c-49",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      201000000.0,
+      162000000.0
+    ]
+  },
+  {
+    "id": 134,
+    "filing": "IBM",
+    "company": "INTERNATIONAL BUSINESS MACHINES CORP",
+    "question": "What was INTERNATIONAL BUSINESS MACHINES CORP's \"Valuation Allowances And Reserves Deductions\" for Revenue Based Provisions, for the fiscal year ended 2024-12-31?",
+    "value": 480000000.0,
+    "scale": 6,
+    "concept": "us-gaap:ValuationAllowancesAndReservesDeductions",
+    "ctx": "c-56",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      456000000.0,
+      629000000.0
+    ]
+  },
+  {
+    "id": 135,
+    "filing": "INTC",
+    "company": "INTEL CORP",
+    "question": "What was INTEL CORP's \"Debt Instrument Carrying Amount\" for Fixed Rate Senior Notes4.00Percent Due August2029, as of 2024-12-28?",
+    "value": 850000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DebtInstrumentCarryingAmount",
+    "ctx": "c-323",
+    "period": "2024-12-28",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      850000000.0
+    ]
+  },
+  {
+    "id": 136,
+    "filing": "INTC",
+    "company": "INTEL CORP",
+    "question": "What was INTEL CORP's \"Cash Cash Equivalents Restricted Cash And Restricted Cash Equivalents Period Increase Decrease Including Exchange Rate Effect\", for the fiscal year ended 2024-12-28?",
+    "value": 1170000000.0,
+    "scale": 6,
+    "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect",
+    "ctx": "c-1",
+    "period": "2024-12-28",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      -4065000000.0,
+      6317000000.0
+    ]
+  },
+  {
+    "id": 137,
+    "filing": "INTC",
+    "company": "INTEL CORP",
+    "question": "What was INTEL CORP's \"Employee Related Liabilities Current\", as of 2024-12-28?",
+    "value": 3343000000.0,
+    "scale": 6,
+    "concept": "us-gaap:EmployeeRelatedLiabilitiesCurrent",
+    "ctx": "c-7",
+    "period": "2024-12-28",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      3655000000.0
+    ]
+  },
+  {
+    "id": 138,
+    "filing": "INTC",
+    "company": "INTEL CORP",
+    "question": "What was INTEL CORP's \"Other Comprehensive Income Loss Net Of Tax\" for Accumulated Net Gain Loss From Cash Flow Hedges Including Portion Attributable To Noncontrolling Interest, for the fiscal year ended 2023-12-30?",
+    "value": 272000000.0,
+    "scale": 6,
+    "concept": "us-gaap:OtherComprehensiveIncomeLossNetOfTax",
+    "ctx": "c-489",
+    "period": "2023-12-30",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      -510000000.0,
+      -555000000.0
+    ]
+  },
+  {
+    "id": 139,
+    "filing": "INTC",
+    "company": "INTEL CORP",
+    "question": "What was INTEL CORP's \"Income Loss From Continuing Operations Before Income Taxes Domestic\", for the fiscal year ended 2024-12-28?",
+    "value": -13450000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic",
+    "ctx": "c-1",
+    "period": "2024-12-28",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      -4749000000.0,
+      -1161000000.0
+    ]
+  },
+  {
+    "id": 140,
+    "filing": "INTC",
+    "company": "INTEL CORP",
+    "question": "What was INTEL CORP's \"Operating Expenses\" for Corporate Non Segment, for the fiscal year ended 2023-12-30?",
+    "value": 3029000000.0,
+    "scale": 6,
+    "concept": "us-gaap:OperatingExpenses",
+    "ctx": "c-70",
+    "period": "2023-12-30",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      9299000000.0,
+      2758000000.0,
+      9299000000.0,
+      2758000000.0
+    ]
+  },
+  {
+    "id": 141,
+    "filing": "JNJ",
+    "company": "JOHNSON & JOHNSON",
+    "question": "What was JOHNSON & JOHNSON's \"Income Loss From Discontinued Operations Net Of Tax Attributable To Reporting Entity\", for the fiscal year ended 2023-01-01?",
+    "value": 1571000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncomeLossFromDiscontinuedOperationsNetOfTaxAttributableToReportingEntity",
+    "ctx": "c-13",
+    "period": "2023-01-01",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      21827000000.0
+    ]
+  },
+  {
+    "id": 142,
+    "filing": "JNJ",
+    "company": "JOHNSON & JOHNSON",
+    "question": "What was JOHNSON & JOHNSON's \"Inventory Net\", as of 2023-12-31?",
+    "value": 11181000000.0,
+    "scale": 6,
+    "concept": "us-gaap:InventoryNet",
+    "ctx": "c-11",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      12444000000.0,
+      12444000000.0
+    ]
+  },
+  {
+    "id": 143,
+    "filing": "JNJ",
+    "company": "JOHNSON & JOHNSON",
+    "question": "What was JOHNSON & JOHNSON's \"Income Loss From Continuing Operations Before Income Taxes Foreign\", for the fiscal year ended 2024-12-29?",
+    "value": 17145000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesForeign",
+    "ctx": "c-1",
+    "period": "2024-12-29",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      17095000000.0,
+      14753000000.0
+    ]
+  },
+  {
+    "id": 144,
+    "filing": "JNJ",
+    "company": "JOHNSON & JOHNSON",
+    "question": "What was JOHNSON & JOHNSON's \"Held To Maturity Securities Fair Value\" for Heldtomaturity Securities, as of 2024-12-29?",
+    "value": 17306000000.0,
+    "scale": 6,
+    "concept": "us-gaap:HeldToMaturitySecuritiesFairValue",
+    "ctx": "c-74",
+    "period": "2024-12-29",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      14053000000.0
+    ]
+  },
+  {
+    "id": 145,
+    "filing": "JNJ",
+    "company": "JOHNSON & JOHNSON",
+    "question": "What was JOHNSON & JOHNSON's \"Defined Benefit Pension Plan Current And Noncurrent Liabilities\", as of 2024-12-29?",
+    "value": 2968000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DefinedBenefitPensionPlanCurrentAndNoncurrentLiabilities",
+    "ctx": "c-10",
+    "period": "2024-12-29",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      3129000000.0
+    ]
+  },
+  {
+    "id": 146,
+    "filing": "JNJ",
+    "company": "JOHNSON & JOHNSON",
+    "question": "What was JOHNSON & JOHNSON's \"Pension And Other Postretirement Defined Benefit Plans Current Liabilities\", as of 2024-12-29?",
+    "value": 592000000.0,
+    "scale": 6,
+    "concept": "us-gaap:PensionAndOtherPostretirementDefinedBenefitPlansCurrentLiabilities",
+    "ctx": "c-10",
+    "period": "2024-12-29",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      538000000.0
+    ]
+  },
+  {
+    "id": 147,
+    "filing": "JPM",
+    "company": "JPMORGAN CHASE & CO",
+    "question": "What was JPMORGAN CHASE & CO's \"Debt Securities Available For Sale Continuous Unrealized Loss Position12Months Or Longer Accumulated Loss\", as of 2024-12-31?",
+    "value": 689000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DebtSecuritiesAvailableForSaleContinuousUnrealizedLossPosition12MonthsOrLongerAccumulatedLoss",
+    "ctx": "c-26",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      866000000.0
+    ]
+  },
+  {
+    "id": 148,
+    "filing": "JPM",
+    "company": "JPMORGAN CHASE & CO",
+    "question": "What was JPMORGAN CHASE & CO's \"Other Comprehensive Income Loss Net Of Tax Portion Attributable To Parent\" for Accumulated Net Unrealized Investment Gain Loss, for the fiscal year ended 2023-12-31?",
+    "value": 5381000000.0,
+    "scale": 6,
+    "concept": "us-gaap:OtherComprehensiveIncomeLossNetOfTaxPortionAttributableToParent",
+    "ctx": "c-1988",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      -11764000000.0,
+      -87000000.0,
+      -87000000.0,
+      -11764000000.0
+    ]
+  },
+  {
+    "id": 149,
+    "filing": "JPM",
+    "company": "JPMORGAN CHASE & CO",
+    "question": "What was JPMORGAN CHASE & CO's \"Assets\" for Total International, as of 2023-12-31?",
+    "value": 863926000000.0,
+    "scale": 6,
+    "concept": "us-gaap:Assets",
+    "ctx": "c-2125",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      922468000000.0,
+      918582000000.0
+    ]
+  },
+  {
+    "id": 150,
+    "filing": "JPM",
+    "company": "JPMORGAN CHASE & CO",
+    "question": "What was JPMORGAN CHASE & CO's \"Income Loss From Continuing Operations Before Income Taxes Extraordinary Items Noncontrolling Interest\" for Total International, for the fiscal year ended 2024-12-31?",
+    "value": 16573000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+    "ctx": "c-2114",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      14405000000.0,
+      11754000000.0
+    ]
+  },
+  {
+    "id": 151,
+    "filing": "JPM",
+    "company": "JPMORGAN CHASE & CO",
+    "question": "What was JPMORGAN CHASE & CO's \"Fair Value Measurement With Unobservable Inputs Reconciliation Recurring Basis Asset Settlements\" for Debt And Equity Instruments, for the fiscal year ended 2023-12-31?",
+    "value": 984000000.0,
+    "scale": 6,
+    "concept": "us-gaap:FairValueMeasurementWithUnobservableInputsReconciliationRecurringBasisAssetSettlements",
+    "ctx": "c-549",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      419000000.0,
+      654000000.0
+    ]
+  },
+  {
+    "id": 152,
+    "filing": "JPM",
+    "company": "JPMORGAN CHASE & CO",
+    "question": "What was JPMORGAN CHASE & CO's \"Fair Value Assets Measured On Recurring Basis Change In Unrealized Gain Loss\" for Debt And Equity Instruments, for the fiscal year ended 2022-12-31?",
+    "value": -992000000.0,
+    "scale": 6,
+    "concept": "us-gaap:FairValueAssetsMeasuredOnRecurringBasisChangeInUnrealizedGainLoss",
+    "ctx": "c-611",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      -124000000.0,
+      -302000000.0
+    ]
+  },
+  {
+    "id": 153,
+    "filing": "KO",
+    "company": "COCA COLA CO",
+    "question": "What was COCA COLA CO's \"Defined Benefit Plan Funded Status Of Plan\" for Other Postretirement Benefit Plans Defined Benefit, as of 2024-12-31?",
+    "value": -116000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DefinedBenefitPlanFundedStatusOfPlan",
+    "ctx": "c-371",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      -121000000.0
+    ]
+  },
+  {
+    "id": 154,
+    "filing": "KO",
+    "company": "COCA COLA CO",
+    "question": "What was COCA COLA CO's \"Repayments Of Debt And Capital Lease Obligations\", for the fiscal year ended 2023-12-31?",
+    "value": 5034000000.0,
+    "scale": 6,
+    "concept": "us-gaap:RepaymentsOfDebtAndCapitalLeaseObligations",
+    "ctx": "c-29",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      9533000000.0,
+      4930000000.0
+    ]
+  },
+  {
+    "id": 155,
+    "filing": "KO",
+    "company": "COCA COLA CO",
+    "question": "What was COCA COLA CO's \"Deferred Tax Liabilities Investment In Noncontrolled Affiliates\", as of 2023-12-31?",
+    "value": 1633000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DeferredTaxLiabilitiesInvestmentInNoncontrolledAffiliates",
+    "ctx": "c-31",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      1649000000.0
+    ]
+  },
+  {
+    "id": 156,
+    "filing": "KO",
+    "company": "COCA COLA CO",
+    "question": "What was COCA COLA CO's \"Stock Issued During Period Value Share Based Compensation\" for Treasury Stock Common, for the fiscal year ended 2024-12-31?",
+    "value": 321000000.0,
+    "scale": 6,
+    "concept": "us-gaap:StockIssuedDuringPeriodValueShareBasedCompensation",
+    "ctx": "c-65",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      255000000.0,
+      376000000.0
+    ]
+  },
+  {
+    "id": 157,
+    "filing": "KO",
+    "company": "COCA COLA CO",
+    "question": "What was COCA COLA CO's \"Accumulated Other Comprehensive Income Loss Defined Benefit Pension And Other Postretirement Plans Net Of Tax\" for Parent, as of 2024-12-31?",
+    "value": 1285000000.0,
+    "scale": 6,
+    "concept": "us-gaap:AccumulatedOtherComprehensiveIncomeLossDefinedBenefitPensionAndOtherPostretirementPlansNetOfTax",
+    "ctx": "c-69",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      1394000000.0
+    ]
+  },
+  {
+    "id": 158,
+    "filing": "KO",
+    "company": "COCA COLA CO",
+    "question": "What was COCA COLA CO's \"Defined Benefit Plan Plan Assets Benefits Paid\" for Pension Plans Defined Benefit, for the fiscal year ended 2024-12-31?",
+    "value": 410000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DefinedBenefitPlanPlanAssetsBenefitsPaid",
+    "ctx": "c-366",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      300000000.0
+    ]
+  },
+  {
+    "id": 159,
+    "filing": "LIN",
+    "company": "LINDE PLC",
+    "question": "What was LINDE PLC's \"Net Periodic Defined Benefits Expense Reversal Of Expense Excluding Service Cost Component\" for Pension Plans Defined Benefit, for the fiscal year ended 2023-12-31?",
+    "value": -164000000.0,
+    "scale": 6,
+    "concept": "us-gaap:NetPeriodicDefinedBenefitsExpenseReversalOfExpenseExcludingServiceCostComponent",
+    "ctx": "c-385",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      -190000000.0,
+      -237000000.0
+    ]
+  },
+  {
+    "id": 160,
+    "filing": "LIN",
+    "company": "LINDE PLC",
+    "question": "What was LINDE PLC's \"Long Term Debt\" for Euro Denominated3625Notes Due2025, as of 2023-12-31?",
+    "value": 551000000.0,
+    "scale": 6,
+    "concept": "us-gaap:LongTermDebt",
+    "ctx": "c-209",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      517000000.0
+    ]
+  },
+  {
+    "id": 161,
+    "filing": "LIN",
+    "company": "LINDE PLC",
+    "question": "What was LINDE PLC's \"Defined Benefit Plan Expected Return On Plan Assets\" for Pension Plans Defined Benefit, for the fiscal year ended 2023-12-31?",
+    "value": 523000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DefinedBenefitPlanExpectedReturnOnPlanAssets",
+    "ctx": "c-385",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      552000000.0,
+      518000000.0
+    ]
+  },
+  {
+    "id": 162,
+    "filing": "LIN",
+    "company": "LINDE PLC",
+    "question": "What was LINDE PLC's \"Stockholders Equity Including Portion Attributable To Noncontrolling Interest\" for Accumulated Other Comprehensive Income, as of 2023-12-31?",
+    "value": -5805000000.0,
+    "scale": 6,
+    "concept": "us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+    "ctx": "c-42",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      -5048000000.0,
+      -5782000000.0,
+      -6894000000.0
+    ]
+  },
+  {
+    "id": 163,
+    "filing": "LIN",
+    "company": "LINDE PLC",
+    "question": "What was LINDE PLC's \"Finite Lived Intangible Assets Accumulated Amortization\" for Customer Relationships, as of 2023-12-31?",
+    "value": 2270000000.0,
+    "scale": 6,
+    "concept": "us-gaap:FiniteLivedIntangibleAssetsAccumulatedAmortization",
+    "ctx": "c-181",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      2571000000.0,
+      1841000000.0
+    ]
+  },
+  {
+    "id": 164,
+    "filing": "LIN",
+    "company": "LINDE PLC",
+    "question": "What was LINDE PLC's \"Share Based Compensation Arrangement By Share Based Payment Award Options Outstanding Intrinsic Value\" for Employee Stock Option, as of 2024-12-31?",
+    "value": 1090000000.0,
+    "scale": 6,
+    "concept": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingIntrinsicValue",
+    "ctx": "c-358",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": []
+  },
+  {
+    "id": 165,
+    "filing": "LMT",
+    "company": "LOCKHEED MARTIN CORP",
+    "question": "What was LOCKHEED MARTIN CORP's \"Net Cash Provided By Used In Financing Activities\", for the fiscal year ended 2023-12-31?",
+    "value": -7331000000.0,
+    "scale": 6,
+    "concept": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+    "ctx": "c-10",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      -4139000000.0,
+      -7070000000.0
+    ]
+  },
+  {
+    "id": 166,
+    "filing": "LMT",
+    "company": "LOCKHEED MARTIN CORP",
+    "question": "What was LOCKHEED MARTIN CORP's \"Defined Benefit Plan Fair Value Of Plan Assets\" for Other Postretirement Benefit Plans Defined Benefit, as of 2023-12-31?",
+    "value": 1715000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DefinedBenefitPlanFairValueOfPlanAssets",
+    "ctx": "c-423",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      1656000000.0,
+      1678000000.0
+    ]
+  },
+  {
+    "id": 167,
+    "filing": "LMT",
+    "company": "LOCKHEED MARTIN CORP",
+    "question": "What was LOCKHEED MARTIN CORP's \"Increase Decrease In Pension And Postretirement Obligations\", for the fiscal year ended 2022-12-31?",
+    "value": -412000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncreaseDecreaseInPensionAndPostretirementObligations",
+    "ctx": "c-11",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      -992000000.0,
+      -378000000.0
+    ]
+  },
+  {
+    "id": 168,
+    "filing": "LMT",
+    "company": "LOCKHEED MARTIN CORP",
+    "question": "What was LOCKHEED MARTIN CORP's \"Defined Benefit Plan Actuarial Gain Loss\" for Other Postretirement Benefit Plans Defined Benefit, for the fiscal year ended 2024-12-31?",
+    "value": 158000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DefinedBenefitPlanActuarialGainLoss",
+    "ctx": "c-418",
+    "period": "2024-12-31",
+    "has_note": true,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      -27000000.0
+    ]
+  },
+  {
+    "id": 169,
+    "filing": "LMT",
+    "company": "LOCKHEED MARTIN CORP",
+    "question": "What was LOCKHEED MARTIN CORP's \"Contract With Customer Asset Net Current\", as of 2023-12-31?",
+    "value": 13183000000.0,
+    "scale": 6,
+    "concept": "us-gaap:ContractWithCustomerAssetNetCurrent",
+    "ctx": "c-13",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      12957000000.0,
+      12957000000.0
+    ]
+  },
+  {
+    "id": 170,
+    "filing": "LMT",
+    "company": "LOCKHEED MARTIN CORP",
+    "question": "What was LOCKHEED MARTIN CORP's \"Goodwill\" for Aeronautics, as of 2024-12-31?",
+    "value": 196000000.0,
+    "scale": 6,
+    "concept": "us-gaap:Goodwill",
+    "ctx": "c-327",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      196000000.0,
+      196000000.0
+    ]
+  },
+  {
+    "id": 171,
+    "filing": "MMM",
+    "company": "3M CO",
+    "question": "What was 3M CO's \"Allocated Share Based Compensation Expense Net Of Tax\", for the fiscal year ended 2023-12-31?",
+    "value": 200000000.0,
+    "scale": 6,
+    "concept": "us-gaap:AllocatedShareBasedCompensationExpenseNetOfTax",
+    "ctx": "c-9",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      237000000.0,
+      176000000.0
+    ]
+  },
+  {
+    "id": 172,
+    "filing": "MMM",
+    "company": "3M CO",
+    "question": "What was 3M CO's \"Segment Expenditure Addition To Long Lived Assets\" for Corporate Non Segment, for the fiscal year ended 2022-12-31?",
+    "value": 257000000.0,
+    "scale": 6,
+    "concept": "us-gaap:SegmentExpenditureAdditionToLongLivedAssets",
+    "ctx": "c-120",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      183000000.0,
+      275000000.0
+    ]
+  },
+  {
+    "id": 173,
+    "filing": "MMM",
+    "company": "3M CO",
+    "question": "What was 3M CO's \"Deferred Tax Assets Valuation Allowance\", as of 2023-12-31?",
+    "value": 689000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DeferredTaxAssetsValuationAllowance",
+    "ctx": "c-12",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      1061000000.0,
+      1061000000.0
+    ]
+  },
+  {
+    "id": 174,
+    "filing": "MMM",
+    "company": "3M CO",
+    "question": "What was 3M CO's \"Long Term Debt\" for Fixed Rate Medium Term Note Due2025, as of 2023-12-31?",
+    "value": 549000000.0,
+    "scale": 6,
+    "concept": "us-gaap:LongTermDebt",
+    "ctx": "c-328",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      550000000.0
+    ]
+  },
+  {
+    "id": 175,
+    "filing": "MMM",
+    "company": "3M CO",
+    "question": "What was 3M CO's \"Net Cash Provided By Used In Investing Activities\", for the fiscal year ended 2022-12-31?",
+    "value": -1046000000.0,
+    "scale": 6,
+    "concept": "us-gaap:NetCashProvidedByUsedInInvestingActivities",
+    "ctx": "c-10",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      -3206000000.0,
+      -1207000000.0
+    ]
+  },
+  {
+    "id": 176,
+    "filing": "MMM",
+    "company": "3M CO",
+    "question": "What was 3M CO's \"Liabilities And Stockholders Equity\", as of 2024-12-31?",
+    "value": 39868000000.0,
+    "scale": 6,
+    "concept": "us-gaap:LiabilitiesAndStockholdersEquity",
+    "ctx": "c-11",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      50580000000.0
+    ]
+  },
+  {
+    "id": 177,
+    "filing": "MRK",
+    "company": "Merck & Co., Inc.",
+    "question": "What was Merck & Co., Inc.'s \"Long Term Debt Noncurrent\" for A585Notes Due2039, as of 2023-12-31?",
+    "value": 271000000.0,
+    "scale": 6,
+    "concept": "us-gaap:LongTermDebtNoncurrent",
+    "ctx": "c-530",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      271000000.0
+    ]
+  },
+  {
+    "id": 178,
+    "filing": "MRK",
+    "company": "Merck & Co., Inc.",
+    "question": "What was Merck & Co., Inc.'s \"Finite Lived Intangible Assets Net\" for Developed Technology Rights, as of 2023-12-31?",
+    "value": 5878000000.0,
+    "scale": 6,
+    "concept": "us-gaap:FiniteLivedIntangibleAssetsNet",
+    "ctx": "c-441",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      10922000000.0
+    ]
+  },
+  {
+    "id": 179,
+    "filing": "MRK",
+    "company": "Merck & Co., Inc.",
+    "question": "What was Merck & Co., Inc.'s \"Property Plant And Equipment Net\", as of 2024-12-31?",
+    "value": 23779000000.0,
+    "scale": 6,
+    "concept": "us-gaap:PropertyPlantAndEquipmentNet",
+    "ctx": "c-14",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      23051000000.0,
+      23051000000.0,
+      21422000000.0
+    ]
+  },
+  {
+    "id": 180,
+    "filing": "MRK",
+    "company": "Merck & Co., Inc.",
+    "question": "What was Merck & Co., Inc.'s \"Depreciation\" for Corporate Non Segment, for the fiscal year ended 2024-12-31?",
+    "value": 1843000000.0,
+    "scale": 6,
+    "concept": "us-gaap:Depreciation",
+    "ctx": "c-1316",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      1625000000.0,
+      1642000000.0
+    ]
+  },
+  {
+    "id": 181,
+    "filing": "MRK",
+    "company": "Merck & Co., Inc.",
+    "question": "What was Merck & Co., Inc.'s \"Net Cash Provided By Used In Investing Activities\", for the fiscal year ended 2022-12-31?",
+    "value": -4960000000.0,
+    "scale": 6,
+    "concept": "us-gaap:NetCashProvidedByUsedInInvestingActivities",
+    "ctx": "c-13",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      -7734000000.0,
+      -14083000000.0
+    ]
+  },
+  {
+    "id": 182,
+    "filing": "MRK",
+    "company": "Merck & Co., Inc.",
+    "question": "What was Merck & Co., Inc.'s \"Marketable Securities Noncurrent\", as of 2023-12-31?",
+    "value": 252000000.0,
+    "scale": 6,
+    "concept": "us-gaap:MarketableSecuritiesNoncurrent",
+    "ctx": "c-15",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      463000000.0
+    ]
+  },
+  {
+    "id": 183,
+    "filing": "NEE",
+    "company": "NEXTERA ENERGY INC",
+    "question": "What was NEXTERA ENERGY INC's \"Other Comprehensive Income Loss Before Reclassifications Net Of Tax\", for the fiscal year ended 2022-12-31?",
+    "value": -260000000.0,
+    "scale": 6,
+    "concept": "us-gaap:OtherComprehensiveIncomeLossBeforeReclassificationsNetOfTax",
+    "ctx": "c-12",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      52000000.0,
+      31000000.0
+    ]
+  },
+  {
+    "id": 184,
+    "filing": "NEE",
+    "company": "NEXTERA ENERGY INC",
+    "question": "What was NEXTERA ENERGY INC's \"Temporary Equity Interest In Subsidiary Earnings\", for the fiscal year ended 2024-12-31?",
+    "value": -873000000.0,
+    "scale": 6,
+    "concept": "us-gaap:TemporaryEquityInterestInSubsidiaryEarnings",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      859000000.0,
+      125000000.0
+    ]
+  },
+  {
+    "id": 185,
+    "filing": "NEE",
+    "company": "NEXTERA ENERGY INC",
+    "question": "What was NEXTERA ENERGY INC's \"Regulatory Assets Current\", as of 2024-12-31?",
+    "value": 1417000000.0,
+    "scale": 6,
+    "concept": "us-gaap:RegulatoryAssetsCurrent",
+    "ctx": "c-13",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      1460000000.0,
+      1460000000.0
+    ]
+  },
+  {
+    "id": 186,
+    "filing": "NEE",
+    "company": "NEXTERA ENERGY INC",
+    "question": "What was NEXTERA ENERGY INC's \"Income Loss From Continuing Operations Before Income Taxes Extraordinary Items Noncontrolling Interest\" for Florida Power Light Company, for the fiscal year ended 2024-12-31?",
+    "value": 5513000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+    "ctx": "c-2",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      5675000000.0,
+      4648000000.0
+    ]
+  },
+  {
+    "id": 187,
+    "filing": "NEE",
+    "company": "NEXTERA ENERGY INC",
+    "question": "What was NEXTERA ENERGY INC's \"Deferred Tax Assets Regulatory Assets And Liabilities\", as of 2023-12-31?",
+    "value": 1237000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DeferredTaxAssetsRegulatoryAssetsAndLiabilities",
+    "ctx": "c-14",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      1153000000.0
+    ]
+  },
+  {
+    "id": 188,
+    "filing": "NEE",
+    "company": "NEXTERA ENERGY INC",
+    "question": "What was NEXTERA ENERGY INC's \"Current State And Local Tax Expense Benefit\", for the fiscal year ended 2024-12-31?",
+    "value": 126000000.0,
+    "scale": 6,
+    "concept": "us-gaap:CurrentStateAndLocalTaxExpenseBenefit",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      161000000.0,
+      41000000.0
+    ]
+  },
+  {
+    "id": 189,
+    "filing": "NEM",
+    "company": "NEWMONT Corp /DE/",
+    "question": "What was NEWMONT Corp /DE/'s \"Gain Loss On Disposition Of Assets1\", for the fiscal year ended 2023-12-31?",
+    "value": -197000000.0,
+    "scale": 6,
+    "concept": "us-gaap:GainLossOnDispositionOfAssets1",
+    "ctx": "c-5",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      35000000.0,
+      35000000.0
+    ]
+  },
+  {
+    "id": 190,
+    "filing": "NEM",
+    "company": "NEWMONT Corp /DE/",
+    "question": "What was NEWMONT Corp /DE/'s \"Goodwill\" for Cadia, as of 2023-12-31?",
+    "value": 565000000.0,
+    "scale": 6,
+    "concept": "us-gaap:Goodwill",
+    "ctx": "c-895",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      249000000.0
+    ]
+  },
+  {
+    "id": 191,
+    "filing": "NEM",
+    "company": "NEWMONT Corp /DE/",
+    "question": "What was NEWMONT Corp /DE/'s \"Deferred Tax Assets Tax Deferred Expense Reserves And Accruals Asset Retirement Obligations\", as of 2023-12-31?",
+    "value": 2362000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DeferredTaxAssetsTaxDeferredExpenseReservesAndAccrualsAssetRetirementObligations",
+    "ctx": "c-8",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      2077000000.0
+    ]
+  },
+  {
+    "id": 192,
+    "filing": "NEM",
+    "company": "NEWMONT Corp /DE/",
+    "question": "What was NEWMONT Corp /DE/'s \"Depreciation Depletion And Amortization\", for the fiscal year ended 2023-12-31?",
+    "value": 2108000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DepreciationDepletionAndAmortization",
+    "ctx": "c-5",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      2576000000.0,
+      2185000000.0,
+      2576000000.0,
+      2185000000.0,
+      2576000000.0,
+      2185000000.0
+    ]
+  },
+  {
+    "id": 193,
+    "filing": "NEM",
+    "company": "NEWMONT Corp /DE/",
+    "question": "What was NEWMONT Corp /DE/'s \"Interest Income Expense Nonoperating Net\", for the fiscal year ended 2023-12-31?",
+    "value": -243000000.0,
+    "scale": 6,
+    "concept": "us-gaap:InterestIncomeExpenseNonoperatingNet",
+    "ctx": "c-5",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      -375000000.0,
+      -227000000.0
+    ]
+  },
+  {
+    "id": 194,
+    "filing": "NEM",
+    "company": "NEWMONT Corp /DE/",
+    "question": "What was NEWMONT Corp /DE/'s \"Income Loss From Continuing Operations Before Income Taxes Domestic\", for the fiscal year ended 2023-12-31?",
+    "value": 111000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic",
+    "ctx": "c-5",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      536000000.0,
+      -566000000.0
+    ]
+  },
+  {
+    "id": 195,
+    "filing": "NFLX",
+    "company": "NETFLIX INC",
+    "question": "What was NETFLIX INC's \"Cash Cash Equivalents Restricted Cash And Restricted Cash Equivalents\", as of 2021-12-31?",
+    "value": 6055111000.0,
+    "scale": 3,
+    "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+    "ctx": "c-25",
+    "period": "2021-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      7118515000.0,
+      5170582000.0,
+      7807337000.0,
+      7118515000.0,
+      5170582000.0
+    ]
+  },
+  {
+    "id": 196,
+    "filing": "NFLX",
+    "company": "NETFLIX INC",
+    "question": "What was NETFLIX INC's \"Net Income Loss\" for Retained Earnings, for the fiscal year ended 2022-12-31?",
+    "value": 4491924000.0,
+    "scale": 3,
+    "concept": "us-gaap:NetIncomeLoss",
+    "ctx": "c-30",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      5407990000.0,
+      8711631000.0
+    ]
+  },
+  {
+    "id": 197,
+    "filing": "NFLX",
+    "company": "NETFLIX INC",
+    "question": "What was NETFLIX INC's \"Increase Decrease In Other Noncurrent Assets And Liabilities Net\", for the fiscal year ended 2022-12-31?",
+    "value": 217553000.0,
+    "scale": 3,
+    "concept": "us-gaap:IncreaseDecreaseInOtherNoncurrentAssetsAndLiabilitiesNet",
+    "ctx": "c-22",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      446351000.0,
+      310920000.0
+    ]
+  },
+  {
+    "id": 198,
+    "filing": "NFLX",
+    "company": "NETFLIX INC",
+    "question": "What was NETFLIX INC's \"Purchase Obligation\", as of 2023-12-31?",
+    "value": 21713349000.0,
+    "scale": 3,
+    "concept": "us-gaap:PurchaseObligation",
+    "ctx": "c-23",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      23200000000.0,
+      23248931000.0
+    ]
+  },
+  {
+    "id": 199,
+    "filing": "NFLX",
+    "company": "NETFLIX INC",
+    "question": "What was NETFLIX INC's \"Adjustments To Additional Paid In Capital Sharebased Compensation Requisite Service Period Recognition Value\", for the fiscal year ended 2024-12-31?",
+    "value": 272588000.0,
+    "scale": 3,
+    "concept": "us-gaap:AdjustmentsToAdditionalPaidInCapitalSharebasedCompensationRequisiteServicePeriodRecognitionValue",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      575452000.0,
+      339368000.0
+    ]
+  },
+  {
+    "id": 200,
+    "filing": "NFLX",
+    "company": "NETFLIX INC",
+    "question": "What was NETFLIX INC's \"Long Term Debt Noncurrent\", as of 2023-12-31?",
+    "value": 14143417000.0,
+    "scale": 3,
+    "concept": "us-gaap:LongTermDebtNoncurrent",
+    "ctx": "c-23",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      13798351000.0
+    ]
+  },
+  {
+    "id": 201,
+    "filing": "NKE",
+    "company": "NIKE, Inc.",
+    "question": "What was NIKE, Inc.'s \"Lessee Operating Lease Liability Payments Due Year Four\", as of 2025-05-31?",
+    "value": 437000000.0,
+    "scale": 6,
+    "concept": "us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueYearFour",
+    "ctx": "c-9",
+    "period": "2025-05-31",
+    "has_note": true,
+    "dims": 0,
+    "prior": false,
+    "others": []
+  },
+  {
+    "id": 202,
+    "filing": "NKE",
+    "company": "NIKE, Inc.",
+    "question": "What was NIKE, Inc.'s \"Accounts Receivable Net Current\", as of 2025-05-31?",
+    "value": 4717000000.0,
+    "scale": 6,
+    "concept": "us-gaap:AccountsReceivableNetCurrent",
+    "ctx": "c-9",
+    "period": "2025-05-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      4427000000.0
+    ]
+  },
+  {
+    "id": 203,
+    "filing": "NKE",
+    "company": "NIKE, Inc.",
+    "question": "What was NIKE, Inc.'s \"Depreciation Depletion And Amortization\", for the fiscal year ended 2023-05-31?",
+    "value": 703000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DepreciationDepletionAndAmortization",
+    "ctx": "c-8",
+    "period": "2023-05-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      775000000.0,
+      796000000.0,
+      775000000.0,
+      796000000.0
+    ]
+  },
+  {
+    "id": 204,
+    "filing": "NKE",
+    "company": "NIKE, Inc.",
+    "question": "What was NIKE, Inc.'s \"Long Term Debt Noncurrent\", as of 2024-05-31?",
+    "value": 7903000000.0,
+    "scale": 6,
+    "concept": "us-gaap:LongTermDebtNoncurrent",
+    "ctx": "c-10",
+    "period": "2024-05-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      7961000000.0,
+      7961000000.0
+    ]
+  },
+  {
+    "id": 205,
+    "filing": "NKE",
+    "company": "NIKE, Inc.",
+    "question": "What was NIKE, Inc.'s \"Stock Repurchased And Retired During Period Value\" for Retained Earnings, for the fiscal year ended 2025-05-31?",
+    "value": 2613000000.0,
+    "scale": 6,
+    "concept": "us-gaap:StockRepurchasedAndRetiredDuringPeriodValue",
+    "ctx": "c-44",
+    "period": "2025-05-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      5131000000.0,
+      3907000000.0
+    ]
+  },
+  {
+    "id": 206,
+    "filing": "NKE",
+    "company": "NIKE, Inc.",
+    "question": "What was NIKE, Inc.'s \"Revenue From Contract With Customer Excluding Assessed Tax\", for the fiscal year ended 2024-05-31?",
+    "value": 51362000000.0,
+    "scale": 6,
+    "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "ctx": "c-7",
+    "period": "2024-05-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      46309000000.0,
+      51217000000.0,
+      46309000000.0,
+      46309000000.0,
+      51217000000.0,
+      51217000000.0,
+      46309000000.0,
+      51217000000.0
+    ]
+  },
+  {
+    "id": 207,
+    "filing": "NVDA",
+    "company": "NVIDIA CORP",
+    "question": "What was NVIDIA CORP's \"Right Of Use Asset Obtained In Exchange For Operating Lease Liability\", for the fiscal year ended 2023-01-29?",
+    "value": 358000000.0,
+    "scale": 6,
+    "concept": "us-gaap:RightOfUseAssetObtainedInExchangeForOperatingLeaseLiability",
+    "ctx": "c-12",
+    "period": "2023-01-29",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      877000000.0,
+      531000000.0
+    ]
+  },
+  {
+    "id": 208,
+    "filing": "NVDA",
+    "company": "NVIDIA CORP",
+    "question": "What was NVIDIA CORP's \"Operating Income Loss\" for Corporate Non Segment, for the fiscal year ended 2024-01-28?",
+    "value": -4890000000.0,
+    "scale": 6,
+    "concept": "us-gaap:OperatingIncomeLoss",
+    "ctx": "c-206",
+    "period": "2024-01-28",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      -6507000000.0,
+      -5411000000.0,
+      -6507000000.0,
+      -5411000000.0
+    ]
+  },
+  {
+    "id": 209,
+    "filing": "NVDA",
+    "company": "NVIDIA CORP",
+    "question": "What was NVIDIA CORP's \"Revenues\" for Automotive, for the fiscal year ended 2023-01-29?",
+    "value": 903000000.0,
+    "scale": 6,
+    "concept": "us-gaap:Revenues",
+    "ctx": "c-257",
+    "period": "2023-01-29",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      1694000000.0,
+      1091000000.0
+    ]
+  },
+  {
+    "id": 210,
+    "filing": "NVDA",
+    "company": "NVIDIA CORP",
+    "question": "What was NVIDIA CORP's \"Allocated Share Based Compensation Expense\", for the fiscal year ended 2024-01-28?",
+    "value": 3549000000.0,
+    "scale": 6,
+    "concept": "us-gaap:AllocatedShareBasedCompensationExpense",
+    "ctx": "c-11",
+    "period": "2024-01-28",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      4737000000.0,
+      2710000000.0
+    ]
+  },
+  {
+    "id": 211,
+    "filing": "NVDA",
+    "company": "NVIDIA CORP",
+    "question": "What was NVIDIA CORP's \"Nonoperating Income Expense\", for the fiscal year ended 2024-01-28?",
+    "value": 846000000.0,
+    "scale": 6,
+    "concept": "us-gaap:NonoperatingIncomeExpense",
+    "ctx": "c-11",
+    "period": "2024-01-28",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      2573000000.0,
+      -43000000.0
+    ]
+  },
+  {
+    "id": 212,
+    "filing": "NVDA",
+    "company": "NVIDIA CORP",
+    "question": "What was NVIDIA CORP's \"Debt Securities Available For Sale Unrealized Loss Position\" for Corporate Debt Securities, as of 2024-01-28?",
+    "value": 1924000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DebtSecuritiesAvailableForSaleUnrealizedLossPosition",
+    "ctx": "c-99",
+    "period": "2024-01-28",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      5306000000.0
+    ]
+  },
+  {
+    "id": 213,
+    "filing": "PEP",
+    "company": "PEPSICO INC",
+    "question": "What was PEPSICO INC's \"Interest Paid Net\", for the fiscal year ended 2023-12-30?",
+    "value": 1401000000.0,
+    "scale": 6,
+    "concept": "us-gaap:InterestPaidNet",
+    "ctx": "c-16",
+    "period": "2023-12-30",
+    "has_note": true,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      1585000000.0,
+      1043000000.0
+    ]
+  },
+  {
+    "id": 214,
+    "filing": "PEP",
+    "company": "PEPSICO INC",
+    "question": "What was PEPSICO INC's \"Proceeds From Sale And Maturity Of Available For Sale Securities\", for the fiscal year ended 2023-12-30?",
+    "value": 556000000.0,
+    "scale": 6,
+    "concept": "us-gaap:ProceedsFromSaleAndMaturityOfAvailableForSaleSecurities",
+    "ctx": "c-16",
+    "period": "2023-12-30",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      150000000.0
+    ]
+  },
+  {
+    "id": 215,
+    "filing": "PEP",
+    "company": "PEPSICO INC",
+    "question": "What was PEPSICO INC's \"Unrecognized Tax Benefits\", as of 2023-12-30?",
+    "value": 2093000000.0,
+    "scale": 6,
+    "concept": "us-gaap:UnrecognizedTaxBenefits",
+    "ctx": "c-18",
+    "period": "2023-12-30",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      1867000000.0,
+      2284000000.0
+    ]
+  },
+  {
+    "id": 216,
+    "filing": "PEP",
+    "company": "PEPSICO INC",
+    "question": "What was PEPSICO INC's \"Long Term Debt\", as of 2023-12-30?",
+    "value": 41519000000.0,
+    "scale": 6,
+    "concept": "us-gaap:LongTermDebt",
+    "ctx": "c-18",
+    "period": "2023-12-30",
+    "has_note": true,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      41228000000.0
+    ]
+  },
+  {
+    "id": 217,
+    "filing": "PEP",
+    "company": "PEPSICO INC",
+    "question": "What was PEPSICO INC's \"Defined Benefit Plan Foreign Currency Exchange Rate Changes Benefit Obligation\" for Foreign Plan, for the fiscal year ended 2024-12-28?",
+    "value": -168000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DefinedBenefitPlanForeignCurrencyExchangeRateChangesBenefitObligation",
+    "ctx": "c-385",
+    "period": "2024-12-28",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      145000000.0
+    ]
+  },
+  {
+    "id": 218,
+    "filing": "PEP",
+    "company": "PEPSICO INC",
+    "question": "What was PEPSICO INC's \"Accumulated Other Comprehensive Income Loss Foreign Currency Translation Adjustment Net Of Tax\", as of 2021-12-25?",
+    "value": -12309000000.0,
+    "scale": 6,
+    "concept": "us-gaap:AccumulatedOtherComprehensiveIncomeLossForeignCurrencyTranslationAdjustmentNetOfTax",
+    "ctx": "c-20",
+    "period": "2021-12-25",
+    "has_note": true,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      -12948000000.0,
+      -13255000000.0,
+      -15217000000.0
+    ]
+  },
+  {
+    "id": 219,
+    "filing": "PFE",
+    "company": "PFIZER INC",
+    "question": "What was PFIZER INC's \"Liabilities Noncurrent\" for Viiv Healthcare Limited, as of 2024-12-31?",
+    "value": 6205000000.0,
+    "scale": 6,
+    "concept": "us-gaap:LiabilitiesNoncurrent",
+    "ctx": "c-161",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      5998000000.0
+    ]
+  },
+  {
+    "id": 220,
+    "filing": "PFE",
+    "company": "PFIZER INC",
+    "question": "What was PFIZER INC's \"Investment Income Interest\", for the fiscal year ended 2022-12-31?",
+    "value": 251000000.0,
+    "scale": 6,
+    "concept": "us-gaap:InvestmentIncomeInterest",
+    "ctx": "c-10",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      545000000.0,
+      1624000000.0
+    ]
+  },
+  {
+    "id": 221,
+    "filing": "PFE",
+    "company": "PFIZER INC",
+    "question": "What was PFIZER INC's \"Other Comprehensive Income Loss Before Tax\", for the fiscal year ended 2022-12-31?",
+    "value": -2609000000.0,
+    "scale": 6,
+    "concept": "us-gaap:OtherComprehensiveIncomeLossBeforeTax",
+    "ctx": "c-10",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      347000000.0,
+      246000000.0
+    ]
+  },
+  {
+    "id": 222,
+    "filing": "PFE",
+    "company": "PFIZER INC",
+    "question": "What was PFIZER INC's \"Revenue From Collaborative Arrangement Excluding Revenue From Contract With Customer\" for Total Alliance Biopharmaceuticals, for the fiscal year ended 2024-12-31?",
+    "value": 8388000000.0,
+    "scale": 6,
+    "concept": "us-gaap:RevenueFromCollaborativeArrangementExcludingRevenueFromContractWithCustomer",
+    "ctx": "c-1023",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      7582000000.0,
+      8537000000.0
+    ]
+  },
+  {
+    "id": 223,
+    "filing": "PFE",
+    "company": "PFIZER INC",
+    "question": "What was PFIZER INC's \"Assets Noncurrent\" for Haleon, as of 2023-09-30?",
+    "value": 36954000000.0,
+    "scale": 6,
+    "concept": "us-gaap:AssetsNoncurrent",
+    "ctx": "c-143",
+    "period": "2023-09-30",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      37572000000.0
+    ]
+  },
+  {
+    "id": 224,
+    "filing": "PFE",
+    "company": "PFIZER INC",
+    "question": "What was PFIZER INC's \"Right Of Use Asset Obtained In Exchange For Operating Lease Liability\", for the fiscal year ended 2022-12-31?",
+    "value": 752000000.0,
+    "scale": 6,
+    "concept": "us-gaap:RightOfUseAssetObtainedInExchangeForOperatingLeaseLiability",
+    "ctx": "c-10",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      283000000.0,
+      614000000.0
+    ]
+  },
+  {
+    "id": 225,
+    "filing": "PG",
+    "company": "PROCTER & GAMBLE Co",
+    "question": "What was PROCTER & GAMBLE Co's \"Segment Reporting Other Item Amount\" for Corporate Non Segment, for the fiscal year ended 2025-06-30?",
+    "value": -294000000.0,
+    "scale": 6,
+    "concept": "us-gaap:SegmentReportingOtherItemAmount",
+    "ctx": "c-150",
+    "period": "2025-06-30",
+    "has_note": true,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      -1156000000.0,
+      141000000.0
+    ]
+  },
+  {
+    "id": 226,
+    "filing": "PG",
+    "company": "PROCTER & GAMBLE Co",
+    "question": "What was PROCTER & GAMBLE Co's \"Payments For Repurchase Of Common Stock\", for the fiscal year ended 2023-06-30?",
+    "value": 7353000000.0,
+    "scale": 6,
+    "concept": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+    "ctx": "c-21",
+    "period": "2023-06-30",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      6500000000.0,
+      5006000000.0
+    ]
+  },
+  {
+    "id": 227,
+    "filing": "PG",
+    "company": "PROCTER & GAMBLE Co",
+    "question": "What was PROCTER & GAMBLE Co's \"Accumulated Other Comprehensive Income Loss Net Of Tax\", as of 2024-06-30?",
+    "value": -11900000000.0,
+    "scale": 6,
+    "concept": "us-gaap:AccumulatedOtherComprehensiveIncomeLossNetOfTax",
+    "ctx": "c-23",
+    "period": "2024-06-30",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      -12143000000.0
+    ]
+  },
+  {
+    "id": 228,
+    "filing": "PG",
+    "company": "PROCTER & GAMBLE Co",
+    "question": "What was PROCTER & GAMBLE Co's \"Defined Benefit Plan Net Periodic Benefit Cost\" for Pension Plans Defined Benefit, for the fiscal year ended 2025-06-30?",
+    "value": 126000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DefinedBenefitPlanNetPeriodicBenefitCost",
+    "ctx": "c-259",
+    "period": "2025-06-30",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      203000000.0,
+      176000000.0
+    ]
+  },
+  {
+    "id": 229,
+    "filing": "PG",
+    "company": "PROCTER & GAMBLE Co",
+    "question": "What was PROCTER & GAMBLE Co's \"Defined Benefit Plan Expected Return On Plan Assets\" for Other Postretirement Benefit Plans Defined Benefit, for the fiscal year ended 2023-06-30?",
+    "value": 611000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DefinedBenefitPlanExpectedReturnOnPlanAssets",
+    "ctx": "c-266",
+    "period": "2023-06-30",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      745000000.0,
+      687000000.0
+    ]
+  },
+  {
+    "id": 230,
+    "filing": "PG",
+    "company": "PROCTER & GAMBLE Co",
+    "question": "What was PROCTER & GAMBLE Co's \"Operating Lease Cost\", for the fiscal year ended 2025-06-30?",
+    "value": 276000000.0,
+    "scale": 6,
+    "concept": "us-gaap:OperatingLeaseCost",
+    "ctx": "c-1",
+    "period": "2025-06-30",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      252000000.0,
+      229000000.0
+    ]
+  },
+  {
+    "id": 231,
+    "filing": "PGR",
+    "company": "PROGRESSIVE CORP/OH/",
+    "question": "What was PROGRESSIVE CORP/OH/'s \"Accounts Payable And Accrued Liabilities Current And Noncurrent\" for Parent Company, as of 2023-12-31?",
+    "value": 660000000.0,
+    "scale": 6,
+    "concept": "us-gaap:AccountsPayableAndAccruedLiabilitiesCurrentAndNoncurrent",
+    "ctx": "c-26",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      387000000.0
+    ]
+  },
+  {
+    "id": 232,
+    "filing": "PGR",
+    "company": "PROGRESSIVE CORP/OH/",
+    "question": "What was PROGRESSIVE CORP/OH/'s \"Supplementary Insurance Information Other Operating Expense\" for Personal Lines Segment, for the fiscal year ended 2024-12-31?",
+    "value": 8341000000.0,
+    "scale": 6,
+    "concept": "us-gaap:SupplementaryInsuranceInformationOtherOperatingExpense",
+    "ctx": "c-37",
+    "period": "2024-12-31",
+    "has_note": true,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      5211000000.0,
+      4904000000.0
+    ]
+  },
+  {
+    "id": 233,
+    "filing": "PGR",
+    "company": "PROGRESSIVE CORP/OH/",
+    "question": "What was PROGRESSIVE CORP/OH/'s \"Supplementary Insurance Information Liability For Future Policy Benefits Losses Claims And Loss Expense Reserves\", as of 2023-12-31?",
+    "value": 34389000000.0,
+    "scale": 6,
+    "concept": "us-gaap:SupplementaryInsuranceInformationLiabilityForFuturePolicyBenefitsLossesClaimsAndLossExpenseReserves",
+    "ctx": "c-43",
+    "period": "2023-12-31",
+    "has_note": true,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      39057000000.0,
+      30359000000.0
+    ]
+  },
+  {
+    "id": 234,
+    "filing": "PGR",
+    "company": "PROGRESSIVE CORP/OH/",
+    "question": "What was PROGRESSIVE CORP/OH/'s \"Supplementary Insurance Information Amortization Of Deferred Policy Acquisition Costs\", for the fiscal year ended 2023-12-31?",
+    "value": 4665000000.0,
+    "scale": 6,
+    "concept": "us-gaap:SupplementaryInsuranceInformationAmortizationOfDeferredPolicyAcquisitionCosts",
+    "ctx": "c-44",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      5383000000.0,
+      3917000000.0
+    ]
+  },
+  {
+    "id": 235,
+    "filing": "PGR",
+    "company": "PROGRESSIVE CORP/OH/",
+    "question": "What was PROGRESSIVE CORP/OH/'s \"Supplementary Insurance Information Benefits Claims Losses And Settlement Expense\" for Personal Lines Segment, for the fiscal year ended 2024-12-31?",
+    "value": 41443000000.0,
+    "scale": 6,
+    "concept": "us-gaap:SupplementaryInsuranceInformationBenefitsClaimsLossesAndSettlementExpense",
+    "ctx": "c-37",
+    "period": "2024-12-31",
+    "has_note": true,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      37749000000.0,
+      31572000000.0
+    ]
+  },
+  {
+    "id": 236,
+    "filing": "PGR",
+    "company": "PROGRESSIVE CORP/OH/",
+    "question": "What was PROGRESSIVE CORP/OH/'s \"Preferred Stock Value Outstanding\" for Parent Company, as of 2023-12-31?",
+    "value": 494000000.0,
+    "scale": 6,
+    "concept": "us-gaap:PreferredStockValueOutstanding",
+    "ctx": "c-26",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      0.0
+    ]
+  },
+  {
+    "id": 237,
+    "filing": "SO",
+    "company": "SOUTHERN CO",
+    "question": "What was SOUTHERN CO's \"Comprehensive Income Net Of Tax\" for Georgia Power, for the fiscal year ended 2022-12-31?",
+    "value": 1841000000.0,
+    "scale": 6,
+    "concept": "us-gaap:ComprehensiveIncomeNetOfTax",
+    "ctx": "c-158",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      2565000000.0,
+      2083000000.0
+    ]
+  },
+  {
+    "id": 238,
+    "filing": "SO",
+    "company": "SOUTHERN CO",
+    "question": "What was SOUTHERN CO's \"Net Regulatory Assets\" for Deferred Depreciation, as of 2023-12-31?",
+    "value": 270000000.0,
+    "scale": 6,
+    "concept": "us-gaap:NetRegulatoryAssets",
+    "ctx": "c-673",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      535000000.0
+    ]
+  },
+  {
+    "id": 239,
+    "filing": "SO",
+    "company": "SOUTHERN CO",
+    "question": "What was SOUTHERN CO's \"Sales Type And Direct Financing Leases Lease Receivable Payments To Be Received\", as of 2024-12-31?",
+    "value": 500000000.0,
+    "scale": 6,
+    "concept": "us-gaap:SalesTypeAndDirectFinancingLeasesLeaseReceivablePaymentsToBeReceived",
+    "ctx": "c-51",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": []
+  },
+  {
+    "id": 240,
+    "filing": "SO",
+    "company": "SOUTHERN CO",
+    "question": "What was SOUTHERN CO's \"Increase Decrease In Receivables\", for the fiscal year ended 2022-12-31?",
+    "value": 771000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncreaseDecreaseInReceivables",
+    "ctx": "c-38",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      372000000.0,
+      -482000000.0
+    ]
+  },
+  {
+    "id": 241,
+    "filing": "SO",
+    "company": "SOUTHERN CO",
+    "question": "What was SOUTHERN CO's \"Revenues\" for Southern Company Gas, for the fiscal year ended 2023-12-31?",
+    "value": 4702000000.0,
+    "scale": 6,
+    "concept": "us-gaap:Revenues",
+    "ctx": "c-4475",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      4456000000.0,
+      5962000000.0
+    ]
+  },
+  {
+    "id": 242,
+    "filing": "SO",
+    "company": "SOUTHERN CO",
+    "question": "What was SOUTHERN CO's \"Assets\" for Alabama Power, as of 2023-12-31?",
+    "value": 35780000000.0,
+    "scale": 6,
+    "concept": "us-gaap:Assets",
+    "ctx": "c-117",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      36538000000.0
+    ]
+  },
+  {
+    "id": 243,
+    "filing": "T",
+    "company": "AT&T INC.",
+    "question": "What was AT&T INC.'s \"Current Federal Tax Expense Benefit\", for the fiscal year ended 2022-12-31?",
+    "value": 579000000.0,
+    "scale": 6,
+    "concept": "us-gaap:CurrentFederalTaxExpenseBenefit",
+    "ctx": "c-43",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      2769000000.0,
+      2280000000.0
+    ]
+  },
+  {
+    "id": 244,
+    "filing": "T",
+    "company": "AT&T INC.",
+    "question": "What was AT&T INC.'s \"Revenues\" for Business Service, for the fiscal year ended 2022-12-31?",
+    "value": 21891000000.0,
+    "scale": 6,
+    "concept": "us-gaap:Revenues",
+    "ctx": "c-346",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      18064000000.0,
+      20274000000.0
+    ]
+  },
+  {
+    "id": 245,
+    "filing": "T",
+    "company": "AT&T INC.",
+    "question": "What was AT&T INC.'s \"Payments To Acquire Businesses Net Of Cash Acquired\", for the fiscal year ended 2024-12-31?",
+    "value": 380000000.0,
+    "scale": 6,
+    "concept": "us-gaap:PaymentsToAcquireBusinessesNetOfCashAcquired",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      2942000000.0,
+      10200000000.0,
+      2942000000.0,
+      10200000000.0
+    ]
+  },
+  {
+    "id": 246,
+    "filing": "T",
+    "company": "AT&T INC.",
+    "question": "What was AT&T INC.'s \"Equity Securities Fv Ni Gain Loss\", for the fiscal year ended 2022-12-31?",
+    "value": -309000000.0,
+    "scale": 6,
+    "concept": "us-gaap:EquitySecuritiesFvNiGainLoss",
+    "ctx": "c-43",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      209000000.0,
+      257000000.0
+    ]
+  },
+  {
+    "id": 247,
+    "filing": "T",
+    "company": "AT&T INC.",
+    "question": "What was AT&T INC.'s \"Deferred Income Tax Expense Benefit\", for the fiscal year ended 2022-12-31?",
+    "value": 2975000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DeferredIncomeTaxExpenseBenefit",
+    "ctx": "c-43",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      1570000000.0,
+      3037000000.0
+    ]
+  },
+  {
+    "id": 248,
+    "filing": "T",
+    "company": "AT&T INC.",
+    "question": "What was AT&T INC.'s \"Deferred Tax Assets Tax Deferred Expense Compensation And Benefits\", as of 2024-12-31?",
+    "value": 3017000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DeferredTaxAssetsTaxDeferredExpenseCompensationAndBenefits",
+    "ctx": "c-47",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      2970000000.0
+    ]
+  },
+  {
+    "id": 249,
+    "filing": "TGT",
+    "company": "TARGET CORP",
+    "question": "What was TARGET CORP's \"Additional Paid In Capital Common Stock\", as of 2025-02-01?",
+    "value": 6996000000.0,
+    "scale": 6,
+    "concept": "us-gaap:AdditionalPaidInCapitalCommonStock",
+    "ctx": "c-6",
+    "period": "2025-02-01",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      6761000000.0
+    ]
+  },
+  {
+    "id": 250,
+    "filing": "TGT",
+    "company": "TARGET CORP",
+    "question": "What was TARGET CORP's \"Revenue From Contract With Customer Excluding Assessed Tax\" for Other Other Revenue, for the fiscal year ended 2023-01-28?",
+    "value": 394000000.0,
+    "scale": 6,
+    "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "ctx": "c-71",
+    "period": "2023-01-28",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      521000000.0,
+      420000000.0
+    ]
+  },
+  {
+    "id": 251,
+    "filing": "TGT",
+    "company": "TARGET CORP",
+    "question": "What was TARGET CORP's \"Interest Paid Net\", for the fiscal year ended 2023-01-28?",
+    "value": 449000000.0,
+    "scale": 6,
+    "concept": "us-gaap:InterestPaidNet",
+    "ctx": "c-5",
+    "period": "2023-01-28",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      615000000.0,
+      605000000.0
+    ]
+  },
+  {
+    "id": 252,
+    "filing": "TGT",
+    "company": "TARGET CORP",
+    "question": "What was TARGET CORP's \"Deferred Income Tax Liabilities Net\", as of 2025-02-01?",
+    "value": 2303000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DeferredIncomeTaxLiabilitiesNet",
+    "ctx": "c-6",
+    "period": "2025-02-01",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      2480000000.0
+    ]
+  },
+  {
+    "id": 253,
+    "filing": "TGT",
+    "company": "TARGET CORP",
+    "question": "What was TARGET CORP's \"Defined Benefit Plan Expected Future Benefit Payments Year Two\", as of 2025-02-01?",
+    "value": 197000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DefinedBenefitPlanExpectedFutureBenefitPaymentsYearTwo",
+    "ctx": "c-6",
+    "period": "2025-02-01",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": []
+  },
+  {
+    "id": 254,
+    "filing": "TGT",
+    "company": "TARGET CORP",
+    "question": "What was TARGET CORP's \"Dividends Payable Current\", as of 2024-02-03?",
+    "value": 508000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DividendsPayableCurrent",
+    "ctx": "c-7",
+    "period": "2024-02-03",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      510000000.0
+    ]
+  },
+  {
+    "id": 255,
+    "filing": "TSLA",
+    "company": "Tesla, Inc.",
+    "question": "What was Tesla, Inc.'s \"Right Of Use Asset Obtained In Exchange For Operating Lease Liability\", for the fiscal year ended 2023-12-31?",
+    "value": 2170000000.0,
+    "scale": 6,
+    "concept": "us-gaap:RightOfUseAssetObtainedInExchangeForOperatingLeaseLiability",
+    "ctx": "c-28",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      1808000000.0,
+      1059000000.0
+    ]
+  },
+  {
+    "id": 256,
+    "filing": "TSLA",
+    "company": "Tesla, Inc.",
+    "question": "What was Tesla, Inc.'s \"Deferred Foreign Income Tax Expense Benefit\", for the fiscal year ended 2022-12-31?",
+    "value": -223000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DeferredForeignIncomeTaxExpenseBenefit",
+    "ctx": "c-29",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      -305000000.0,
+      -450000000.0
+    ]
+  },
+  {
+    "id": 257,
+    "filing": "TSLA",
+    "company": "Tesla, Inc.",
+    "question": "What was Tesla, Inc.'s \"Deferred Tax Assets Tax Credit Carryforwards Research\", as of 2024-12-31?",
+    "value": 1735000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DeferredTaxAssetsTaxCreditCarryforwardsResearch",
+    "ctx": "c-4",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      1358000000.0
+    ]
+  },
+  {
+    "id": 258,
+    "filing": "TSLA",
+    "company": "Tesla, Inc.",
+    "question": "What was Tesla, Inc.'s \"Income Taxes Paid\", for the fiscal year ended 2023-12-31?",
+    "value": 1119000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncomeTaxesPaid",
+    "ctx": "c-28",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      1331000000.0,
+      1203000000.0
+    ]
+  },
+  {
+    "id": 259,
+    "filing": "TSLA",
+    "company": "Tesla, Inc.",
+    "question": "What was Tesla, Inc.'s \"Revenue From Contract With Customer Excluding Assessed Tax\" for Automotive Sales, for the fiscal year ended 2024-12-31?",
+    "value": 72480000000.0,
+    "scale": 6,
+    "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "ctx": "c-10",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      78509000000.0,
+      67210000000.0,
+      78509000000.0,
+      67210000000.0
+    ]
+  },
+  {
+    "id": 260,
+    "filing": "TSLA",
+    "company": "Tesla, Inc.",
+    "question": "What was Tesla, Inc.'s \"Stockholders Equity Including Portion Attributable To Noncontrolling Interest\" for Additional Paid In Capital, as of 2024-12-31?",
+    "value": 38371000000.0,
+    "scale": 6,
+    "concept": "us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+    "ctx": "c-72",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      29803000000.0,
+      32177000000.0,
+      34892000000.0
+    ]
+  },
+  {
+    "id": 261,
+    "filing": "UNH",
+    "company": "UNITEDHEALTH GROUP INC",
+    "question": "What was UNITEDHEALTH GROUP INC's \"Debt Instrument Face Amount\" for A4.375notesdue March2042, as of 2024-12-31?",
+    "value": 502000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DebtInstrumentFaceAmount",
+    "ctx": "c-239",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": []
+  },
+  {
+    "id": 262,
+    "filing": "UNH",
+    "company": "UNITEDHEALTH GROUP INC",
+    "question": "What was UNITEDHEALTH GROUP INC's \"Available For Sale Securities Debt Maturities After One Through Five Years Fair Value\", as of 2024-12-31?",
+    "value": 14384000000.0,
+    "scale": 6,
+    "concept": "us-gaap:AvailableForSaleSecuritiesDebtMaturitiesAfterOneThroughFiveYearsFairValue",
+    "ctx": "c-5",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": []
+  },
+  {
+    "id": 263,
+    "filing": "UNH",
+    "company": "UNITEDHEALTH GROUP INC",
+    "question": "What was UNITEDHEALTH GROUP INC's \"Comprehensive Income Net Of Tax Attributable To Noncontrolling Interest\", for the fiscal year ended 2022-12-31?",
+    "value": 519000000.0,
+    "scale": 6,
+    "concept": "us-gaap:ComprehensiveIncomeNetOfTaxAttributableToNoncontrollingInterest",
+    "ctx": "c-7",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      837000000.0,
+      763000000.0
+    ]
+  },
+  {
+    "id": 264,
+    "filing": "UNH",
+    "company": "UNITEDHEALTH GROUP INC",
+    "question": "What was UNITEDHEALTH GROUP INC's \"Interest Expense\", for the fiscal year ended 2022-12-31?",
+    "value": 2092000000.0,
+    "scale": 6,
+    "concept": "us-gaap:InterestExpense",
+    "ctx": "c-7",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      3906000000.0,
+      3246000000.0,
+      3906000000.0,
+      3246000000.0
+    ]
+  },
+  {
+    "id": 265,
+    "filing": "UNH",
+    "company": "UNITEDHEALTH GROUP INC",
+    "question": "What was UNITEDHEALTH GROUP INC's \"Shortduration Insurance Contracts Incurred Claims And Allocated Claim Adjustment Expense Net\" for Health Insurance Product Line, as of 2024-12-31?",
+    "value": 507041000000.0,
+    "scale": 6,
+    "concept": "us-gaap:ShortdurationInsuranceContractsIncurredClaimsAndAllocatedClaimAdjustmentExpenseNet",
+    "ctx": "c-62",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": []
+  },
+  {
+    "id": 266,
+    "filing": "UNH",
+    "company": "UNITEDHEALTH GROUP INC",
+    "question": "What was UNITEDHEALTH GROUP INC's \"Equity Securities Fv Ni\" for Fair Value Inputs Level1, as of 2024-12-31?",
+    "value": 1859000000.0,
+    "scale": 6,
+    "concept": "us-gaap:EquitySecuritiesFvNi",
+    "ctx": "c-96",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      2468000000.0
+    ]
+  },
+  {
+    "id": 267,
+    "filing": "UPS",
+    "company": "UNITED PARCEL SERVICE INC",
+    "question": "What was UNITED PARCEL SERVICE INC's \"Share Based Compensation\", for the fiscal year ended 2023-12-31?",
+    "value": 220000000.0,
+    "scale": 6,
+    "concept": "us-gaap:ShareBasedCompensation",
+    "ctx": "c-14",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      24000000.0,
+      1568000000.0,
+      24000000.0,
+      1600000000.0
+    ]
+  },
+  {
+    "id": 268,
+    "filing": "UPS",
+    "company": "UNITED PARCEL SERVICE INC",
+    "question": "What was UNITED PARCEL SERVICE INC's \"Debt Securities Available For Sale Amortized Cost Excluding Accrued Interest After Allowance For Credit Loss\" for US Treasury And Government, as of 2023-12-31?",
+    "value": 963000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DebtSecuritiesAvailableForSaleAmortizedCostExcludingAccruedInterestAfterAllowanceForCreditLoss",
+    "ctx": "c-82",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      165000000.0
+    ]
+  },
+  {
+    "id": 269,
+    "filing": "UPS",
+    "company": "UNITED PARCEL SERVICE INC",
+    "question": "What was UNITED PARCEL SERVICE INC's \"Income Loss From Continuing Operations Before Income Taxes Foreign\", for the fiscal year ended 2022-12-31?",
+    "value": 2549000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesForeign",
+    "ctx": "c-15",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      1603000000.0,
+      2327000000.0
+    ]
+  },
+  {
+    "id": 270,
+    "filing": "UPS",
+    "company": "UNITED PARCEL SERVICE INC",
+    "question": "What was UNITED PARCEL SERVICE INC's \"Property Plant And Equipment And Finance Lease Right Of Use Asset Before Accumulated Depreciation And Amortization\" for Building And Leasehold Improvements, as of 2024-12-31?",
+    "value": 5601000000.0,
+    "scale": 6,
+    "concept": "us-gaap:PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetBeforeAccumulatedDepreciationAndAmortization",
+    "ctx": "c-168",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      5241000000.0
+    ]
+  },
+  {
+    "id": 271,
+    "filing": "UPS",
+    "company": "UNITED PARCEL SERVICE INC",
+    "question": "What was UNITED PARCEL SERVICE INC's \"Other Noncash Income Expense\", for the fiscal year ended 2024-12-31?",
+    "value": -262000000.0,
+    "scale": 6,
+    "concept": "us-gaap:OtherNoncashIncomeExpense",
+    "ctx": "c-1",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      -265000000.0,
+      -123000000.0
+    ]
+  },
+  {
+    "id": 272,
+    "filing": "UPS",
+    "company": "UNITED PARCEL SERVICE INC",
+    "question": "What was UNITED PARCEL SERVICE INC's \"Liabilities And Stockholders Equity\", as of 2023-12-31?",
+    "value": 70857000000.0,
+    "scale": 6,
+    "concept": "us-gaap:LiabilitiesAndStockholdersEquity",
+    "ctx": "c-9",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      70070000000.0
+    ]
+  },
+  {
+    "id": 273,
+    "filing": "VZ",
+    "company": "VERIZON COMMUNICATIONS INC",
+    "question": "What was VERIZON COMMUNICATIONS INC's \"Line Of Credit Facility Maximum Borrowing Capacity\", as of 2024-12-31?",
+    "value": 22000000000.0,
+    "scale": 6,
+    "concept": "us-gaap:LineOfCreditFacilityMaximumBorrowingCapacity",
+    "ctx": "c-48",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": []
+  },
+  {
+    "id": 274,
+    "filing": "VZ",
+    "company": "VERIZON COMMUNICATIONS INC",
+    "question": "What was VERIZON COMMUNICATIONS INC's \"Pension And Other Postretirement Defined Benefit Plans Liabilities Noncurrent\" for Other Postretirement Benefit Plans Defined Benefit, as of 2023-12-31?",
+    "value": 10304000000.0,
+    "scale": 6,
+    "concept": "us-gaap:PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent",
+    "ctx": "c-522",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      9430000000.0
+    ]
+  },
+  {
+    "id": 275,
+    "filing": "VZ",
+    "company": "VERIZON COMMUNICATIONS INC",
+    "question": "What was VERIZON COMMUNICATIONS INC's \"Defined Benefit Plan Amounts Recognized In Other Comprehensive Income Net Prior Service Cost Credit Before Tax\" for Pension Plans Defined Benefit, for the fiscal year ended 2023-12-31?",
+    "value": 635000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DefinedBenefitPlanAmountsRecognizedInOtherComprehensiveIncomeNetPriorServiceCostCreditBeforeTax",
+    "ctx": "c-525",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      523000000.0
+    ]
+  },
+  {
+    "id": 276,
+    "filing": "VZ",
+    "company": "VERIZON COMMUNICATIONS INC",
+    "question": "What was VERIZON COMMUNICATIONS INC's \"Common Stock Value Outstanding\", as of 2023-12-31?",
+    "value": 429000000.0,
+    "scale": 6,
+    "concept": "us-gaap:CommonStockValueOutstanding",
+    "ctx": "c-49",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      429000000.0
+    ]
+  },
+  {
+    "id": 277,
+    "filing": "VZ",
+    "company": "VERIZON COMMUNICATIONS INC",
+    "question": "What was VERIZON COMMUNICATIONS INC's \"Stockholders Equity Including Portion Attributable To Noncontrolling Interest\" for Accumulated Translation Adjustment, as of 2022-12-31?",
+    "value": -698000000.0,
+    "scale": 6,
+    "concept": "us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+    "ctx": "c-830",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      -545000000.0,
+      -636000000.0,
+      -733000000.0
+    ]
+  },
+  {
+    "id": 278,
+    "filing": "VZ",
+    "company": "VERIZON COMMUNICATIONS INC",
+    "question": "What was VERIZON COMMUNICATIONS INC's \"Defined Benefit Plan Contributions By Employer\" for Other Postretirement Benefit Plans Defined Benefit, for the fiscal year ended 2024-12-31?",
+    "value": 935000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DefinedBenefitPlanContributionsByEmployer",
+    "ctx": "c-526",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      936000000.0
+    ]
+  },
+  {
+    "id": 279,
+    "filing": "WMT",
+    "company": "Walmart Inc.",
+    "question": "What was Walmart Inc.'s \"Increase Decrease In Accounts Payable\", for the fiscal year ended 2025-01-31?",
+    "value": 3228000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncreaseDecreaseInAccountsPayable",
+    "ctx": "c-1",
+    "period": "2025-01-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      2515000000.0,
+      -1425000000.0
+    ]
+  },
+  {
+    "id": 280,
+    "filing": "WMT",
+    "company": "Walmart Inc.",
+    "question": "What was Walmart Inc.'s \"Minority Interest Decrease From Redemptions\", for the fiscal year ended 2023-01-31?",
+    "value": 1773000000.0,
+    "scale": 6,
+    "concept": "us-gaap:MinorityInterestDecreaseFromRedemptions",
+    "ctx": "c-15",
+    "period": "2023-01-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      2443000000.0
+    ]
+  },
+  {
+    "id": 281,
+    "filing": "WMT",
+    "company": "Walmart Inc.",
+    "question": "What was Walmart Inc.'s \"Deferred Income Tax Liabilities\", as of 2024-01-31?",
+    "value": 14495000000.0,
+    "scale": 6,
+    "concept": "us-gaap:DeferredIncomeTaxLiabilities",
+    "ctx": "c-17",
+    "period": "2024-01-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      14364000000.0
+    ]
+  },
+  {
+    "id": 282,
+    "filing": "WMT",
+    "company": "Walmart Inc.",
+    "question": "What was Walmart Inc.'s \"Employee Service Share Based Compensation Nonvested Awards Total Compensation Cost Not Yet Recognized Share Based Awards Other Than Options\" for Restricted Stock And Performance Share Awards, as of 2024-01-31?",
+    "value": 656000000.0,
+    "scale": 6,
+    "concept": "us-gaap:EmployeeServiceShareBasedCompensationNonvestedAwardsTotalCompensationCostNotYetRecognizedShareBasedAwardsOtherThanOptions",
+    "ctx": "c-147",
+    "period": "2024-01-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      669000000.0,
+      548000000.0
+    ]
+  },
+  {
+    "id": 283,
+    "filing": "WMT",
+    "company": "Walmart Inc.",
+    "question": "What was Walmart Inc.'s \"Net Income Loss Attributable To Noncontrolling Interest\", for the fiscal year ended 2024-01-31?",
+    "value": 759000000.0,
+    "scale": 6,
+    "concept": "us-gaap:NetIncomeLossAttributableToNoncontrollingInterest",
+    "ctx": "c-14",
+    "period": "2024-01-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      721000000.0,
+      -388000000.0,
+      721000000.0,
+      -388000000.0,
+      721000000.0,
+      -388000000.0
+    ]
+  },
+  {
+    "id": 284,
+    "filing": "WMT",
+    "company": "Walmart Inc.",
+    "question": "What was Walmart Inc.'s \"Unrealized Gain Loss On Investments\", for the fiscal year ended 2023-01-31?",
+    "value": -1683000000.0,
+    "scale": 6,
+    "concept": "us-gaap:UnrealizedGainLossOnInvestments",
+    "ctx": "c-15",
+    "period": "2023-01-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      -878000000.0,
+      -3193000000.0
+    ]
+  },
+  {
+    "id": 285,
+    "filing": "XOM",
+    "company": "EXXON MOBIL CORP",
+    "question": "What was EXXON MOBIL CORP's \"Other Liabilities Noncurrent\" for Related Party, as of 2023-12-31?",
+    "value": 1804000000.0,
+    "scale": 6,
+    "concept": "us-gaap:OtherLiabilitiesNoncurrent",
+    "ctx": "c-23",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": true,
+    "others": [
+      1346000000.0
+    ]
+  },
+  {
+    "id": 286,
+    "filing": "XOM",
+    "company": "EXXON MOBIL CORP",
+    "question": "What was EXXON MOBIL CORP's \"Stockholders Equity\", as of 2023-12-31?",
+    "value": 204802000000.0,
+    "scale": 6,
+    "concept": "us-gaap:StockholdersEquity",
+    "ctx": "c-21",
+    "period": "2023-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      263705000000.0
+    ]
+  },
+  {
+    "id": 287,
+    "filing": "XOM",
+    "company": "EXXON MOBIL CORP",
+    "question": "What was EXXON MOBIL CORP's \"Income Loss From Continuing Operations Before Income Taxes Domestic\", for the fiscal year ended 2022-12-31?",
+    "value": 28281000000.0,
+    "scale": 6,
+    "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic",
+    "ctx": "c-19",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      12258000000.0,
+      14786000000.0
+    ]
+  },
+  {
+    "id": 288,
+    "filing": "XOM",
+    "company": "EXXON MOBIL CORP",
+    "question": "What was EXXON MOBIL CORP's \"Payments For Repurchase Of Common Stock\", for the fiscal year ended 2022-12-31?",
+    "value": 15155000000.0,
+    "scale": 6,
+    "concept": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+    "ctx": "c-19",
+    "period": "2022-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": true,
+    "others": [
+      19629000000.0,
+      17748000000.0
+    ]
+  },
+  {
+    "id": 289,
+    "filing": "XOM",
+    "company": "EXXON MOBIL CORP",
+    "question": "What was EXXON MOBIL CORP's \"Operating Lease Liability Current\", as of 2024-12-31?",
+    "value": 1852000000.0,
+    "scale": 6,
+    "concept": "us-gaap:OperatingLeaseLiabilityCurrent",
+    "ctx": "c-20",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 0,
+    "prior": false,
+    "others": [
+      1617000000.0
+    ]
+  },
+  {
+    "id": 290,
+    "filing": "XOM",
+    "company": "EXXON MOBIL CORP",
+    "question": "What was EXXON MOBIL CORP's \"Assets\" for Equity Method Investment Nonconsolidated Investee Or Group Of Investees, as of 2024-12-31?",
+    "value": 196450000000.0,
+    "scale": 6,
+    "concept": "us-gaap:Assets",
+    "ctx": "c-99",
+    "period": "2024-12-31",
+    "has_note": false,
+    "dims": 1,
+    "prior": false,
+    "others": [
+      203279000000.0,
+      230643000000.0
+    ]
+  }
+]
